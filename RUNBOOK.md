@@ -42,6 +42,8 @@ Keep every item that fits a theme, comes from an approved source, and carries co
 - If two sources disagree, use the primary source's figure, or hold the card back and log the conflict.
 - Political or contested topics: present the main positions with the facts each relies on; take no side.
 - Mental-health topics: facts and support services only; never details of self-harm.
+- A search snippet is not a source. If a figure appears only in a snippet, open the page or leave the figure out.
+- Before writing a new card, check `data/index.json` for an existing card on the same policy or report. If one exists and newer figures are out, update it (bump `version`, set `updated`, log it under `updated`) instead of adding a duplicate.
 
 ## 5. Write the card
 
@@ -58,7 +60,9 @@ One JSON file per card at `data/cards/YYYY/MM/<id>.json`, where `<id>` is lowerc
 | `points` | `for` required; `against` wherever the evidence allows |
 | `vocab` | 5–8 terms, zh + en, in Singapore usage |
 | `useFor`, `careful` | One line each, zh + en |
-| `sources` | publisher, title, date, https URL, date accessed |
+| `sources` | publisher, title, date, https URL, date accessed; for an undated page, use the date accessed and say so in the log's `notes` |
+
+The first fact is the one shown beside the linking sentence, so it should carry the card's strongest figure or ruling, with a `mark`.
 
 Language rules:
 
