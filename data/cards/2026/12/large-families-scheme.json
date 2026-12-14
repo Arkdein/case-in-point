@@ -1,0 +1,136 @@
+{
+ "id": "large-families-scheme",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "sg",
+ "themes": [
+  "family"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "大家庭计划：第三胎起获得更多津贴",
+  "en": "Large Families Scheme: more support from the third child"
+ },
+ "background": {
+  "zh": "在生育率持续下降的背景下，政府在 2025 年财政预算案中推出大家庭计划，支持有意生育三个或以上孩子的夫妇。",
+  "en": "With fertility falling, Budget 2025 introduced the Large Families Scheme to support couples who have, or hope to have, three or more children."
+ },
+ "facts": [
+  {
+   "zh": "第三胎及以后的每个孩子，儿童发展户头首笔津贴增加 5000 元。",
+   "en": "For each third and subsequent child, the Child Development Account First Step Grant rises by $5,000.",
+   "mark": [
+    "5000 元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "计划对象是已有或希望生育三个或以上孩子的已婚夫妇。",
+   "en": "The scheme is for married couples with, or hoping to have, three or more children.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "母亲的保健储蓄户头也会为第三胎及以后的每个孩子获得 5000 元的新津贴。",
+   "en": "A new $5,000 Large Family MediSave Grant goes into the mother's MediSave account for each third and subsequent child.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "第三胎及以后的每个孩子，从 1 岁到 6 岁每年可获 1000 元的 LifeSG 补助。",
+   "en": "Each third and subsequent child gets $1,000 a year in LifeSG credits from age one to six.",
+   "mark": [
+    "1000 元"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "政府在 2025 年推出大家庭计划，第三胎及以后的每个孩子可获更多津贴，包括每年 1000 元的 LifeSG 补助。",
+   "en": "Budget 2025's Large Families Scheme gives extra support for each third and later child, including $1,000 a year in LifeSG credits."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明政府希望减轻养育多个孩子的经济负担；但要让年轻人真正愿意生育，更重要的是营造一个支持家庭的社会环境。",
+   "en": "The state wants to ease the cost of raising more children; but to make young people truly willing, a family-friendly society matters more.",
+   "claim": "要让年轻人真正愿意生育，更重要的是营造一个支持家庭的社会环境"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，津贴金额与养育孩子的长期开支相比仍然有限；许多人不生育，原因是时间、精力和工作压力，而不只是金钱。",
+   "en": "Yet the sums are small against the long-term cost of raising children; many hold back because of time, energy and work pressure, not just money."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "经济援助能减轻多孩家庭的负担，表明社会重视家庭。",
+    "en": "Financial help eases large families' costs and signals that society values families."
+   }
+  ],
+  "against": [
+   {
+    "zh": "生育决定受工作压力和生活方式影响，单靠津贴效果有限。",
+    "en": "Decisions hinge on work and lifestyle; money alone has limited effect."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "生育",
+   "en": "childbearing"
+  },
+  {
+   "zh": "津贴",
+   "en": "grant"
+  },
+  {
+   "zh": "养育",
+   "en": "to raise (children)"
+  },
+  {
+   "zh": "家庭友善",
+   "en": "family-friendly"
+  },
+  {
+   "zh": "经济负担",
+   "en": "financial burden"
+  },
+  {
+   "zh": "多子女家庭",
+   "en": "large family"
+  }
+ ],
+ "useFor": {
+  "zh": "家庭与生育、政府角色、工作与生活平衡、人口挑战。",
+  "en": "Family and parenthood, the government's role, work-life balance, population challenges."
+ },
+ "careful": {
+  "zh": "津贴只适用于 2025 年 2 月 18 日或以后出生的第三胎及以后的孩子。",
+  "en": "Benefits apply only to third and later children born from 18 February 2025."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Finance",
+   "title": "Budget 2025 statement, section F: Nurturing a caring and inclusive society",
+   "date": "2025-02-18",
+   "url": "https://singaporebudget.gov.sg/budget-speech/budget-statement/f-nurturing-a-caring-and-inclusive-society",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

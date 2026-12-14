@@ -1,0 +1,150 @@
+{
+ "id": "digital-divide-itu-2025",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "intl",
+ "themes": [
+  "tech",
+  "global"
+ ],
+ "use": [
+  "Q1"
+ ],
+ "title": {
+  "zh": "全球仍有 22 亿人无法上网",
+  "en": "2.2 billion people worldwide are still offline"
+ },
+ "background": {
+  "zh": "国际电信联盟每年发表《事实与数据》报告，统计全球的上网情况。2025 年的报告显示，上网人数持续增加，但数码鸿沟依然明显。",
+  "en": "The International Telecommunication Union's annual Facts and Figures report tracks internet use worldwide. Its 2025 edition shows rising use but persistent digital divides."
+ },
+ "facts": [
+  {
+   "zh": "2025 年全球约有 60 亿人上网，约占世界人口的四分之三。",
+   "en": "About 6 billion people, roughly three-quarters of the world, use the internet in 2025.",
+   "mark": [
+    "60 亿人"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "仍有 22 亿人没有上网，其中 96% 生活在低收入和中等收入国家。",
+   "en": "2.2 billion people remain offline, 96% of them in low- and middle-income countries.",
+   "mark": [
+    "22 亿人",
+    "96%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "高收入国家 94% 的人上网，低收入国家只有 23%。",
+   "en": "94% of people in high-income countries use the internet, against only 23% in low-income countries.",
+   "mark": [
+    "94%",
+    "23%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "城市居民上网的比例为 85%，农村居民只有 58%。",
+   "en": "85% of urban residents are online, compared with 58% of rural residents.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "15 至 24 岁青年中有 82% 上网，高于其他人口的 72%。",
+   "en": "82% of 15- to 24-year-olds use the internet, against 72% of the rest of the population.",
+   "mark": [
+    "82%"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "国际电信联盟的数据显示，2025 年全球仍有 22 亿人无法上网，其中绝大多数在低收入和中等收入国家。",
+   "en": "ITU data show 2.2 billion people were still offline in 2025, mostly in low- and middle-income countries."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明科技带来的便利并没有平均分配；如果数码鸿沟不缩小，科技反而可能扩大贫富之间的差距。",
+   "en": "Technology's benefits are not shared equally; unless the digital divide narrows, technology may widen the gap between rich and poor.",
+   "claim": "科技带来的便利并没有平均分配"
+  },
+  {
+   "kind": "counter",
+   "zh": "不过，上网人数仍在逐年增加，青年的上网率也明显较高，说明差距正在慢慢缩小。",
+   "en": "Still, users grow every year and young people are far more connected, so the gap is slowly closing."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "数码鸿沟让贫穷地区在教育和就业上更落后，国际社会应协助缩小差距。",
+    "en": "The divide holds poor regions back in education and jobs, and the world should help close it."
+   }
+  ],
+  "against": [
+   {
+    "zh": "上网率持续上升，市场和科技进步本身正在缩小差距。",
+    "en": "Usage keeps rising, and markets and technology are narrowing the gap."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "数码鸿沟",
+   "en": "digital divide"
+  },
+  {
+   "zh": "上网率",
+   "en": "internet penetration"
+  },
+  {
+   "zh": "低收入国家",
+   "en": "low-income countries"
+  },
+  {
+   "zh": "城乡差距",
+   "en": "urban-rural gap"
+  },
+  {
+   "zh": "普及",
+   "en": "to become widespread"
+  },
+  {
+   "zh": "贫富差距",
+   "en": "wealth gap"
+  }
+ ],
+ "useFor": {
+  "zh": "科技的利与弊、全球化、贫富差距、教育机会。",
+  "en": "Pros and cons of technology, globalisation, inequality, educational opportunity."
+ },
+ "careful": {
+  "zh": "这些是全球估计数字，不代表新加坡的情况。",
+  "en": "These are global estimates, not Singapore figures."
+ },
+ "sources": [
+  {
+   "publisher": "International Telecommunication Union",
+   "title": "Global number of Internet users increases, but disparities deepen key digital divides (Facts and Figures 2025)",
+   "date": "2025-11-17",
+   "url": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-facts-and-figures.aspx",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "id": "sdg-report-2026",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "scope": "intl",
+ "themes": [
+  "global"
+ ],
+ "use": [
+  "Q1"
+ ],
+ "title": {
+  "zh": "可持续发展目标：只有约三分之一的指标进展理想",
+  "en": "SDGs: only about a third of targets are on track"
+ },
+ "background": {
+  "zh": "2015 年，联合国会员国通过 17 项可持续发展目标，希望在 2030 年前消除贫穷、保护地球。2026 年 7 月的报告评估了十年来的进展。",
+  "en": "In 2015, UN member states adopted 17 Sustainable Development Goals to end poverty and protect the planet by 2030. The July 2026 report assessed a decade of progress."
+ },
+ "facts": [
+  {
+   "zh": "在可评估的指标中，只有 36% 进展理想或有一定进展，49% 进展太慢，15% 不进反退。",
+   "en": "Of assessable targets, 36% are on track or making moderate progress, 49% are moving too slowly and 15% have regressed.",
+   "mark": [
+    "36%",
+    "15%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "自 2015 年以来，近 10 亿人获得安全的饮用水，12 亿人获得卫生设施。",
+   "en": "Since 2015, nearly 1 billion more people have gained safe drinking water and 1.2 billion more sanitation.",
+   "mark": [
+    "10 亿人"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "全球上网人口比例从 2015 年的 40% 提高到 2025 年的 74%。",
+   "en": "Internet access rose from 40% of the world's population in 2015 to 74% in 2025.",
+   "mark": [
+    "74%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "全球仍有十分之一的人生活在极端贫穷中，所有性别平等指标都未能按进度达成。",
+   "en": "One in ten people still live in extreme poverty, and none of the gender equality targets are on track.",
+   "mark": [
+    "十分之一"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2025 年官方发展援助减少了 23.1%。",
+   "en": "Official development assistance fell 23.1% in 2025.",
+   "mark": [
+    "23.1%"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "联合国 2026 年的报告显示，在可持续发展目标的可评估指标中，只有 36% 进展理想，15% 甚至不进反退。",
+   "en": "The UN's 2026 report found only 36% of assessable SDG targets on track, with 15% going backwards."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明全球问题不能靠一国之力解决；当国际援助减少、各国只顾自身利益时，最先受害的往往是最贫穷的人。",
+   "en": "Global problems cannot be solved by any one country; when aid shrinks and nations look inward, the poorest suffer first.",
+   "claim": "全球问题不能靠一国之力解决"
+  },
+  {
+   "kind": "counter",
+   "zh": "不过，报告也显示十年来数以亿计的人获得了干净的水和卫生设施，可见只要持续投入，目标并非遥不可及。",
+   "en": "Yet hundreds of millions gained clean water and sanitation in a decade, so with sustained effort the goals are not out of reach."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "进展不足，各国必须加强合作和援助，才能在 2030 年前取得突破。",
+    "en": "Progress is lagging; countries must cooperate and give more to break through by 2030."
+   }
+  ],
+  "against": [
+   {
+    "zh": "已有的成果证明目标有效，关键在于集中资源做好行之有效的项目。",
+    "en": "Gains so far show the goals work; the key is focusing on what works."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "可持续发展",
+   "en": "sustainable development"
+  },
+  {
+   "zh": "极端贫穷",
+   "en": "extreme poverty"
+  },
+  {
+   "zh": "国际援助",
+   "en": "international aid"
+  },
+  {
+   "zh": "不进反退",
+   "en": "to go backwards"
+  },
+  {
+   "zh": "性别平等",
+   "en": "gender equality"
+  },
+  {
+   "zh": "携手合作",
+   "en": "to work together"
+  }
+ ],
+ "useFor": {
+  "zh": "全球议题、国际合作、贫穷与发展、世界公民的责任。",
+  "en": "Global issues, international cooperation, poverty and development, global citizenship."
+ },
+ "careful": {
+  "zh": "36% 包括“进展理想”和“有一定进展”两类，不全是“已达标”。",
+  "en": "The 36% combines 'on track' and 'moderate progress'; not all are met."
+ },
+ "sources": [
+  {
+   "publisher": "United Nations Regional Information Centre",
+   "title": "SDGs: real progress, but unprecedented obstacles",
+   "date": "2026-07-10",
+   "url": "https://unric.org/en/sdgs-real-progress-but-unprecedented-obstacles/",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

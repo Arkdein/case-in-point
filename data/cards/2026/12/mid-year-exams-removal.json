@@ -1,0 +1,136 @@
+{
+ "id": "mid-year-exams-removal",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2022,
+ "scope": "sg",
+ "themes": [
+  "youth"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "中小学取消年中考试",
+  "en": "Mid-year exams removed in primary and secondary schools"
+ },
+ "background": {
+  "zh": "为了减少对考试成绩的过度重视，教育部在 2022 年宣布，从 2023 年起所有中小学年级都不再举行年中考试。",
+  "en": "To reduce the overemphasis on exam results, MOE announced in 2022 that mid-year exams would be removed for all primary and secondary levels by 2023."
+ },
+ "facts": [
+  {
+   "zh": "教育部在 2022 年 3 月宣布，2023 年前取消所有中小学年级的年中考试。",
+   "en": "In March 2022, MOE announced that mid-year exams would be removed for all primary and secondary levels by 2023.",
+   "mark": [
+    "2023 年"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "每个年级因此腾出约三个星期的课程时间。",
+   "en": "This frees up about three weeks of curriculum time per level.",
+   "mark": [
+    "三个星期"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "腾出的时间用于更多元的教学方法、学生自主学习和培养 21 世纪技能。",
+   "en": "The time is meant for more varied teaching, student-initiated learning and 21st-century competencies.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "学校仍会通过阶段性评估和平时作业，让学生了解自己的学习进度。",
+   "en": "Schools keep other assessments, such as weighted termly tests and regular assignments, to give students feedback.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "教育部从 2023 年起取消所有中小学年级的年中考试，每个年级因此多出约三个星期的学习时间。",
+   "en": "Since 2023, MOE has removed mid-year exams at all primary and secondary levels, freeing about three weeks per level."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明教育的重点正从“考得好”转向“学得好”；少考一次试，学生才有更多空间探索兴趣、享受学习的乐趣。",
+   "en": "The focus of education is shifting from scoring well to learning well; one fewer exam gives students room to explore and enjoy learning.",
+   "claim": "教育的重点正从“考得好”转向“学得好”"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，如果家长和学生仍然只看重年终考试的成绩，压力并不会消失，只会转移到其他评估上。",
+   "en": "But if parents and students still care only about year-end results, pressure will not disappear, only move to other assessments."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "减少考试让学生有更多时间深入学习和发展兴趣。",
+    "en": "Fewer exams give more time for deeper learning and interests."
+   }
+  ],
+  "against": [
+   {
+    "zh": "观念未变，压力只会转移；部分家长也担心失去了解孩子进度的依据。",
+    "en": "Without a change in mindset, pressure just shifts; some parents worry about losing a progress check."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "年中考试",
+   "en": "mid-year examination"
+  },
+  {
+   "zh": "考试压力",
+   "en": "exam stress"
+  },
+  {
+   "zh": "学习乐趣",
+   "en": "joy of learning"
+  },
+  {
+   "zh": "自主学习",
+   "en": "self-directed learning"
+  },
+  {
+   "zh": "全人教育",
+   "en": "holistic education"
+  },
+  {
+   "zh": "分数至上",
+   "en": "grades above all"
+  }
+ ],
+ "useFor": {
+  "zh": "教育制度、学生压力、成功的定义、学习的意义。",
+  "en": "Education, student stress, definitions of success, why we learn."
+ },
+ "careful": {
+  "zh": "初级学院的年中考试另有安排，这张卡只讲中小学。",
+  "en": "Junior colleges were handled separately; this card covers primary and secondary schools."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Education",
+   "title": "Nurturing confident, resilient learners and supporting students with different needs",
+   "date": "2022-03-07",
+   "url": "https://www.moe.gov.sg/news/press-releases/20220307-nurturing-confident-resilient-learners-and-supporting-students-with-different-needs",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": "home-caregiving-grant",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "sg",
+ "themes": [
+  "family"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "居家看护津贴提高到每月 600 元",
+  "en": "Home Caregiving Grant rises to $600 a month"
+ },
+ "background": {
+  "zh": "许多年长者希望在家中安老，由家人照顾。为了减轻照顾者的负担，政府在 2025 年财政预算案中宣布提高居家看护津贴和长期护理津贴。",
+  "en": "Many seniors want to age at home, cared for by family. To ease caregivers' load, Budget 2025 raised the Home Caregiving Grant and long-term care subsidies."
+ },
+ "facts": [
+  {
+   "zh": "居家看护津贴的最高金额从每月 400 元提高到 600 元。",
+   "en": "The maximum Home Caregiving Grant rises from $400 to $600 a month.",
+   "mark": [
+    "600 元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "符合资格的家庭人均月收入上限提高到 4800 元，让更多照顾者获得援助。",
+   "en": "The qualifying per capita household income cap rises to $4,800, so more caregivers qualify.",
+   "mark": [
+    "4800 元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "住院式长期护理津贴最多提高 15 个百分点，居家和社区护理津贴最多提高 10 个百分点。",
+   "en": "Residential long-term care subsidies rise by up to 15 percentage points, and home and community care subsidies by up to 10.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "预计至少有 8 万名年长者受惠，2026 财年的开支约 3 亿元。",
+   "en": "At least 80,000 seniors are expected to benefit, at a cost of around $300 million in FY2026.",
+   "mark": [
+    "8 万名"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "政府在 2025 年财政预算案中宣布，把居家看护津贴的最高金额从每月 400 元提高到 600 元。",
+   "en": "Budget 2025 raised the maximum Home Caregiving Grant from $400 to $600 a month."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明照顾年长父母不应只是个别家庭默默承担的重担；当政府和社会伸出援手，家人才能更长久地陪伴长辈。",
+   "en": "Caring for elderly parents should not be a burden families bear alone; with support from the state and society, families can care for longer.",
+   "claim": "照顾年长父母不应只是个别家庭默默承担的重担"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，金钱只能减轻部分负担，照顾者付出的时间、体力和情绪压力，仍需要更多喘息服务和社会的理解。",
+   "en": "But money eases only part of it; caregivers' time, energy and emotional strain still need respite services and understanding."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "提高津贴能减轻照顾者的经济负担，让年长者在家安老。",
+    "en": "Higher grants ease caregivers' costs and help seniors age at home."
+   }
+  ],
+  "against": [
+   {
+    "zh": "津贴无法完全弥补照顾的成本，照顾者的身心压力需要更多支援。",
+    "en": "Grants cannot fully cover the cost; caregivers' strain needs more support."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "照顾者",
+   "en": "caregiver"
+  },
+  {
+   "zh": "长期护理",
+   "en": "long-term care"
+  },
+  {
+   "zh": "居家安老",
+   "en": "ageing at home"
+  },
+  {
+   "zh": "喘息服务",
+   "en": "respite care"
+  },
+  {
+   "zh": "孝道",
+   "en": "filial piety"
+  },
+  {
+   "zh": "津贴",
+   "en": "grant, subsidy"
+  }
+ ],
+ "useFor": {
+  "zh": "照顾父母、孝道与现代家庭、人口老化、政府与家庭的角色。",
+  "en": "Caring for parents, filial piety today, ageing, roles of state and family."
+ },
+ "careful": {
+  "zh": "津贴对象是需要协助日常生活活动的人士，有收入限制。",
+  "en": "The grant is for people needing help with daily activities and is means-tested."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Finance",
+   "title": "Budget 2025 statement, section F: Nurturing a caring and inclusive society",
+   "date": "2025-02-18",
+   "url": "https://singaporebudget.gov.sg/budget-speech/budget-statement/f-nurturing-a-caring-and-inclusive-society",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

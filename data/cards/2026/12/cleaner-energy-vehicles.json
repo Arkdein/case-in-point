@@ -1,0 +1,148 @@
+{
+ "id": "cleaner-energy-vehicles",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "sg",
+ "themes": [
+  "environment"
+ ],
+ "use": [
+  "Q4",
+  "Q1"
+ ],
+ "title": {
+  "zh": "新车八成是环保车，约半数是电动车",
+  "en": "80% of new cars are cleaner-energy models, about half electric"
+ },
+ "background": {
+  "zh": "交通是新加坡碳排放的来源之一。政府的目标是到 2040 年，所有车辆都使用更清洁的能源，并通过回扣等措施鼓励国人购买电动车。",
+  "en": "Transport is one source of Singapore's emissions. The government aims for all vehicles to run on cleaner energy by 2040, using rebates to encourage electric cars."
+ },
+ "facts": [
+  {
+   "zh": "2025 年 1 月至 8 月，新注册的汽车和德士中有 80% 是环保车型，其中约一半是电动车。",
+   "en": "From January to August 2025, 80% of newly registered cars and taxis were cleaner-energy models, about half of them electric.",
+   "mark": [
+    "80%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "从 2030 年起，所有新注册的汽车和德士都必须是环保车型。",
+   "en": "From 2030, all new car and taxi registrations must be cleaner-energy models.",
+   "mark": [
+    "2030 年"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "政府的愿景是到 2040 年所有车辆都使用清洁能源，以支持 2050 年达到净零排放的目标。",
+   "en": "The vision is 100% cleaner-energy vehicles by 2040, supporting net-zero emissions by 2050.",
+   "mark": [
+    "2040 年"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "自 2021 年以来，超过 3 万 9000 辆电动汽车和德士获得了政府的购车回扣。",
+   "en": "Since 2021, more than 39,000 electric cars and taxis have received government rebates.",
+   "mark": [
+    "3 万 9000 辆"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "从 2026 年起，排放回扣只发给电动车，混合动力车不再享有回扣；回扣额也逐年减少。",
+   "en": "From 2026, emissions rebates go only to electric vehicles, not hybrids, and incentives taper over time.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "国家环境局的数据显示，2025 年头八个月，新车中有 80% 是环保车型，约一半是电动车。",
+   "en": "NEA data show 80% of new cars in the first eight months of 2025 were cleaner-energy models, about half electric."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明政策的引导确实能改变消费选择；当环保选项变得实惠、方便，人们自然愿意为环境多走一步。",
+   "en": "Policy can change what people buy; when the green option is affordable and convenient, people readily do more for the environment.",
+   "claim": "政策的引导确实能改变消费选择"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，电动车并非零污染，发电仍会排放；与其人人换新车，不如多搭公共交通，才是更彻底的环保做法。",
+   "en": "But EVs are not pollution-free, since power generation still emits; taking public transport is greener than everyone buying a new car."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "回扣和规定推动国人改用环保车，减少交通排放。",
+    "en": "Rebates and rules shift people to cleaner cars and cut transport emissions."
+   }
+  ],
+  "against": [
+   {
+    "zh": "电动车仍需耗电和资源，减少用车、多用公共交通更重要。",
+    "en": "EVs still use power and resources; driving less and using public transport matters more."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "电动车",
+   "en": "electric vehicle"
+  },
+  {
+   "zh": "环保车",
+   "en": "cleaner-energy vehicle"
+  },
+  {
+   "zh": "碳排放",
+   "en": "carbon emissions"
+  },
+  {
+   "zh": "净零排放",
+   "en": "net zero emissions"
+  },
+  {
+   "zh": "回扣",
+   "en": "rebate"
+  },
+  {
+   "zh": "公共交通",
+   "en": "public transport"
+  }
+ ],
+ "useFor": {
+  "zh": "环保、政府政策与消费行为、科技与可持续发展。",
+  "en": "The environment, policy and consumer choice, technology and sustainability."
+ },
+ "careful": {
+  "zh": "“环保车”包括混合动力车，不全是电动车。",
+  "en": "'Cleaner-energy' includes hybrids, not only EVs."
+ },
+ "sources": [
+  {
+   "publisher": "National Environment Agency",
+   "title": "Extension of Vehicular Emissions Scheme (VES) and EV Early Adoption Incentive (EEAI) to support vehicle electrification",
+   "date": "2025-09-08",
+   "url": "https://www.nea.gov.sg/media/news/news/index/extension-of-vehicular-emissions-scheme-(ves)-and-ev-early-adoption-incentive-(eeai)-to-support-vehicle-electrification",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

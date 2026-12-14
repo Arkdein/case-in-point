@@ -1,0 +1,138 @@
+{
+ "id": "out-of-school-children-2026",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2024,
+ "scope": "intl",
+ "themes": [
+  "global",
+  "youth"
+ ],
+ "use": [
+  "Q1"
+ ],
+ "title": {
+  "zh": "全球失学儿童连续七年增加，达 2 亿 7300 万",
+  "en": "Out-of-school children rise for a seventh year to 273 million"
+ },
+ "background": {
+  "zh": "联合国教科文组织每年发表《全球教育监测报告》，追踪各国在“人人享有优质教育”这项可持续发展目标上的进展。",
+  "en": "UNESCO's Global Education Monitoring Report tracks progress towards the goal of quality education for all."
+ },
+ "facts": [
+  {
+   "zh": "全球失学的儿童和青少年人数达 2 亿 7300 万，连续第七年增加。",
+   "en": "273 million children and young people are out of school, the seventh consecutive annual rise.",
+   "mark": [
+    "2 亿 7300 万"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "全球每六名学龄儿童就有一人被排除在教育之外。",
+   "en": "One in six school-age children worldwide is excluded from education.",
+   "mark": [
+    "每六名"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "只有三分之二的学生能完成中学教育。",
+   "en": "Only two in three students complete secondary school.",
+   "mark": [
+    "三分之二"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "几乎所有地区的进展都放缓，撒哈拉以南非洲受影响尤其严重。",
+   "en": "Progress has slowed in almost every region, with sub-Saharan Africa particularly affected.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "联合国教科文组织的报告指出，全球失学的儿童和青少年已达 2 亿 7300 万，连续七年增加。",
+   "en": "UNESCO reports 273 million children and young people out of school, rising for seven years in a row."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明受教育并不是理所当然的权利；当我们抱怨功课繁重时，世界上还有许多孩子连走进课室的机会都没有，这更提醒我们珍惜学习的机会。",
+   "en": "Education is not a given: while we complain about homework, many children cannot even enter a classroom, which should make us value the chance to learn.",
+   "claim": "受教育并不是理所当然的权利"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，单靠“珍惜”二字并不能改变别人的处境；要真正帮助失学儿童，需要国际援助和各国政府的长期投入。",
+   "en": "But 'valuing what we have' changes nothing for others; real help needs international aid and sustained government investment."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "失学人数上升，国际社会必须加大对教育的投入。",
+    "en": "Rising numbers mean the world must invest more in education."
+   }
+  ],
+  "against": [
+   {
+    "zh": "战乱和贫困是根本原因，单纯增加学校不一定能解决问题。",
+    "en": "War and poverty are the root causes; building schools alone may not solve it."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "失学",
+   "en": "out of school"
+  },
+  {
+   "zh": "受教育权",
+   "en": "right to education"
+  },
+  {
+   "zh": "贫困",
+   "en": "poverty"
+  },
+  {
+   "zh": "战乱",
+   "en": "war and turmoil"
+  },
+  {
+   "zh": "珍惜",
+   "en": "to cherish"
+  },
+  {
+   "zh": "教育机会",
+   "en": "educational opportunity"
+  }
+ ],
+ "useFor": {
+  "zh": "教育的意义、全球议题、珍惜与感恩、贫富差距。",
+  "en": "Why education matters, global issues, gratitude, inequality."
+ },
+ "careful": {
+  "zh": "这是全球估计数字，报告也指出冲突地区的人数可能被低估。",
+  "en": "These are global estimates; the report says conflict zones are likely undercounted."
+ },
+ "sources": [
+  {
+   "publisher": "UN News",
+   "title": "Out-of-school numbers rise for seventh year, UNESCO report finds",
+   "date": "2026-03-25",
+   "url": "https://news.un.org/en/story/2026/03/1167200",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

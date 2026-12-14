@@ -1,6 +1,35 @@
 [
  {
   "date": "2026-12-14",
+  "run": "starter-3",
+  "summary_zh": "第四批常备论据卡：8 张，常备论据库达到 40 张。",
+  "summary_en": "Fourth batch of evergreen starter cards: 8 cards, bringing the library to 40.",
+  "added": [
+   "out-of-school-children-2026",
+   "digital-divide-itu-2025",
+   "sdg-report-2026",
+   "mid-year-exams-removal",
+   "jobseeker-support-scheme",
+   "home-caregiving-grant",
+   "large-families-scheme",
+   "cleaner-energy-vehicles"
+  ],
+  "updated": [],
+  "retired": [],
+  "skipped": [],
+  "notes": [
+   {
+    "zh": "以下中文名称为自译，尚待核对：技能创前程求职者援助计划、居家看护津贴、大家庭计划。",
+    "en": "Chinese names still to be checked: SkillsFuture Jobseeker Support, Home Caregiving Grant, Large Families Scheme."
+   },
+   {
+    "zh": "可持续发展目标卡引用联合国区域信息中心的报道，因联合国新闻稿页面当时无法打开。",
+    "en": "The SDG card cites the UN Regional Information Centre's write-up, as the UN press release page could not be opened."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
   "run": "starter-2",
   "summary_zh": "第二、三批常备论据卡：18 张。",
   "summary_en": "Second and third batches of evergreen starter cards: 18 cards.",
