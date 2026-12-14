@@ -1,6 +1,54 @@
 [
- {"date": "2026-12-14", "run": "setup", "summary_zh": "网站上线，附第一张示范论据卡。", "summary_en": "Site launched with one sample card.",
-  "added": ["flexible-work-arrangements"], "updated": [], "retired": [],
+ {
+  "date": "2026-12-14",
+  "run": "starter-1",
+  "summary_zh": "首批常备论据卡：13 张，涵盖全部八个主题。",
+  "summary_en": "First batch of evergreen starter cards: 13 cards across all eight themes.",
+  "added": [
+   "youth-mental-health-study",
+   "scams-2025",
+   "maintenance-of-racial-harmony-act",
+   "national-giving-study-2023",
+   "skillsfuture-level-up",
+   "hawker-culture-unesco",
+   "super-aged-society",
+   "healthier-sg",
+   "smart-nation-2",
+   "e-scooter-footpath-ban",
+   "carbon-tax",
+   "global-hunger-sofi-2026",
+   "recycling-rate-semakau"
+  ],
+  "updated": [],
+  "retired": [],
   "skipped": [],
-  "notes": [{"zh": "《灵活工作安排申请劳资政指导原则》的官方中文名称尚待核实。", "en": "The official Chinese title of the flexible-work guidelines is still to be confirmed."}]}
+  "notes": [
+   {
+    "zh": "以下中文名称为自译，尚待与官方或《联合早报》用法核对：社区补救计划、技能创前程提升计划、全国青年心理健康研究、饮料容器回收计划。",
+    "en": "These Chinese names are our own renderings, still to be checked against official or Zaobao usage: Community Remedial Initiative, SkillsFuture Level-Up Programme, National Youth Mental Health Study, Beverage Container Return Scheme."
+   },
+   {
+    "zh": "小贩文化卡（2020 年）和电动踏板车卡（2019 年）属于较早的事件，作为常备案例保留。",
+    "en": "The hawker culture (2020) and e-scooter (2019) cards cover older events, kept as standing examples."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "run": "setup",
+  "summary_zh": "网站上线，附第一张示范论据卡。",
+  "summary_en": "Site launched with one sample card.",
+  "added": [
+   "flexible-work-arrangements"
+  ],
+  "updated": [],
+  "retired": [],
+  "skipped": [],
+  "notes": [
+   {
+    "zh": "《灵活工作安排申请劳资政指导原则》的官方中文名称尚待核实。",
+    "en": "The official Chinese title of the flexible-work guidelines is still to be confirmed."
+   }
+  ]
+ }
 ]

@@ -1,0 +1,143 @@
+{
+ "id": "hawker-culture-unesco",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2020,
+ "scope": "sg",
+ "themes": [
+  "work",
+  "cohesion"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "小贩文化列入联合国教科文组织非物质文化遗产名录",
+  "en": "Hawker culture joins UNESCO's intangible heritage list"
+ },
+ "background": {
+  "zh": "小贩中心是各族国人日常用餐和交流的地方。新加坡在 2019 年 3 月提交申请，希望小贩文化获得国际认可，并借此推动传承。",
+  "en": "Hawker centres are where Singaporeans of all races eat and mix every day. Singapore submitted its bid in March 2019, seeking international recognition for hawker culture and a push to keep it alive."
+ },
+ "facts": [
+  {
+   "zh": "2020 年 12 月 16 日，“新加坡小贩文化”被列入联合国教科文组织人类非物质文化遗产代表作名录，是新加坡第一个入选项目。",
+   "en": "On 16 December 2020, Hawker Culture in Singapore was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity, Singapore's first such inscription.",
+   "mark": [
+    "2020 年 12 月 16 日"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "截至 2019 年 3 月，国人送出超过 85 万份支持承诺和 31,000 多条留言。",
+   "en": "As of March 2019, Singaporeans had given over 850,000 pledges of support and over 31,000 messages.",
+   "mark": [
+    "85 万份"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "小贩文化加入了 460 多个已列入名录的项目，117 个缔约国的代表见证了这项决定。",
+   "en": "Hawker culture joined more than 460 elements on the list, with representatives of 117 States Parties witnessing the decision.",
+   "mark": [
+    "460"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "申遗文件把小贩文化描述为“多元文化城市环境中的社区用餐与烹饪习俗”。",
+   "en": "The nomination describes hawker culture as community dining and culinary practices in a multicultural urban context.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "2020 年 12 月，新加坡小贩文化成功列入联合国教科文组织的人类非物质文化遗产代表作名录，申遗期间获得超过 85 万份国人的支持承诺。",
+   "en": "In December 2020, hawker culture was inscribed on UNESCO's intangible heritage list, backed by over 850,000 pledges from Singaporeans."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明小贩中心不只是吃饭的地方，更是各族同桌共食、凝聚情感的公共空间；这样的生活文化，正是多元文化有利于新加坡的最好写照。",
+   "en": "Hawker centres are more than places to eat; they are shared spaces where all races dine together, a clear picture of how multiculturalism benefits Singapore.",
+   "claim": "小贩中心不只是吃饭的地方"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，申遗成功不等于文化就能自然延续；如果年轻人不愿接手小贩生意，这份遗产终究会后继无人。",
+   "en": "But recognition does not guarantee survival; if young people will not take over hawker stalls, the heritage will have no successors."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "小贩文化体现了多元种族共处，也是凝聚国民身份认同的共同记忆。",
+    "en": "Hawker culture embodies multiracial living and shared national identity."
+   }
+  ],
+  "against": [
+   {
+    "zh": "国际认可无法解决传承问题，小贩行业的辛苦让年轻人却步。",
+    "en": "International recognition does not solve succession; the hard work deters young people."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "小贩文化",
+   "en": "hawker culture"
+  },
+  {
+   "zh": "非物质文化遗产",
+   "en": "intangible cultural heritage"
+  },
+  {
+   "zh": "申遗",
+   "en": "to bid for heritage listing"
+  },
+  {
+   "zh": "传承",
+   "en": "to pass on, carry forward"
+  },
+  {
+   "zh": "多元文化",
+   "en": "multiculturalism"
+  },
+  {
+   "zh": "后继无人",
+   "en": "to have no successors"
+  },
+  {
+   "zh": "身份认同",
+   "en": "sense of identity"
+  }
+ ],
+ "useFor": {
+  "zh": "多元文化、国民身份认同、本地饮食与生活方式、文化传承。",
+  "en": "Multiculturalism, national identity, local food and lifestyle, cultural heritage."
+ },
+ "careful": {
+  "zh": "这是 2020 年的事件，引用时写明年份；关于小贩老龄化的数字须另找最新资料。",
+  "en": "This is a 2020 event; give the year, and find current data before citing figures on ageing hawkers."
+ },
+ "sources": [
+  {
+   "publisher": "National Environment Agency",
+   "title": "Hawker Culture is Singapore's first inscription on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity",
+   "date": "2020-12-16",
+   "url": "https://www.nea.gov.sg/media/news/news/index/hawker-culture-is-singapore-s-first-inscription-on-unesco-s-representative-list-of-the-intangible-cultural-heritage-of-humanity",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

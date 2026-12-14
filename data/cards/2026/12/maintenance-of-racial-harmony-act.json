@@ -1,0 +1,145 @@
+{
+ "id": "maintenance-of-racial-harmony-act",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "scope": "sg",
+ "themes": [
+  "cohesion",
+  "governance"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "《维护种族和谐法令》生效，以专门法律守护种族和谐",
+  "en": "A dedicated law to protect racial harmony takes effect"
+ },
+ "background": {
+  "zh": "新加坡原本已有处理种族问题的法律，但分散在不同法令中。国会于 2025 年 2 月通过《维护种族和谐法令》，把相关条文集中起来并加入新保障，法令于 2026 年 9 月 15 日起实施。",
+  "en": "Singapore already had laws on race, but they were spread across different statutes. Parliament passed the Maintenance of Racial Harmony Act in February 2025, bringing them together with new safeguards; it took effect on 15 September 2026."
+ },
+ "facts": [
+  {
+   "zh": "法令于 2025 年 2 月 4 日在国会二读通过，2026 年 9 月 15 日起实施。",
+   "en": "The Bill had its second reading and was passed on 4 February 2025; the Act took effect on 15 September 2026.",
+   "mark": [
+    "2026 年 9 月 15 日"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "内政部长可对制作、传播或散布损害种族和谐内容的人发出限制令。",
+   "en": "The Minister for Home Affairs can issue restraining orders against people who produce, distribute or communicate content that harms racial harmony.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "“社区补救计划”让冒犯他人的人自愿采取补救行动、修补与受伤害社群的关系；完成后，部长不会把案件转交检控，但情节严重的案件不适用。",
+   "en": "Under the Community Remedial Initiative, offenders may voluntarily take steps to mend ties with the community they hurt; on completion the Minister will not refer the case for prosecution, but egregious cases are excluded.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "被指定的种族团体须申报单笔 1 万元或以上的外国或匿名捐款，负责人须是公民或永久居民。",
+   "en": "Designated race-based organisations must declare single foreign or anonymous donations of $10,000 or more, and their responsible officers must be citizens or PRs.",
+   "mark": [
+    "1 万元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "1990 年的《维护宗教和谐法令》基于两个原则：各宗教信徒要宽容克制，宗教与政治要分开。",
+   "en": "The 1990 Maintenance of Religious Harmony Act rests on two principles: followers of all religions should show moderation and tolerance, and religion and politics must be kept apart.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新加坡于 2026 年 9 月实施《维护种族和谐法令》，政府可对损害种族和谐的内容发出限制令，并防范外国势力通过种族团体干预。",
+   "en": "Since September 2026, the Maintenance of Racial Harmony Act lets the government restrain content that harms racial harmony and guard against foreign influence through race-based groups."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明种族和谐不是理所当然的，需要法律作为最后一道防线；而“社区补救计划”着重反思与修补关系，也体现了以教育代替惩罚的精神。",
+   "en": "Racial harmony cannot be taken for granted and needs a legal backstop; the remedial initiative's focus on reflection also shows a preference for education over punishment.",
+   "claim": "种族和谐不是理所当然的"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，法律只能处理严重的个案，日常生活中的偏见和误解，还得靠学校教育和不同族群之间的真诚交往来化解。",
+   "en": "Yet the law only handles serious cases; everyday prejudice must be tackled through education and genuine contact between communities."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "法律为种族和谐提供保障，也防范外国势力利用种族议题分化社会。",
+    "en": "The law protects racial harmony and guards against foreign influence exploiting race to divide society."
+   }
+  ],
+  "against": [
+   {
+    "zh": "法律不能代替教育和交往；真正的团结要从学校和社区的日常互动做起。",
+    "en": "Law cannot replace education and contact; real unity starts with everyday interaction in schools and neighbourhoods."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "种族和谐",
+   "en": "racial harmony"
+  },
+  {
+   "zh": "多元种族",
+   "en": "multiracial"
+  },
+  {
+   "zh": "限制令",
+   "en": "restraining order"
+  },
+  {
+   "zh": "外国势力",
+   "en": "foreign influence"
+  },
+  {
+   "zh": "宽容",
+   "en": "tolerance"
+  },
+  {
+   "zh": "社会凝聚力",
+   "en": "social cohesion"
+  }
+ ],
+ "useFor": {
+  "zh": "团结、多元文化、包容社会、条规与教育的比较。",
+  "en": "Unity, multiculturalism, an inclusive society, rules versus education."
+ },
+ "careful": {
+  "zh": "这是一项政策，写作时陈述事实与正反看法即可，不要对具体群体作出评论。",
+  "en": "This is a policy; state the facts and both views, and avoid comments on particular communities."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Home Affairs",
+   "title": "Maintaining racial and religious harmony",
+   "date": "2026-09-29",
+   "url": "https://www.mha.gov.sg/what-we-do/managing-security-threats/maintaining-racial-and-religious-harmony/",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

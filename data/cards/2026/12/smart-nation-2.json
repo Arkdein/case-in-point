@@ -1,0 +1,136 @@
+{
+ "id": "smart-nation-2",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2024,
+ "scope": "sg",
+ "themes": [
+  "tech"
+ ],
+ "use": [
+  "Q4",
+  "Q1"
+ ],
+ "title": {
+  "zh": "智慧国2.0：信任、增长与社群三大目标",
+  "en": "Smart Nation 2.0: trust, growth and community"
+ },
+ "background": {
+  "zh": "新加坡在 2014 年提出智慧国愿景。十年后，科技环境已大不相同，尤其是生成式人工智能的出现，政府于 2024 年 10 月推出智慧国2.0。",
+  "en": "Singapore set out its Smart Nation vision in 2014. A decade on, with generative AI among the big changes, the government launched Smart Nation 2.0 in October 2024."
+ },
+ "facts": [
+  {
+   "zh": "2024 年 10 月 1 日，黄循财总理宣布智慧国2.0，提出“信任、增长、社群”三大目标。",
+   "en": "On 1 October 2024, Prime Minister Lawrence Wong announced Smart Nation 2.0 with three goals: trust, growth and community.",
+   "mark": [
+    "2024 年 10 月 1 日"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "政府将成立新的网络安全机构，并立法处理网络欺凌、未经同意分享私密图片等严重网络伤害。",
+   "en": "A new online safety agency, backed by legislation, will tackle serious harms such as cyberbullying and the non-consensual sharing of intimate images.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "政府额外拨出 1 亿 2000 万元推动“人工智能促进科学研究”。",
+   "en": "The government added $120 million for AI for Science.",
+   "mark": [
+    "1 亿 2000 万元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "“社群”目标强调数码包容，不让任何人落后，并以科技把国人凝聚在一起。",
+   "en": "The community goal stresses digital inclusion so that no one is left behind, and using technology to bring Singaporeans together.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "2024 年推出的智慧国2.0 以“信任、增长、社群”为目标，政府并成立新机构处理网络欺凌等网络伤害。",
+   "en": "Smart Nation 2.0, launched in 2024, aims for trust, growth and community, with a new agency to tackle harms like cyberbullying."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明智慧国的愿景不只追求科技进步，更重视人们能否安心、公平地使用科技；只有在信任和包容的基础上，科技才能真正让生活更美好。",
+   "en": "Smart Nation is about more than technology; it is about people using it safely and fairly, and only on trust and inclusion can technology improve lives.",
+   "claim": "只有在信任和包容的基础上，科技才能真正让生活更美好"
+  },
+  {
+   "kind": "counter",
+   "zh": "不过，科技发展越快，网络伤害和数码鸿沟也可能越明显，政策能否跟上变化，还有待时间证明。",
+   "en": "But the faster technology moves, the sharper online harms and the digital divide can become; whether policy keeps pace remains to be seen."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "智慧国2.0 兼顾经济增长与网络安全，帮助国人善用科技。",
+    "en": "Smart Nation 2.0 balances growth with online safety and helps people use technology well."
+   }
+  ],
+  "against": [
+   {
+    "zh": "科技带来的风险变化很快，政策和立法往往跟不上。",
+    "en": "Tech risks change fast, and policy and law often lag behind."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "智慧国",
+   "en": "Smart Nation"
+  },
+  {
+   "zh": "人工智能",
+   "en": "artificial intelligence"
+  },
+  {
+   "zh": "网络伤害",
+   "en": "online harms"
+  },
+  {
+   "zh": "数码包容",
+   "en": "digital inclusion"
+  },
+  {
+   "zh": "数码鸿沟",
+   "en": "digital divide"
+  },
+  {
+   "zh": "愿景",
+   "en": "vision"
+  }
+ ],
+ "useFor": {
+  "zh": "智慧国、科技对生活的影响、网络安全、人工智能。",
+  "en": "Smart Nation, technology in daily life, online safety, AI."
+ },
+ "careful": {
+  "zh": "智慧国2.0 是愿景和计划，部分措施仍在推行中，避免写成“已经实现”。",
+  "en": "Smart Nation 2.0 is a vision and plan; some measures are still being rolled out."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Digital Development and Information",
+   "title": "Launch of Smart Nation 2.0",
+   "date": "2024-10-01",
+   "url": "https://www.mddi.gov.sg/newsroom/smart-nation-2-press-release/",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

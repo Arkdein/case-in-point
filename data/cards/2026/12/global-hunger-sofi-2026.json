@@ -1,0 +1,148 @@
+{
+ "id": "global-hunger-sofi-2026",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "intl",
+ "themes": [
+  "global"
+ ],
+ "use": [
+  "Q1"
+ ],
+ "title": {
+  "zh": "全球饥饿人口连续三年减少，非洲成重灾区",
+  "en": "Global hunger falls for a third year, but Africa now bears the most"
+ },
+ "background": {
+  "zh": "联合国五个机构每年联合发表《世界粮食安全和营养状况》报告。2026 年 7 月的报告显示，全球饥饿情况持续改善，但进展缓慢且不均衡。",
+  "en": "Five UN agencies publish The State of Food Security and Nutrition in the World each year. The July 2026 report shows hunger easing, but slowly and unevenly."
+ },
+ "facts": [
+  {
+   "zh": "2025 年全球约有 6 亿 4500 万人面对饥饿，占全球人口 7.8%，低于 2024 年的 8.1%。",
+   "en": "About 645 million people faced hunger in 2025, 7.8% of the world, down from 8.1% in 2024.",
+   "mark": [
+    "6 亿 4500 万人",
+    "7.8%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "约 21 亿人，即全球人口的 25.8%，面对中度或严重的粮食不安全。",
+   "en": "About 2.1 billion people, 25.8% of the world, were moderately or severely food insecure.",
+   "mark": [
+    "21 亿人"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "约 26 亿 9000 万人负担不起健康饮食，占全球人口 32.7%。",
+   "en": "About 2.69 billion people, 32.7%, could not afford a healthy diet.",
+   "mark": [
+    "32.7%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "非洲约有 3 亿 900 万人挨饿，首次超过亚洲的约 2 亿 9200 万人。",
+   "en": "About 309 million people in Africa faced hunger, more than Asia's 292 million for the first time.",
+   "mark": [
+    "3 亿 900 万人"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "报告预计，到 2030 年仍可能有 5 亿 1000 万至 5 亿 2000 万人面对饥饿。",
+   "en": "The report projects 510 to 520 million people may still face hunger in 2030.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "联合国的报告指出，2025 年全球仍有约 6 亿 4500 万人面对饥饿，另有约三分之一的人负担不起健康饮食。",
+   "en": "A UN report found about 645 million people still faced hunger in 2025, and about a third of the world could not afford a healthy diet."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明粮食问题远非“别人的事”；在全球化的世界里，冲突、气候和物价都会牵动各地的饭碗，各国必须携手合作，才能让每个人都吃得饱、吃得好。",
+   "en": "Food insecurity is not someone else's problem; conflict, climate and prices move across borders, so countries must work together to feed everyone.",
+   "claim": "粮食问题远非“别人的事”"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，饥饿人口已连续三年下降，说明国际援助与政策确实有效，问题在于进展太慢，而且集中在部分地区。",
+   "en": "Yet hunger has fallen three years running, so aid and policy do work; the problem is slow, uneven progress."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "全球仍有大量人口挨饿，国际社会有责任加强合作与援助。",
+    "en": "Many still go hungry, so the world must cooperate and give more aid."
+   }
+  ],
+  "against": [
+   {
+    "zh": "饥饿人口正逐年减少，说明努力有成效，关键在于针对重灾区。",
+    "en": "Hunger is falling, so efforts work; the key is to target the worst-hit regions."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "粮食安全",
+   "en": "food security"
+  },
+  {
+   "zh": "饥饿",
+   "en": "hunger"
+  },
+  {
+   "zh": "营养不良",
+   "en": "undernourishment"
+  },
+  {
+   "zh": "健康饮食",
+   "en": "healthy diet"
+  },
+  {
+   "zh": "国际合作",
+   "en": "international cooperation"
+  },
+  {
+   "zh": "贫富差距",
+   "en": "wealth gap"
+  }
+ ],
+ "useFor": {
+  "zh": "全球议题、粮食安全、国际合作、珍惜资源。",
+  "en": "Global issues, food security, international cooperation, valuing resources."
+ },
+ "careful": {
+  "zh": "报告给的是估计数字，写作时可用“约”“估计”等词。",
+  "en": "These are estimates; use words like 约 or 估计."
+ },
+ "sources": [
+  {
+   "publisher": "Food and Agriculture Organization of the United Nations",
+   "title": "UN report: Global hunger levels ease for third consecutive year as regional disparities persist",
+   "date": "2026-07-21",
+   "url": "https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

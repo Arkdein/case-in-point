@@ -1,0 +1,156 @@
+{
+ "id": "recycling-rate-semakau",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "sg",
+ "themes": [
+  "environment"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "循环再造率下滑，实马高垃圾埋置场约 2035 年填满",
+  "en": "Recycling falls behind as Semakau Landfill nears capacity"
+ },
+ "background": {
+  "zh": "新加坡只有一个垃圾埋置场——实马高垃圾埋置场。政府在 2019 年推出零废料总蓝图，希望提高循环再造率，延长埋置场的使用年限。",
+  "en": "Singapore has only one landfill, at Semakau. The 2019 Zero Waste Masterplan aims to raise recycling and make the landfill last longer."
+ },
+ "facts": [
+  {
+   "zh": "2025 年整体循环再造率为 52%，低于 2019 年的 59%。",
+   "en": "The overall recycling rate was 52% in 2025, down from 59% in 2019.",
+   "mark": [
+    "52%",
+    "59%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "家庭废料的循环再造率从 2019 年的 17% 跌至 2025 年的 11%。",
+   "en": "The domestic recycling rate fell from 17% in 2019 to 11% in 2025.",
+   "mark": [
+    "11%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "政府的目标是在 2030 年把整体循环再造率提高到 70%。",
+   "en": "The target is a 70% overall recycling rate by 2030.",
+   "mark": [
+    "70%"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "按目前的废料产生速度，实马高垃圾埋置场大约在 2035 年就会填满。",
+   "en": "At current rates, Semakau Landfill will run out of space around 2035.",
+   "mark": [
+    "2035 年"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "政府正在检讨零废料总蓝图，预计 2027 年推出更新版本；饮料容器回收计划也已于 2026 年推出。",
+   "en": "The masterplan is being reviewed, with a refreshed plan expected in 2027; a beverage container return scheme launched in 2026.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "根据永续发展与环境部的数据，2025 年家庭废料的循环再造率只有 11%，比 2019 年的 17% 还低。",
+   "en": "MSE figures show the domestic recycling rate was only 11% in 2025, below 17% in 2019."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明多年来的宣传教育并没有真正改变家庭的回收习惯；面对埋置场约 2035 年就会填满的现实，单靠呼吁已不足够，需要更明确的制度来推动。",
+   "en": "Years of campaigns have not changed household habits; with the landfill filling by about 2035, appeals alone are not enough and clearer rules are needed.",
+   "claim": "单靠呼吁已不足够"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，制度要有效，也离不开教育：如果居民不知道怎样正确分类，回收箱里的物品受到污染，再严格的规定也难以提高回收率。",
+   "en": "But rules also need education: if residents do not sort correctly, contaminated recyclables undermine even strict rules."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "回收率下滑而埋置场空间有限，需要更有约束力的条规，例如饮料容器回收计划。",
+    "en": "With recycling falling and landfill space limited, binding rules such as container return schemes are needed."
+   }
+  ],
+  "against": [
+   {
+    "zh": "回收要做得好，居民必须懂得正确分类，教育仍是基础。",
+    "en": "Good recycling needs residents who sort correctly, so education remains the foundation."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "循环再造",
+   "en": "recycling"
+  },
+  {
+   "zh": "垃圾埋置场",
+   "en": "landfill"
+  },
+  {
+   "zh": "零废料",
+   "en": "zero waste"
+  },
+  {
+   "zh": "分类",
+   "en": "to sort"
+  },
+  {
+   "zh": "资源",
+   "en": "resources"
+  },
+  {
+   "zh": "刻不容缓",
+   "en": "extremely urgent"
+  }
+ ],
+ "useFor": {
+  "zh": "条规与教育的比较、绿色环境、个人习惯与公民责任。",
+  "en": "Rules versus education, a green environment, personal habits and civic duty."
+ },
+ "careful": {
+  "zh": "整体回收率包括工业废料，家庭回收率要低得多，两者不要混用。",
+  "en": "The overall rate includes industrial waste; the household rate is far lower, so do not mix them."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Sustainability and the Environment",
+   "title": "Catalyst 2026 – speech by Dr Janil Puthucheary",
+   "date": "2026-06-17",
+   "url": "https://www.mse.gov.sg/latest-news/catalyst-2026---dr-janil-puthucheary/",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "Ministry of Sustainability and the Environment",
+   "title": "Waste management",
+   "date": "2026-12-14",
+   "url": "https://www.mse.gov.sg/policies/waste-management/",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

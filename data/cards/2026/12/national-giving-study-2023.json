@@ -1,0 +1,149 @@
+{
+ "id": "national-giving-study-2023",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2023,
+ "scope": "sg",
+ "themes": [
+  "cohesion",
+  "youth"
+ ],
+ "use": [
+  "Q1"
+ ],
+ "title": {
+  "zh": "参与义工的人多了，但每人投入的时间少了",
+  "en": "More people volunteer, but each gives less time"
+ },
+ "background": {
+  "zh": "全国志愿与慈善中心每两三年调查一次国人的捐款和义工情况。2024 年 6 月公布的 2023 年调查显示，疫情后义工率明显回升。",
+  "en": "The National Volunteer and Philanthropy Centre surveys giving and volunteering every two to three years. Its 2023 study, released in June 2024, showed volunteering recovering after the pandemic."
+ },
+ "facts": [
+  {
+   "zh": "义工率从 2021 年的 22% 回升到 2023 年的 30%。",
+   "en": "The volunteering rate rose from 22% in 2021 to 30% in 2023.",
+   "mark": [
+    "22%",
+    "30%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "捐款率保持稳定，2023 年为 62%，2021 年为 60%。",
+   "en": "The donation rate held steady at 62% in 2023, against 60% in 2021.",
+   "mark": [
+    "62%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "每人平均义工时数从 12 小时降至 9 小时，捐款中位数从 200 元降至 100 元。",
+   "en": "Average volunteering hours fell from 12 to 9, and the median donation from $200 to $100.",
+   "mark": [
+    "12 小时降至 9 小时"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "没有捐款的人当中，32% 表示担心遇到诈骗。",
+   "en": "Among people who did not donate, 32% said they feared scams.",
+   "mark": [
+    "32%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "青年比其他年龄层更常通过联署、在网上表达意见或参与讨论等方式参与公益。",
+   "en": "Young people were more likely than others to give through petitions, online opinions or discussions.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "全国志愿与慈善中心的调查显示，2023 年有 30% 的国人参与义工活动，比 2021 年的 22% 明显增加。",
+   "en": "NVPC found 30% of people volunteered in 2023, up clearly from 22% in 2021."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明越来越多人愿意走出舒适圈、亲身接触需要帮助的人；正是在这些接触中，我们才更能体会他人的处境，学会体谅。",
+   "en": "More people are stepping out to meet those in need, and it is through such contact that we learn to understand and empathise.",
+   "claim": "在这些接触中，我们才更能体会他人的处境"
+  },
+  {
+   "kind": "counter",
+   "zh": "不过，每人平均的义工时数却从 12 小时减至 9 小时，可见参与面广了，投入却浅了；蜻蜓点水式的义工，未必能真正培养同理心。",
+   "en": "But average hours fell from 12 to 9: participation is wider but shallower, and brief, one-off volunteering may not build real empathy."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "义工率回升，显示社会关怀的风气仍在，越来越多人愿意付出。",
+    "en": "Rising volunteering shows a caring culture and a growing willingness to give."
+   }
+  ],
+  "against": [
+   {
+    "zh": "投入时间减少，义工可能流于形式；捐款意愿也受诈骗担忧影响。",
+    "en": "Less time per person may make volunteering superficial, and fear of scams holds back donations."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "义工",
+   "en": "volunteer work"
+  },
+  {
+   "zh": "体谅",
+   "en": "to be understanding"
+  },
+  {
+   "zh": "同理心",
+   "en": "empathy"
+  },
+  {
+   "zh": "回馈社会",
+   "en": "to give back to society"
+  },
+  {
+   "zh": "蜻蜓点水",
+   "en": "superficial, only touching the surface"
+  },
+  {
+   "zh": "关怀",
+   "en": "care, concern"
+  }
+ ],
+ "useFor": {
+  "zh": "义工活动、社会关怀、青少年品格、诈骗对公益的影响。",
+  "en": "Volunteering, a caring society, youth character, scams and giving."
+ },
+ "careful": {
+  "zh": "这是 2023 年的调查，新一轮数据公布后应改用最新数字。",
+  "en": "These are 2023 figures; use newer ones once the next study is released."
+ },
+ "sources": [
+  {
+   "publisher": "National Volunteer and Philanthropy Centre",
+   "title": "Giving in Singapore remains resilient, according to NVPC's National Giving Study 2023",
+   "date": "2024-06-12",
+   "url": "https://nvpc.org.sg/?p=9881",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

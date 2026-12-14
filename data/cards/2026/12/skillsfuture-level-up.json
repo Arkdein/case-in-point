@@ -1,0 +1,142 @@
+{
+ "id": "skillsfuture-level-up",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "sg",
+ "themes": [
+  "work",
+  "youth"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "技能创前程提升计划：中年人重新进修",
+  "en": "SkillsFuture Level-Up: mid-career Singaporeans go back to learning"
+ },
+ "background": {
+  "zh": "科技和经济变化快，许多工作所需的技能不断更新。政府在 2024 年推出技能创前程提升计划，鼓励 40 岁及以上的国人进行较长期的进修或转换跑道。",
+  "en": "Technology and the economy change fast, and job skills keep shifting. In 2024 the government launched the SkillsFuture Level-Up Programme to help Singaporeans aged 40 and above take on substantial training or switch careers."
+ },
+ "facts": [
+  {
+   "zh": "从 2024 年 5 月 1 日起，40 岁及以上的公民获得 4000 元技能创前程培训补助额。",
+   "en": "From 1 May 2024, citizens aged 40 and above received a $4,000 SkillsFuture Credit top-up.",
+   "mark": [
+    "4000 元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "计划实施第一年，超过 36,000 名公民使用了这笔补助额，申领总额超过 2400 万元。",
+   "en": "In the first year, over 36,000 citizens used the credit, with claims of more than $24 million.",
+   "mark": [
+    "36,000"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "从 2025 年 5 月起，全职进修者可领取过去 12 个月平均收入的 50% 作为培训津贴，每月最高 3000 元，终身最多 24 个月。",
+   "en": "From May 2025, full-time trainees can get 50% of their average income over the past 12 months as an allowance, up to $3,000 a month and 24 months in a lifetime.",
+   "mark": [
+    "50%",
+    "3000 元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "在近 4300 名原本失业的职业转换课程学员中，约 55% 在结业后六个月内找到新工作。",
+   "en": "About 55% of nearly 4,300 previously unemployed career-transition trainees found new jobs within six months of finishing.",
+   "mark": [
+    "55%"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "教育部的数据显示，技能创前程提升计划推出第一年，就有超过 36,000 名 40 岁以上的国人用补助额进修。",
+   "en": "MOE figures show over 36,000 Singaporeans aged 40 and above used the Level-Up credit in its first year."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明终身学习已不只是口号；在变化迅速的时代，勇于在中年重新出发，才能让自己的技能跟上社会的需要。",
+   "en": "Lifelong learning is more than a slogan; in fast-changing times, daring to start again mid-career keeps skills relevant.",
+   "claim": "勇于在中年重新出发，才能让自己的技能跟上社会的需要"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，进修不等于保证就业：原本失业的转职学员中，约有 45% 在半年内仍未找到工作，可见培训还需要配合企业的聘用意愿。",
+   "en": "But training does not guarantee a job: about 45% of previously unemployed trainees still had none after six months, so training must be matched by employers willing to hire."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "政府提供资金和津贴，降低了中年人进修的门槛，有助于他们适应经济转型。",
+    "en": "Funding and allowances lower the barrier to mid-career training and help workers adapt."
+   }
+  ],
+  "against": [
+   {
+    "zh": "培训成效因人而异，仍有不少学员未能顺利转换工作。",
+    "en": "Results vary, and many trainees still struggle to change jobs."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "终身学习",
+   "en": "lifelong learning"
+  },
+  {
+   "zh": "转换跑道",
+   "en": "to switch careers"
+  },
+  {
+   "zh": "进修",
+   "en": "to upskill, further one's studies"
+  },
+  {
+   "zh": "培训津贴",
+   "en": "training allowance"
+  },
+  {
+   "zh": "与时俱进",
+   "en": "to keep up with the times"
+  },
+  {
+   "zh": "就业",
+   "en": "employment"
+  }
+ ],
+ "useFor": {
+  "zh": "终身学习、勇于探索新领域、科技带来的工作变化。",
+  "en": "Lifelong learning, exploring new fields, technology changing work."
+ },
+ "careful": {
+  "zh": "4000 元补助只发给 40 岁及以上的公民，不适合写成“所有人都能领取”。",
+  "en": "The $4,000 top-up is only for citizens aged 40 and above, not everyone."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Education",
+   "title": "Career impact of SkillsFuture credits, Mid-Career Training Allowance and Level-Up Programme (parliamentary reply)",
+   "date": "2025-09-25",
+   "url": "https://www.moe.gov.sg/news/parliamentary-replies/20250925-career-impact-of-skillsfuture-credits-mid-career-training-allowance-and-level-up-programme",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

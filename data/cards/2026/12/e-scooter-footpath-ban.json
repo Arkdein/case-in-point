@@ -1,0 +1,141 @@
+{
+ "id": "e-scooter-footpath-ban",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2019,
+ "scope": "sg",
+ "themes": [
+  "governance",
+  "tech"
+ ],
+ "use": [
+  "Q1"
+ ],
+ "title": {
+  "zh": "电动踏板车禁止在人行道上行驶",
+  "en": "E-scooters banned from footpaths"
+ },
+ "background": {
+  "zh": "电动踏板车一度在新加坡十分流行，但涉及行人的事故和违例不断增加，令行人，尤其是老人和小孩感到不安。陆路交通管理局在检讨后决定禁止它们在人行道上行驶。",
+  "en": "E-scooters became popular in Singapore, but rising accidents and offences worried pedestrians, especially the old and young. After a safety review, the LTA banned them from footpaths."
+ },
+ "facts": [
+  {
+   "zh": "从 2019 年 11 月 5 日起，电动踏板车不得在任何人行道上行驶，只能使用脚车道和公园连道。",
+   "en": "From 5 November 2019, e-scooters were banned from all footpaths and may only use cycling paths and park connectors.",
+   "mark": [
+    "2019 年 11 月 5 日"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "从 2020 年 1 月 1 日起严格执法，违者可被罚款最高 2000 元或监禁最长三个月，或两者兼施。",
+   "en": "From 1 January 2020, offenders faced fines of up to $2,000 and/or up to three months' jail.",
+   "mark": [
+    "2000 元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "当时全岛约有 440 公里脚车道，计划在 2025 年扩展到 750 公里，2030 年增加到原来的三倍。",
+   "en": "There were about 440 km of cycling paths, with plans to reach 750 km by 2025 and triple the length by 2030.",
+   "mark": [
+    "440 公里",
+    "750 公里"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "在 10 万辆已注册的电动踏板车中，至少 8 万辆不符合安全标准，从 2020 年 7 月起不得在公共道路使用。",
+   "en": "Of 100,000 registered e-scooters, at least 80,000 did not meet the safety standard and could not be used on public paths from July 2020.",
+   "mark": [
+    "8 万辆"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "陆路交通管理局在 2019 年 11 月禁止电动踏板车在人行道上行驶，违者最高可被罚款 2000 元或监禁三个月。",
+   "en": "The LTA banned e-scooters from footpaths in November 2019, with fines of up to $2,000 or three months' jail."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明当新科技威胁到公众安全时，政府必须果断立规；人行道属于每一个人，行人的安全理应优先于少数使用者的方便。",
+   "en": "When new technology threatens public safety, the government must act firmly; footpaths belong to everyone, and pedestrians' safety comes before some users' convenience.",
+   "claim": "行人的安全理应优先于少数使用者的方便"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，禁令推行得相当突然，许多依靠电动踏板车代步或谋生的人一时失去工具，政策在保障安全的同时，也应顾及受影响者的过渡安排。",
+   "en": "But the ban came suddenly, and many who relied on e-scooters to travel or earn a living lost them overnight; safety rules should also plan for those affected."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "禁令保障了行人，尤其是老人和小孩的安全，显示公共空间要以安全为先。",
+    "en": "The ban protects pedestrians, especially the old and young, putting safety first in public spaces."
+   }
+  ],
+  "against": [
+   {
+    "zh": "禁令影响依赖电动踏板车谋生的人，政府应提供更充分的过渡与支援。",
+    "en": "It hit people who earned a living with e-scooters, who needed more transition support."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "电动踏板车",
+   "en": "e-scooter"
+  },
+  {
+   "zh": "人行道",
+   "en": "footpath"
+  },
+  {
+   "zh": "脚车道",
+   "en": "cycling path"
+  },
+  {
+   "zh": "公共安全",
+   "en": "public safety"
+  },
+  {
+   "zh": "执法",
+   "en": "enforcement"
+  },
+  {
+   "zh": "当机立断",
+   "en": "to decide decisively"
+  }
+ ],
+ "useFor": {
+  "zh": "政府决策、公共安全、科技与规则、个人方便与公众利益。",
+  "en": "Government decisions, public safety, technology and rules, convenience versus the public good."
+ },
+ "careful": {
+  "zh": "这是 2019 年的政策，引用时写明年份；禁令只针对人行道，不是全面禁止电动踏板车。",
+  "en": "This is a 2019 policy; give the year, and note it bans footpath use, not e-scooters entirely."
+ },
+ "sources": [
+  {
+   "publisher": "Land Transport Authority",
+   "title": "E-scooters to be prohibited on all footpaths following safety review",
+   "date": "2019-11-04",
+   "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2019/11/1/e-scooters_tobe_prohibited_on_allfootpaths_following_safety_review.html",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

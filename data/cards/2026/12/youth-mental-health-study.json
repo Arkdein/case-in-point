@@ -1,0 +1,146 @@
+{
+ "id": "youth-mental-health-study",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2024,
+ "scope": "sg",
+ "themes": [
+  "youth",
+  "family"
+ ],
+ "use": [
+  "Q1"
+ ],
+ "title": {
+  "zh": "约三分之一青年曾出现严重的情绪困扰症状",
+  "en": "About one in three young people report severe symptoms of distress"
+ },
+ "background": {
+  "zh": "心理卫生学院与卫生部等机构合作进行全国青年心理健康研究，调查 15 至 35 岁青年的心理状况，结果于 2024 年 9 月公布。政府在 2023 年 10 月推出全国心理健康与福祉策略，从学校、社区到医疗系统提供支援。",
+  "en": "The Institute of Mental Health, with MOH and partners, ran the National Youth Mental Health Study of people aged 15 to 35; findings came out in September 2024. A national mental health and well-being strategy, launched in October 2023, adds support in schools, the community and healthcare."
+ },
+ "facts": [
+  {
+   "zh": "约三分之一的 15 至 35 岁青年表示，曾出现严重或极严重的抑郁、焦虑或压力症状。",
+   "en": "About one in three people aged 15 to 35 reported severe or extremely severe symptoms of depression, anxiety and/or stress.",
+   "mark": [
+    "约三分之一"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "研究特别检视了与症状相关的因素，包括过度使用社交媒体、对身材的忧虑和网络欺凌。",
+   "en": "The study looked at factors linked to symptoms, including excessive social media use, body-shape concerns and cyberbullying.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "抗逆力、社会支持和自尊心较高的青年，出现严重症状的可能性较低。",
+   "en": "Resilience, social support and self-esteem were linked to a lower likelihood of severe symptoms.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "另一项针对 10 至 18 岁青少年的研究发现，约三分之一有内化症状，但只有 12% 符合心理疾病的诊断标准。",
+   "en": "A separate study of 10- to 18-year-olds found about one in three had internalising symptoms, but only 12% met the criteria for a mental health disorder.",
+   "mark": [
+    "12%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "青年心理健康外展服务 CHAT 已支援超过 7600 名高风险青年。",
+   "en": "The youth mental health service CHAT has supported over 7,600 at-risk youths.",
+   "mark": [
+    "7600"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "根据心理卫生学院的全国调查，约三分之一的本地青年曾出现严重的抑郁、焦虑或压力症状。",
+   "en": "A national IMH study found about a third of young people here had severe symptoms of depression, anxiety or stress."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明青少年的压力问题不是个别现象，必须从学校、家庭和社区多方面着手；而研究同时显示，抗逆力和社会支持能降低风险，可见减压的关键在于让青年感到有人可以依靠。",
+   "en": "Youth stress is widespread and needs action on many fronts; resilience and social support lower the risk, so the key is making young people feel they have someone to turn to.",
+   "claim": "减压的关键在于让青年感到有人可以依靠"
+  },
+  {
+   "kind": "counter",
+   "zh": "不过，自我报告的症状不等于患上心理疾病：针对 10 至 18 岁青少年的研究中，只有 12% 符合诊断标准，因此不宜把青年一概描绘成“脆弱的一代”。",
+   "en": "But self-reported symptoms are not disorders: only 12% of 10- to 18-year-olds met diagnostic criteria, so youths should not be painted as a fragile generation."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "青年压力普遍，社会应通过更多途径帮助他们减压，例如加强学校辅导和同伴支援。",
+    "en": "Youth stress is common, so society should offer more ways to cope, such as school counselling and peer support."
+   }
+  ],
+  "against": [
+   {
+    "zh": "症状是自我报告的，不等于疾病；过分强调问题，也可能忽视青年自身的抗逆力。",
+    "en": "Symptoms were self-reported and are not diagnoses; over-stating the problem can overlook young people's own resilience."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "心理健康",
+   "en": "mental health"
+  },
+  {
+   "zh": "抗逆力",
+   "en": "resilience"
+  },
+  {
+   "zh": "社会支持",
+   "en": "social support"
+  },
+  {
+   "zh": "网络欺凌",
+   "en": "cyberbullying"
+  },
+  {
+   "zh": "自尊心",
+   "en": "self-esteem"
+  },
+  {
+   "zh": "同伴支援",
+   "en": "peer support"
+  }
+ ],
+ "useFor": {
+  "zh": "青少年压力、心理健康、社交媒体、学校与家庭的角色。",
+  "en": "Youth stress, mental health, social media, the role of schools and families."
+ },
+ "careful": {
+  "zh": "写作时就事论事，不要渲染个人经历，也不要把“症状”写成“患病”。",
+  "en": "Keep to the facts, and do not equate symptoms with illness."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Health",
+   "title": "Whole-of-society efforts to support mental health and well-being of youths in Singapore",
+   "date": "2024-09-19",
+   "url": "https://www.moh.gov.sg/news-highlights/details/whole-of-society-efforts-to-support-mental-health-and-well-being-of-youths-in-singapore",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

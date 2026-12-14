@@ -1,0 +1,131 @@
+{
+ "id": "super-aged-society",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "scope": "sg",
+ "themes": [
+  "family"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "新加坡正式进入超老龄社会",
+  "en": "Singapore becomes a super-aged society"
+ },
+ "background": {
+  "zh": "生育率低、寿命延长，让新加坡人口迅速老化。根据联合国的定义，65 岁及以上人口达到 21%，就是“超老龄社会”。",
+  "en": "Low birth rates and longer lives are ageing Singapore quickly. Under the UN definition, a society is super-aged once 21% of its people are 65 or older."
+ },
+ "facts": [
+  {
+   "zh": "2026 年 6 月，65 岁及以上的公民占 21.4%，十年前的 2016 年只有 13.7%。",
+   "en": "In June 2026, 21.4% of citizens were 65 or older, against 13.7% in 2016.",
+   "mark": [
+    "21.4%",
+    "13.7%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "联合国把 65 岁及以上人口达到 21% 的国家定义为超老龄社会，新加坡已越过这条线。",
+   "en": "The UN defines a country as super-aged once 21% of its population is 65 or older; Singapore has crossed that line.",
+   "mark": [
+    "21%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "预计到 2035 年，每四名公民中就有超过一人年满 65 岁。",
+   "en": "By 2035, more than one in four citizens is expected to be 65 or older.",
+   "mark": [
+    "2035 年"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "根据国家人口及人才署的数据，2026 年 65 岁及以上的公民已占 21.4%，新加坡正式成为超老龄社会。",
+   "en": "Official figures show 21.4% of citizens were 65 or older in 2026, making Singapore a super-aged society."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明照顾乐龄人士已不只是个别家庭的责任，而是整个社会必须共同面对的课题；如何让年长者活得健康、有尊严，将决定我们社会的温度。",
+   "en": "Caring for seniors is now a challenge for the whole of society, not just families; how well they live will define the warmth of our society.",
+   "claim": "照顾乐龄人士已不只是个别家庭的责任"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，“老龄化”不应只被视为负担；许多年长者身体健康、经验丰富，只要提供合适的机会，他们同样能贡献社会。",
+   "en": "Yet ageing should not be seen only as a burden; many seniors are healthy and experienced, and can contribute given the right opportunities."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "人口老化加重照顾和医疗的需求，社会必须及早规划。",
+    "en": "Ageing raises care and healthcare needs, so society must plan early."
+   }
+  ],
+  "against": [
+   {
+    "zh": "年长者也是资源，积极乐龄能让他们继续工作和参与社区。",
+    "en": "Seniors are also a resource; active ageing lets them keep working and contributing."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "超老龄社会",
+   "en": "super-aged society"
+  },
+  {
+   "zh": "乐龄人士",
+   "en": "seniors"
+  },
+  {
+   "zh": "人口老化",
+   "en": "population ageing"
+  },
+  {
+   "zh": "生育率",
+   "en": "fertility rate"
+  },
+  {
+   "zh": "安享晚年",
+   "en": "to enjoy one's old age in peace"
+  },
+  {
+   "zh": "积极乐龄",
+   "en": "active ageing"
+  }
+ ],
+ "useFor": {
+  "zh": "乐龄生活、照顾父母、安享晚年、人口政策。",
+  "en": "Ageing well, caring for parents, enjoying old age, population policy."
+ },
+ "careful": {
+  "zh": "21.4% 指的是公民人口，不是全国总人口。",
+  "en": "21.4% refers to citizens, not the total population."
+ },
+ "sources": [
+  {
+   "publisher": "National Population and Talent Division",
+   "title": "Longevity (population trends)",
+   "date": "2026-12-14",
+   "url": "https://www.population.gov.sg/our-population/population-trends/longevity/",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "scams-2025",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "sg",
+ "themes": [
+  "tech",
+  "governance"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "诈骗案减少，但每宗损失反而上升",
+  "en": "Scam cases fall, but losses per case rise"
+ },
+ "background": {
+  "zh": "诈骗是新加坡最常见的罪案之一。警方于 2026 年 2 月发布 2025 年诈骗与网络罪案报告，显示案件数和损失金额都比前一年下降，但情况仍令人担忧。",
+  "en": "Scams are among Singapore's most common crimes. The police's report on 2025, released in February 2026, showed fewer cases and smaller losses than the year before, though the problem remains serious."
+ },
+ "facts": [
+  {
+   "zh": "2025 年诈骗和网络罪案共 41,974 宗，比前一年减少 24.8%。",
+   "en": "There were 41,974 scam and cybercrime cases in 2025, down 24.8% from the year before.",
+   "mark": [
+    "41,974",
+    "24.8%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "诈骗损失从 2024 年的 11 亿元降至 2025 年的 9 亿 1310 万元，减少约 18%。",
+   "en": "Scam losses fell from $1.1 billion in 2024 to $913.1 million in 2025, about 18% less.",
+   "mark": [
+    "9 亿 1310 万元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "每宗案件的损失中位数却从 1389 元增至 1644 元。",
+   "en": "Yet the median loss per case rose from $1,389 to $1,644.",
+   "mark": [
+    "1389 元",
+    "1644 元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "30 至 49 岁的成年人是最大的受害群体，约占 36.1%；年长受害者的平均损失最高，每人 37,053 元。",
+   "en": "Adults aged 30 to 49 were the largest group of victims, about 36.1%; elderly victims lost the most on average, $37,053 each.",
+   "mark": [
+    "36.1%",
+    "37,053"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "警方反诈骗指挥部追回超过 1 亿 1700 万元非加密货币诈骗款项，并协助避免至少 3 亿 4800 万元的潜在损失。",
+   "en": "The police Anti-Scam Command recovered over $117 million in non-crypto scam proceeds and helped prevent at least $348 million in potential losses.",
+   "mark": [
+    "1 亿 1700 万元"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "据新加坡警察部队统计，2025 年诈骗和网络罪案比前一年减少了 24.8%，损失金额也降至约 9 亿元。",
+   "en": "Police figures show scams and cybercrime fell 24.8% in 2025, with losses down to about $900 million."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明执法与公众教育双管齐下确实奏效；然而每宗损失的中位数不降反升，提醒我们科技越方便，提高警惕就越不能松懈。",
+   "en": "Enforcement plus education is working; but the median loss is rising, a reminder that convenience demands more vigilance, not less.",
+   "claim": "执法与公众教育双管齐下确实奏效"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，一年仍有超过 9 亿元落入骗子手中，单靠政府打击远远不够，每个人都必须学会辨识骗局。",
+   "en": "Still, over $900 million was lost in a year, so government action alone is not enough; everyone must learn to spot scams."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "政府的执法和教育措施有效降低了诈骗案件和损失。",
+    "en": "Enforcement and public education have reduced scam cases and losses."
+   }
+  ],
+  "against": [
+   {
+    "zh": "损失金额仍然庞大，每宗损失还在上升，说明个人警觉同样重要。",
+    "en": "Losses remain huge and are rising per case, so personal vigilance matters as much."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "诈骗",
+   "en": "scam"
+  },
+  {
+   "zh": "网络罪案",
+   "en": "cybercrime"
+  },
+  {
+   "zh": "中位数",
+   "en": "median"
+  },
+  {
+   "zh": "受害者",
+   "en": "victim"
+  },
+  {
+   "zh": "提高警惕",
+   "en": "to stay alert"
+  },
+  {
+   "zh": "双管齐下",
+   "en": "a two-pronged approach"
+  }
+ ],
+ "useFor": {
+  "zh": "科技的利与弊、网络安全意识、政府与个人的责任。",
+  "en": "Pros and cons of technology, online safety, the roles of government and individuals."
+ },
+ "careful": {
+  "zh": "案件数和损失金额是两回事，引用时要说清楚是哪一个数字。",
+  "en": "Case numbers and amounts lost are different measures; say which one you mean."
+ },
+ "sources": [
+  {
+   "publisher": "Singapore Police Force",
+   "title": "Scams and cybercrime fell by almost a quarter in 2025",
+   "date": "2026-02-25",
+   "url": "https://www.police.gov.sg/media-hub/police-life/2026/02/scams-and-cybercrime-fell-by-almost-a-quarter-in-2025",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

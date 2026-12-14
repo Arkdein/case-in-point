@@ -1,0 +1,141 @@
+{
+ "id": "healthier-sg",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "scope": "sg",
+ "themes": [
+  "family"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "健康SG：从“治病”转向“防病”",
+  "en": "Healthier SG: shifting from treating illness to preventing it"
+ },
+ "background": {
+  "zh": "卫生部在 2023 年 7 月推出健康SG，鼓励 40 岁及以上的居民固定看同一名家庭医生，并制定个人健康计划，以预防为主。",
+  "en": "MOH launched Healthier SG in July 2023, encouraging residents aged 40 and above to stay with one family doctor and follow a personal health plan focused on prevention."
+ },
+ "facts": [
+  {
+   "zh": "截至 2026 年 5 月，超过 140 万名居民参加了健康SG，占合格人口的 59%。",
+   "en": "By May 2026, over 1.4 million residents had enrolled in Healthier SG, 59% of those eligible.",
+   "mark": [
+    "140 万",
+    "59%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "参加者当中，83% 已完成第一次健康计划咨询。",
+   "en": "83% of enrollees have completed their first health plan consultation.",
+   "mark": [
+    "83%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2025 年须做年度复检的参加者中，66% 完成了复检。",
+   "en": "66% of enrollees due for an annual check-in in 2025 completed it.",
+   "mark": [
+    "66%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "全国有超过 1100 家诊所参与健康SG 计划。",
+   "en": "More than 1,100 clinics take part in Healthier SG.",
+   "mark": [
+    "1100"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "卫生部的数据显示，截至 2026 年 5 月，已有超过 140 万名居民参加健康SG，占合格人口的 59%。",
+   "en": "MOH figures show over 1.4 million residents, 59% of those eligible, had joined Healthier SG by May 2026."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明越来越多人明白，健康的身体要靠平时的预防和管理，而不是等生病了才求医；有了健康，才谈得上幸福的生活。",
+   "en": "More people see that good health comes from everyday prevention, not waiting for illness, and health is the basis of a happy life.",
+   "claim": "健康的身体要靠平时的预防和管理"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，仍有约四成合格居民没有参加，到期复检的人当中也有约三分之一没有完成，可见改变健康习惯并不容易。",
+   "en": "Still, about 40% of eligible residents have not joined, and about a third of those due skipped their check-in, so changing habits is hard."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "预防性医疗能及早发现问题，减轻个人和国家的医疗负担。",
+    "en": "Preventive care catches problems early and eases the burden on individuals and the state."
+   }
+  ],
+  "against": [
+   {
+    "zh": "计划能否成功取决于个人是否持之以恒，参与率和复检率仍有提升空间。",
+    "en": "Success depends on personal follow-through; enrolment and check-in rates can still improve."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "预防",
+   "en": "prevention"
+  },
+  {
+   "zh": "家庭医生",
+   "en": "family doctor"
+  },
+  {
+   "zh": "健康计划",
+   "en": "health plan"
+  },
+  {
+   "zh": "复检",
+   "en": "follow-up check"
+  },
+  {
+   "zh": "持之以恒",
+   "en": "to persevere"
+  },
+  {
+   "zh": "医疗负担",
+   "en": "healthcare burden"
+  }
+ ],
+ "useFor": {
+  "zh": "健康与幸福、乐龄生活、个人责任与政府政策。",
+  "en": "Health and happiness, ageing well, personal responsibility and policy."
+ },
+ "careful": {
+  "zh": "健康SG 只针对 40 岁及以上的居民，不能写成“全民参与”。",
+  "en": "Healthier SG is for residents aged 40 and above, not the whole population."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Health",
+   "title": "One-time 1,500 Healthier SG Healthpoints benefit to encourage regular health plan check-ins",
+   "date": "2026-06-30",
+   "url": "https://www.moh.gov.sg/newsroom/one-time-1-500-healthier-sg-healthpoints-benefit-to-encourage-regular-health-plan-check-ins-/",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

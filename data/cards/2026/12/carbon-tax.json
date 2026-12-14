@@ -1,0 +1,143 @@
+{
+ "id": "carbon-tax",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "scope": "sg",
+ "themes": [
+  "environment",
+  "governance"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "碳税逐步上调，以价格推动减排",
+  "en": "A rising carbon tax puts a price on emissions"
+ },
+ "background": {
+  "zh": "新加坡在 2019 年成为东南亚第一个征收碳税的国家，向排放量大的设施收税，让排放温室气体须付出代价，推动企业减排。",
+  "en": "In 2019 Singapore became the first country in Southeast Asia to tax carbon, charging large emitters so that greenhouse gas emissions carry a cost and firms cut them."
+ },
+ "facts": [
+  {
+   "zh": "碳税从 2019 年开始实施，最初每吨 5 元，2024 年提高到 25 元，2026 年起再提高到 45 元。",
+   "en": "The tax began in 2019 at $5 a tonne, rose to $25 in 2024 and to $45 from 2026.",
+   "mark": [
+    "5 元",
+    "25 元",
+    "45 元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "政府计划在 2030 年前把碳税提高到每吨 50 至 80 元。",
+   "en": "The government aims to reach $50 to $80 a tonne by 2030.",
+   "mark": [
+    "50 至 80 元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "每年直接排放 25,000 吨或以上温室气体的设施须缴碳税，约 50 个设施的排放占全国总排放约七成。",
+   "en": "Facilities emitting 25,000 tonnes or more a year pay the tax; about 50 facilities cover around 70% of national emissions.",
+   "mark": [
+    "七成"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "碳税提高到 45 元后，一般四房式组屋每月电费估计增加约 3 元；政府通过水电费回扣等措施帮助家庭。",
+   "en": "At $45, the average 4-room HDB flat's utility bill is estimated to rise by about $3 a month; U-Save rebates help households.",
+   "mark": [
+    "3 元"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新加坡的碳税从 2019 年每吨 5 元，逐步提高到 2026 年的 45 元，并计划在 2030 年前达到 50 至 80 元。",
+   "en": "Singapore's carbon tax rose from $5 a tonne in 2019 to $45 in 2026, heading for $50 to $80 by 2030."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明在保护环境方面，单靠劝导并不足够；通过明确的条规和价格信号，企业才会真正把减排当作必须面对的成本。",
+   "en": "Persuasion alone is not enough to protect the environment; clear rules and price signals make firms treat emissions as a real cost.",
+   "claim": "在保护环境方面，单靠劝导并不足够"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，碳税只针对大型排放设施，日常生活中的浪费和过度消费，仍要靠教育改变每个人的习惯。",
+   "en": "But the tax only covers large emitters; everyday waste and over-consumption still depend on education to change habits."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "碳税以经济手段推动减排，比单靠宣传更有效、更可预期。",
+    "en": "A carbon tax drives cuts through economics, more effective and predictable than campaigns alone."
+   }
+  ],
+  "against": [
+   {
+    "zh": "成本最终可能转嫁到消费者；个人行为的改变仍需要教育配合。",
+    "en": "Costs may pass to consumers, and changing personal habits still needs education."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "碳税",
+   "en": "carbon tax"
+  },
+  {
+   "zh": "温室气体",
+   "en": "greenhouse gas"
+  },
+  {
+   "zh": "减排",
+   "en": "to cut emissions"
+  },
+  {
+   "zh": "净零排放",
+   "en": "net zero emissions"
+  },
+  {
+   "zh": "价格信号",
+   "en": "price signal"
+  },
+  {
+   "zh": "转嫁",
+   "en": "to pass on (costs)"
+  }
+ ],
+ "useFor": {
+  "zh": "条规与教育的比较、绿色环境、政府角色、气候变化。",
+  "en": "Rules versus education, a green environment, the government's role, climate change."
+ },
+ "careful": {
+  "zh": "碳税针对的是大型设施，不是直接向个人征收。",
+  "en": "The tax is levied on large facilities, not directly on individuals."
+ },
+ "sources": [
+  {
+   "publisher": "National Climate Change Secretariat",
+   "title": "Carbon tax",
+   "date": "2026-12-14",
+   "url": "https://www.nccs.gov.sg/singapores-climate-action/mitigation-efforts/carbontax/",
+   "accessed": "2026-12-14"
+  }
+ ]
+}
