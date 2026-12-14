@@ -2,8 +2,8 @@
  {
   "date": "2026-12-14",
   "run": "name-check",
-  "summary_zh": "核对中文名称：更正 10 张卡的政策和法令名称。",
-  "summary_en": "Chinese name check: scheme and Act names corrected on 10 cards.",
+  "summary_zh": "核对中文名称：8 张卡更正政策和法令名称，4 张卡补上英文原名。",
+  "summary_en": "Chinese name check: names corrected on 8 cards; English names added on 4 where the Chinese is still unconfirmed.",
   "added": [],
   "updated": [
    "maintenance-of-racial-harmony-act",
