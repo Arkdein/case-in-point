@@ -139,5 +139,19 @@
    "url": "https://www.sg101.gov.sg/defence-and-security/case-studies/national-service/",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "total-defence",
+   "kind": "support"
+  },
+  {
+   "id": "world-military-spending-2025",
+   "kind": "compare"
+  },
+  {
+   "id": "ethnic-integration-policy",
+   "kind": "support"
+  }
  ]
 }

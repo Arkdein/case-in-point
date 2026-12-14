@@ -134,5 +134,19 @@
    "url": "https://www.edb.gov.sg/en/market-and-industry-reports/singapore-digital-economy-report-2026",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "skillsfuture-level-up",
+   "kind": "support"
+  },
+  {
+   "id": "eu-ai-act",
+   "kind": "compare"
+  },
+  {
+   "id": "platform-workers-act",
+   "kind": "compare"
+  }
  ]
 }

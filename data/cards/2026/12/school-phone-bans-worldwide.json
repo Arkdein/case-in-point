@@ -1,0 +1,170 @@
+{
+ "id": "school-phone-bans-worldwide",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "scope": "intl",
+ "themes": [
+  "youth",
+  "tech",
+  "global"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "全球过半国家禁止学生在校使用手机",
+  "en": "Over half the world's countries now ban phones in schools"
+ },
+ "background": {
+  "zh": "联合国教科文组织《全球教育监测报告》团队持续追踪各国对学生在校使用手机的规定。由于担心学生分心和网络欺凌，越来越多国家推出全国性的禁令。",
+  "en": "UNESCO's Global Education Monitoring Report team tracks national rules on phones in schools. Concern about distraction and cyberbullying has led more and more countries to adopt national bans."
+ },
+ "facts": [
+  {
+   "zh": "截至 2026 年 3 月，有 114 个教育体系实施全国性的校园手机禁令，占全球国家的 58%。",
+   "en": "As of March 2026, 114 education systems had national bans on phones in schools, 58% of countries worldwide.",
+   "mark": [
+    "58%"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "这个比例在 2023 年 6 月不到四分之一（24%），2025 年初升至 40%。",
+   "en": "The share was under a quarter (24%) in June 2023 and rose to 40% by early 2025.",
+   "mark": [
+    "24%",
+    "40%"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "一项涵盖 14 个国家的研究发现，手机即使只是放在身边、开着通知，也会让学生分心；学生分心后可能要 20 分钟才能重新集中。",
+   "en": "A study across 14 countries found phones distract students even when just nearby with notifications on; refocusing can take up to 20 minutes.",
+   "mark": [
+    "20 分钟"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "比利时、西班牙和英国的研究显示，学校禁用手机后，学习成绩有所改善，成绩较弱的学生受益最多。",
+   "en": "Studies in Belgium, Spain and the UK found learning improved after phones were removed, especially for weaker students.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "沙特阿拉伯曾因残障团体指出部分学生有医疗需要，而撤回禁令。",
+   "en": "Saudi Arabia reversed its ban after disability groups raised students' medical needs.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "联合国教科文组织的数据显示，实施校园手机禁令的国家，从 2023 年的 24% 增加到 2026 年的 58%。",
+   "en": "UNESCO data show the share of countries banning phones in schools rose from 24% in 2023 to 58% in 2026."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明越来越多国家认识到，课堂需要专注；把手机暂时放下，是为了让学生把注意力还给学习和身边的人。",
+   "en": "More countries recognise that classrooms need focus; putting phones away returns students' attention to learning and the people around them.",
+   "claim": "课堂需要专注"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，禁令不能代替教育；报告也提醒，学生更需要学会如何面对科技的风险，而不是被完全隔离。",
+   "en": "Yet bans cannot replace education; the report notes students need to learn to handle technology's risks rather than be shielded from them."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "减少分心和网络欺凌，研究显示对成绩较弱的学生帮助最大。",
+    "en": "Cuts distraction and cyberbullying; evidence shows weaker students gain most."
+   }
+  ],
+  "against": [
+   {
+    "zh": "一律禁止可能忽略有医疗或学习需要的学生，也少了学习自我管理的机会。",
+    "en": "Blanket bans may ignore students with medical or learning needs and remove chances to learn self-management."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "禁令",
+   "en": "ban"
+  },
+  {
+   "zh": "分心",
+   "en": "to be distracted"
+  },
+  {
+   "zh": "网络欺凌",
+   "en": "cyberbullying"
+  },
+  {
+   "zh": "专注",
+   "en": "focus"
+  },
+  {
+   "zh": "自我管理",
+   "en": "self-management"
+  },
+  {
+   "zh": "教育体系",
+   "en": "education system"
+  }
+ ],
+ "useFor": {
+  "zh": "科技与学习、青少年成长、规则与教育、学校政策。",
+  "en": "Technology and learning, growing up, rules versus education, school policy."
+ },
+ "careful": {
+  "zh": "2026 年的 58% 来自教科文组织团队向媒体公布的最新数字；“禁令”的范围各国不同，有的只限课堂。",
+  "en": "The 2026 figure of 58% was given by the UNESCO team to the press; bans vary, some covering only classrooms."
+ },
+ "sources": [
+  {
+   "publisher": "UNESCO Global Education Monitoring Report (World Education Blog)",
+   "title": "To ban or not to ban? Monitoring countries' regulations on smartphone use in school",
+   "date": "2025-01-23",
+   "url": "https://world-education-blog.org/2025/01/23/to-ban-or-not-to-ban-monitoring-countries-regulations-on-smartphone-use-in-school/",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "DT Next (PTI)",
+   "title": "Phone ban in schools in over 50% of countries: UN",
+   "date": "2026-03-23",
+   "url": "https://www.dtnext.in/amp/story/news/national/phone-ban-in-schools-in-50-of-countries-un",
+   "accessed": "2026-12-14"
+  }
+ ],
+ "related": [
+  {
+   "id": "smartphone-rules-secondary-schools",
+   "kind": "compare"
+  },
+  {
+   "id": "world-happiness-report-2026",
+   "kind": "support"
+  },
+  {
+   "id": "reading-habits-2024",
+   "kind": "compare"
+  }
+ ]
+}

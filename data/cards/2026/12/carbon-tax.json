@@ -139,5 +139,19 @@
    "url": "https://www.nccs.gov.sg/singapores-climate-action/mitigation-efforts/carbontax/",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "global-temperature-2025",
+   "kind": "support"
+  },
+  {
+   "id": "cleaner-energy-vehicles",
+   "kind": "support"
+  },
+  {
+   "id": "electronic-road-pricing",
+   "kind": "compare"
+  }
  ]
 }

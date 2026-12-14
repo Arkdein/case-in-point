@@ -1,0 +1,155 @@
+{
+ "id": "eu-ai-act",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "inForce": true,
+ "scope": "intl",
+ "themes": [
+  "tech",
+  "governance",
+  "global"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "欧盟《人工智能法》：全球首部全面规管人工智能的法律",
+  "en": "The EU AI Act: the world's first comprehensive AI law"
+ },
+ "background": {
+  "zh": "欧盟《人工智能法》在 2024 年 8 月 1 日生效，按风险高低分级规管人工智能：风险不可接受的应用一律禁止，高风险应用须符合严格要求，风险最低的则不受限制。",
+  "en": "The EU AI Act entered into force on 1 August 2024. It regulates AI by risk: unacceptable uses are banned, high-risk uses face strict requirements and minimal-risk uses are not restricted."
+ },
+ "facts": [
+  {
+   "zh": "从 2025 年 2 月 2 日起，欧盟禁止多种人工智能用途，包括社会评分，以及在职场和学校进行情绪识别。",
+   "en": "From 2 February 2025, the EU banned several AI uses, including social scoring and emotion recognition in workplaces and schools.",
+   "mark": [
+    "2025 年 2 月 2 日"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "从 2026 年 12 月 2 日起，生成未经同意的色情内容的人工智能应用（例如“一键脱衣”应用）也被禁止。",
+   "en": "From 2 December 2026, AI apps that generate non-consensual sexual content, such as 'nudification' apps, are also banned.",
+   "mark": [
+    "2026 年 12 月 2 日"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "法律在 2026 年 8 月起全面适用，由欧盟人工智能办公室和各成员国负责执法。",
+   "en": "The Act became generally applicable from August 2026, enforced by the EU AI Office and member states.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "欧盟后来修订法律，把部分高风险规定的实施时间推迟到 2027 年 12 月和 2028 年 8 月，让企业有时间准备。",
+   "en": "An amendment later pushed some high-risk rules back to December 2027 and August 2028 to give firms time to prepare.",
+   "mark": [
+    "2027 年 12 月"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "欧盟《人工智能法》在 2024 年生效，从 2025 年起禁止社会评分等风险不可接受的人工智能用途。",
+   "en": "The EU AI Act took effect in 2024 and has banned unacceptable-risk uses such as social scoring since 2025."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明科技发展得越快，越需要规则为它划定底线；按风险分级规管，既能保护人的权利，也不至于扼杀创新。",
+   "en": "The faster technology moves, the more it needs rules that set a floor; risk-based regulation protects rights without stifling innovation.",
+   "claim": "科技发展得越快，越需要规则为它划定底线"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，欧盟也推迟了部分规定，可见规管太快太严可能加重企业负担；如何在保护与创新之间取得平衡，仍是各国的难题。",
+   "en": "Yet the EU has delayed some rules, showing that regulating too fast or too hard can burden businesses; balancing protection and innovation remains hard."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "为人工智能设定明确底线，保护个人权利和安全。",
+    "en": "Sets clear limits on AI to protect rights and safety."
+   }
+  ],
+  "against": [
+   {
+    "zh": "规定复杂，可能增加企业成本、拖慢创新，欧盟自己也推迟了部分规定。",
+    "en": "Complex rules may raise costs and slow innovation; the EU itself has delayed some."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "人工智能",
+   "en": "artificial intelligence"
+  },
+  {
+   "zh": "风险分级",
+   "en": "risk-based tiers"
+  },
+  {
+   "zh": "社会评分",
+   "en": "social scoring"
+  },
+  {
+   "zh": "规管",
+   "en": "to regulate"
+  },
+  {
+   "zh": "创新",
+   "en": "innovation"
+  },
+  {
+   "zh": "底线",
+   "en": "bottom line, limit"
+  }
+ ],
+ "useFor": {
+  "zh": "科技与伦理、政府规管、隐私与权利、全球治理。",
+  "en": "Technology and ethics, regulation, privacy and rights, global governance."
+ },
+ "careful": {
+  "zh": "法律分阶段实施，部分日期已经修订；引用时要写清楚是哪一项规定在何时生效。",
+  "en": "The Act applies in stages and some dates have changed; say which rule applies from when."
+ },
+ "sources": [
+  {
+   "publisher": "European Commission",
+   "title": "AI Act: regulatory framework for AI",
+   "date": "2026-12-14",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+   "accessed": "2026-12-14"
+  }
+ ],
+ "related": [
+  {
+   "id": "ai-use-at-work-2026",
+   "kind": "compare"
+  },
+  {
+   "id": "personal-data-protection-act",
+   "kind": "compare"
+  },
+  {
+   "id": "election-deepfake-ban",
+   "kind": "support"
+  }
+ ]
+}

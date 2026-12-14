@@ -124,5 +124,19 @@
    "url": "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-disposable-carrier-bag-charge-mar-2025/",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "recycling-rate-semakau",
+   "kind": "support"
+  },
+  {
+   "id": "carbon-tax",
+   "kind": "compare"
+  },
+  {
+   "id": "chewing-gum-ban",
+   "kind": "compare"
+  }
  ]
 }

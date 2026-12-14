@@ -132,5 +132,19 @@
    "url": "https://singaporebudget.gov.sg/budget-speech/budget-statement/f-nurturing-a-caring-and-inclusive-society",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "fertility-rate-2025",
+   "kind": "support"
+  },
+  {
+   "id": "south-korea-births-2025",
+   "kind": "compare"
+  },
+  {
+   "id": "flexible-work-arrangements",
+   "kind": "support"
+  }
  ]
 }

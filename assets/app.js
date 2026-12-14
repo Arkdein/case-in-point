@@ -45,6 +45,43 @@
     return m;
   }
 
+
+  // Saved cards live only in this browser (localStorage); no login, nothing leaves the device.
+  var SAVE_KEY = "cip-saved";
+  function getSaved() {
+    try { var a = JSON.parse(localStorage.getItem(SAVE_KEY) || "[]"); return Array.isArray(a) ? a : []; } catch (e) { return []; }
+  }
+  function setSaved(a) { try { localStorage.setItem(SAVE_KEY, JSON.stringify(a)); return true; } catch (e) { return false; } }
+  function toggleSaved(id) {
+    var a = getSaved(), i = a.indexOf(id);
+    if (i > -1) a.splice(i, 1); else a.unshift(id);
+    setSaved(a); updateSavedCount();
+    return i === -1;
+  }
+  function updateSavedCount() {
+    var n = getSaved().length;
+    document.querySelectorAll("[data-saved-count]").forEach(function (el) { el.textContent = n ? String(n) : ""; });
+  }
+  var KIND = { support: ["呼应", "Same point"], compare: ["比较", "Compare"], "other-side": ["另一面", "Other side"] };
+
+  // Start the hand-drawn arrow under the first yellow figure, so it visibly links fact to sentence.
+  function alignArrow(main) {
+    var kp = main.querySelector(".keypair"); if (!kp) return;
+    var mark = kp.querySelector(".facts .hl-fact"); if (!mark) return;
+    var k = kp.getBoundingClientRect(), m = mark.getClientRects()[0] || mark.getBoundingClientRect();
+    var down = kp.querySelector(".arrow-down"), right = kp.querySelector(".arrow-right");
+    if (down && getComputedStyle(down).display !== "none") {
+      var w = down.getBoundingClientRect().width;
+      var x = m.left + m.width / 2 - k.left - w * 10 / 110;
+      down.style.marginLeft = Math.max(0, Math.min(x, k.width - w)) + "px";
+    }
+    if (right && getComputedStyle(right).display !== "none") {
+      var h = right.getBoundingClientRect().height, f = kp.querySelector(".facts").getBoundingClientRect();
+      right.style.alignSelf = "start";
+      right.style.marginTop = Math.max(0, m.top + m.height / 2 - f.top - h * 14 / 80) + "px";
+    }
+  }
+
   function cardRow(c, tm) {
     var names = c.themes.map(function (id) { return tm[id] ? tm[id].zh : id; }).join(" ／ ");
     return '<li><a href="card.html?id=' + encodeURIComponent(c.id) + '">' +
@@ -124,9 +161,15 @@
           '<span><span class="zh" lang="zh-Hans">' + esc(t.zh) + '</span><span class="en" lang="en">' + esc(t.en) + (counts[t.id] ? "，" + counts[t.id] + " 张" : "，即将推出") + "</span></span>" +
           '</a></li>';
       }).join("");
-      var newest = idx.cards.slice(0, 12);
+      var month = (idx.cards[0] || {}).published ? idx.cards[0].published.slice(0, 7) : "";
+      var thisMonth = idx.cards.filter(function (c) { return c.published.slice(0, 7) === month; });
+      var newest = idx.cards.slice(0, 4);
       document.getElementById("latest").innerHTML = newest.length ? newest.map(function (c) { return cardRow(c, tm); }).join("") :
         '<li class="empty">第一批论据卡正在整理中。The first cards are on their way.</li>';
+      var more = document.getElementById("latest-more");
+      if (more && thisMonth.length > newest.length) {
+        more.innerHTML = '<a href="log.html">本月共新增 ' + thisMonth.length + ' 张，看更新记录 →</a><span class="en-line" lang="en">' + thisMonth.length + " new this month; see the update log.</span>";
+      }
       initSearch(idx.cards, tm);
     }).catch(failed);
   }
@@ -151,11 +194,11 @@
     Promise.all([getJSON("data/index.json"), getJSON("data/themes.json")]).then(function (r) {
       var entry = r[0].cards.filter(function (c) { return c.id === id; })[0];
       if (!entry) { notFound("找不到这张论据卡，它可能已被移除。", "This card can't be found; it may have been retired."); return; }
-      return getJSON(entry.path).then(function (c) { renderCard(c, entry, themeMap(r[1])); });
+      return getJSON(entry.path).then(function (c) { renderCard(c, entry, themeMap(r[1]), r[0]); });
     }).catch(failed);
   }
 
-  function renderCard(c, entry, tm) {
+  function renderCard(c, entry, tm, idx) {
     document.title = c.title.zh + " · 旁征博引 Case in Point";
     var themeLinks = c.themes.map(function (id) {
       return '<a href="theme.html?t=' + id + '"><span class="hl hl-theme">' + esc(tm[id].zh) + "</span></a>";
@@ -163,6 +206,13 @@
     var cite = c.sentences.filter(function (s) { return s.kind === "cite"; })[0];
     var link = c.sentences.filter(function (s) { return s.kind === "link"; })[0];
     var counter = c.sentences.filter(function (s) { return s.kind === "counter"; })[0];
+    var byId = {};
+    (idx ? idx.cards : []).forEach(function (x) { byId[x.id] = x; });
+    var relHTML = (c.related || []).filter(function (r) { return byId[r.id]; }).map(function (r) {
+      var x = byId[r.id], k = KIND[r.kind] || KIND.support;
+      return '<li><span class="kind kind-' + esc(r.kind) + '">' + k[0] + '<span class="en" lang="en">' + k[1] + "</span></span>" +
+        '<a href="card.html?id=' + encodeURIComponent(r.id) + '"><span class="t" lang="zh-Hans">' + esc(x.title.zh) + '</span><span class="e" lang="en">' + esc(x.title.en) + "</span></a></li>";
+    }).join("");
     var labels = {
       cite: ["概括引用", "Cite the evidence"],
       link: ["衔接论点", "Link it to your point"],
@@ -198,6 +248,7 @@
       "<dt>更新 Updated</dt><dd>" + esc(fmtDate(c.updated)) + "</dd></dl>" +
       (entry.stale && entry.inForce ? '<p class="stale"><strong>政策至今仍然有效</strong>：部分数字较早，但截至 ' + esc(fmtDate(c.updated)) + '，政策仍在实施。<span class="en-line" lang="en">Still in force: some figures are older, but the policy still applied as of ' + esc(new Date(c.updated + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })) + '.</span></p>' :
        entry.stale ? '<p class="stale"><strong>数据可能已过时</strong>：用之前先查看有没有更新的数字。<span class="en-line" lang="en">This data may be out of date; check for newer figures first.</span></p>' : "") +
+      '<button type="button" class="save" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="assets/doodles.svg#star"></use></svg><span>收藏 Save</span></button>' +
       "</header>" +
       '<h2>关键论据<span class="en" lang="en">Key evidence</span></h2>' +
       '<div class="keypair">' +
@@ -219,6 +270,8 @@
       (c.points.against && c.points.against.length ? '<div><h3>反方或局限 Against or limits</h3><ul>' + c.points.against.map(function (p) {
         return '<li><span lang="zh-Hans">' + esc(p.zh) + '</span><span class="en-line" lang="en">' + esc(p.en) + "</span></li>";
       }).join("") + "</ul></div>" : "") + "</div>" +
+      (relHTML ? '<h2>相关论据卡<span class="en" lang="en">Related cards</span></h2><ul class="related">' + relHTML + "</ul>" +
+        '<p class="hint">一个论点配上两个论据，文章更有说服力。<a href="guide.html">看看怎样写</a><span class="en-line" lang="en">Two pieces of evidence make a point stronger. <a href="guide.html">See how</a>.</span></p>' : "") +
       '<h2>关键词汇<span class="en" lang="en">Key vocabulary</span></h2>' +
       '<dl class="vocab">' + c.vocab.map(function (v) {
         return '<dt lang="zh-Hans">' + esc(v.zh) + '</dt><dd lang="en">' + esc(v.en) + "</dd>";
@@ -236,6 +289,18 @@
     var main = document.getElementById("main");
     main.innerHTML = html;
     main.removeAttribute("aria-busy");
+
+    var save = main.querySelector(".save");
+    function paintSave(on) {
+      save.setAttribute("aria-pressed", String(on));
+      save.querySelector("span").textContent = on ? "已收藏 Saved" : "收藏 Save";
+    }
+    paintSave(getSaved().indexOf(c.id) > -1);
+    save.addEventListener("click", function () { paintSave(toggleSaved(c.id)); });
+
+    alignArrow(main);
+    var rt;
+    window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { alignArrow(main); }, 150); });
 
     main.querySelectorAll(".copy").forEach(function (b) {
       b.addEventListener("click", function () {
@@ -287,6 +352,70 @@
     }).catch(failed);
   }
 
+
+  function sheetItem(c) {
+    var link = c.sentences.filter(function (s) { return s.kind === "link"; })[0];
+    var counter = c.sentences.filter(function (s) { return s.kind === "counter"; })[0];
+    function line(zh, en) { return '<span lang="zh-Hans">' + zh + '</span><span class="en-line" lang="en">' + esc(en) + "</span>"; }
+    return '<article class="sheet" data-id="' + esc(c.id) + '">' +
+      '<h2><a href="card.html?id=' + encodeURIComponent(c.id) + '">' + esc(c.title.zh) + '</a><span class="en" lang="en">' + esc(c.title.en) + "</span></h2>" +
+      '<h3>论据 Evidence</h3><ul>' + c.facts.slice(0, 2).map(function (f) {
+        return "<li>" + line(marked(f.zh, f.mark, "hl-fact"), f.en) + "</li>";
+      }).join("") + "</ul>" +
+      '<h3>衔接论点 Link</h3><p>' + line(marked(link.zh, [link.claim], "hl-claim"), link.en) + "</p>" +
+      (counter ? '<h3>另一面 Other side</h3><p>' + line(esc(counter.zh), counter.en) + "</p>" : "") +
+      '<p class="sheet-vocab"><strong>词汇</strong> ' + c.vocab.map(function (v) { return esc(v.zh) + '<span class="en-inline" lang="en">（' + esc(v.en) + "）</span>"; }).join("、") + "</p>" +
+      '<p class="sheet-src">出处 Source：' + c.sources.map(function (s) { return esc(s.publisher) + "，" + esc(fmtDate(s.date)); }).join("；") + "</p>" +
+      '<button type="button" class="remove">移除 Remove</button></article>';
+  }
+
+  function saved() {
+    var box = document.getElementById("saved"), tools = document.getElementById("sheet-tools");
+    Promise.all([getJSON("data/index.json")]).then(function (r) {
+      var byId = {};
+      r[0].cards.forEach(function (c) { byId[c.id] = c; });
+      var list = getSaved().filter(function (id) { return byId[id]; });
+      if (!list.length) {
+        tools.hidden = true;
+        box.innerHTML = '<p class="empty">还没有收藏的论据卡。打开任何一张卡，按“收藏”，它就会出现在这里。<span class="en-line" lang="en">No saved cards yet. Open any card and tap Save, and it will appear here.</span></p>';
+        return;
+      }
+      tools.hidden = false;
+      document.getElementById("saved-n").textContent = list.length;
+      return Promise.all(list.map(function (id) { return getJSON(byId[id].path); })).then(function (cards) {
+        box.innerHTML = cards.map(sheetItem).join("");
+        box.querySelectorAll(".remove").forEach(function (b) {
+          b.addEventListener("click", function () { toggleSaved(b.closest(".sheet").dataset.id); saved(); });
+        });
+      });
+    }).catch(failed);
+  }
+
+  function vocabPage() {
+    Promise.all([getJSON("data/vocab.json"), getJSON("data/themes.json"), getJSON("data/index.json")]).then(function (r) {
+      var vocab = r[0], themes = r[1], titles = {};
+      r[2].cards.forEach(function (c) { titles[c.id] = c.title.zh; });
+      var box = document.getElementById("vocab-list");
+      box.innerHTML = themes.filter(function (t) { return vocab[t.id]; }).map(function (t) {
+        return '<section class="vocab-theme" id="v-' + t.id + '"><h2>' + doodle(t.id) + esc(t.zh) + '<span class="en" lang="en">' + esc(t.en) + "</span></h2>" +
+          '<dl class="vocab">' + vocab[t.id].map(function (v) {
+            return '<div class="v" data-k="' + esc((v.zh + " " + v.en).toLowerCase()) + '"><dt lang="zh-Hans">' + esc(v.zh) + '</dt><dd><span lang="en">' + esc(v.en) + "</span>" +
+              v.cards.map(function (id) { return ' <a class="vcard" href="card.html?id=' + encodeURIComponent(id) + '" title="' + esc(titles[id] || id) + '">看卡<span class="sr-only"> ' + esc(titles[id] || id) + "</span></a>"; }).join("") + "</dd></div>";
+          }).join("") + "</dl></section>";
+      }).join("");
+      document.getElementById("vocab-jump").innerHTML = themes.filter(function (t) { return vocab[t.id]; }).map(function (t) {
+        return '<a href="#v-' + t.id + '">' + esc(t.zh) + "</a>";
+      }).join("");
+      var input = document.getElementById("vq"), status = document.getElementById("vq-status");
+      input.addEventListener("input", function () {
+        var q = input.value.trim().toLowerCase(), shown = 0;
+        box.querySelectorAll(".v").forEach(function (el) { var on = !q || el.dataset.k.indexOf(q) > -1; el.hidden = !on; if (on) shown++; });
+        box.querySelectorAll(".vocab-theme").forEach(function (sec) { sec.hidden = !sec.querySelector(".v:not([hidden])"); });
+        status.textContent = q ? (shown ? "找到 " + shown + " 个词。" + shown + " found." : "没有找到这个词。No match.") : "";
+      });
+    }).catch(failed);
+  }
+
   function notFound(zh, en) {
     var main = document.getElementById("main");
     main.removeAttribute("aria-busy");
@@ -302,4 +431,7 @@
   if (page === "theme") theme();
   if (page === "card") card();
   if (page === "log") log();
+  if (page === "saved") saved();
+  if (page === "vocab") vocabPage();
+  updateSavedCount();
 })();

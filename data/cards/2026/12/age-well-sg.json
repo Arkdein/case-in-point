@@ -137,5 +137,19 @@
    "url": "https://www.moh.gov.sg/newsroom/good-progress-in-the-implementation-of-age-well-sg/",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "super-aged-society",
+   "kind": "support"
+  },
+  {
+   "id": "loneliness-who-report",
+   "kind": "support"
+  },
+  {
+   "id": "home-caregiving-grant",
+   "kind": "support"
+  }
  ]
 }

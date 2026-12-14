@@ -134,5 +134,19 @@
    "url": "https://www.lta.gov.sg/content/ltagov/en/who_we_are/our_work/road.html",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "certificate-of-entitlement",
+   "kind": "support"
+  },
+  {
+   "id": "cleaner-energy-vehicles",
+   "kind": "support"
+  },
+  {
+   "id": "carbon-tax",
+   "kind": "compare"
+  }
  ]
 }

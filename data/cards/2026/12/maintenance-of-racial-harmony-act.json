@@ -141,5 +141,19 @@
    "url": "https://www.mha.gov.sg/what-we-do/managing-security-threats/maintaining-racial-and-religious-harmony/",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "racial-harmony-indicators-2024",
+   "kind": "support"
+  },
+  {
+   "id": "ethnic-integration-policy",
+   "kind": "compare"
+  },
+  {
+   "id": "election-deepfake-ban",
+   "kind": "compare"
+  }
  ]
 }

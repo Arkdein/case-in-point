@@ -142,5 +142,19 @@
    "url": "https://www.moh.gov.sg/news-highlights/details/whole-of-society-efforts-to-support-mental-health-and-well-being-of-youths-in-singapore",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "world-happiness-report-2026",
+   "kind": "compare"
+  },
+  {
+   "id": "loneliness-who-report",
+   "kind": "support"
+  },
+  {
+   "id": "mid-year-exams-removal",
+   "kind": "compare"
+  }
  ]
 }

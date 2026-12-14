@@ -137,5 +137,19 @@
    "url": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "age-well-sg",
+   "kind": "compare"
+  },
+  {
+   "id": "world-happiness-report-2026",
+   "kind": "support"
+  },
+  {
+   "id": "national-giving-study-2023",
+   "kind": "other-side"
+  }
  ]
 }

@@ -132,5 +132,19 @@
    "url": "https://www.mddi.gov.sg/newsroom/smart-nation-2-press-release/",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "ai-use-at-work-2026",
+   "kind": "support"
+  },
+  {
+   "id": "digital-divide-itu-2025",
+   "kind": "compare"
+  },
+  {
+   "id": "personal-data-protection-act",
+   "kind": "support"
+  }
  ]
 }

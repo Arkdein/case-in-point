@@ -149,5 +149,19 @@
    "url": "https://www.moe.gov.sg/media/files/financial-matters/f7edd300-3dfa-4d16-a6cc-62eb9b148038.pdf",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "compulsory-education",
+   "kind": "support"
+  },
+  {
+   "id": "full-subject-based-banding",
+   "kind": "support"
+  },
+  {
+   "id": "mid-year-exams-removal",
+   "kind": "compare"
+  }
  ]
 }

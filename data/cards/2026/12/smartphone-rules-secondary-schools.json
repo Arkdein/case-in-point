@@ -133,5 +133,19 @@
    "url": "https://www.moe.gov.sg/news/press-releases/20251130-moe-to-introduce-enhanced-measures-to-promote-healthier-screen-use-in-students",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "school-phone-bans-worldwide",
+   "kind": "compare"
+  },
+  {
+   "id": "australia-social-media-minimum-age",
+   "kind": "compare"
+  },
+  {
+   "id": "world-happiness-report-2026",
+   "kind": "support"
+  }
  ]
 }

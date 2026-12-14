@@ -1,0 +1,145 @@
+{
+ "id": "south-korea-births-2025",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "intl",
+ "themes": [
+  "family",
+  "global"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "韩国出生人数连续两年回升，生育率升至 0.8",
+  "en": "South Korea's births rise for a second year as fertility reaches 0.8"
+ },
+ "background": {
+  "zh": "韩国长期是全球生育率最低的国家之一。2024 年出生人数开始回升，2025 年继续增加，但死亡人数仍然多于出生人数。",
+  "en": "South Korea has long had one of the world's lowest fertility rates. Births began rising in 2024 and grew again in 2025, though deaths still outnumber births."
+ },
+ "facts": [
+  {
+   "zh": "2025 年，韩国出生人数为 25 万 4500 人，比前一年增加 6.8%，是 2010 年以来最大的增幅。",
+   "en": "South Korea recorded 254,500 births in 2025, up 6.8%, the largest growth rate since 2010.",
+   "mark": [
+    "6.8%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "总和生育率从 2024 年的 0.75 回升到 2025 年的 0.8。",
+   "en": "The total fertility rate rose from 0.75 in 2024 to 0.8 in 2025.",
+   "mark": [
+    "0.8"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2025 年死亡人数约 36 万 3400 人，比出生人数多，人口自然减少 10 万 8900 人。",
+   "en": "About 363,400 people died in 2025, more than were born, for a natural decline of 108,900.",
+   "mark": [
+    "10 万 8900 人"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "韩国 2025 年的出生人数增加 6.8%，总和生育率回升到 0.8。",
+   "en": "South Korea's births rose 6.8% in 2025 and its fertility rate recovered to 0.8."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明低生育率并非无法扭转；当社会和政府持续为年轻家庭减轻负担，生儿育女的意愿就有机会回升。",
+   "en": "Low fertility is not irreversible; when society and government keep easing young families' burdens, the wish to have children can recover.",
+   "claim": "低生育率并非无法扭转"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，生育率仍远低于维持人口所需的水平，死亡人数也多于出生人数；短期回升不代表人口问题已经解决。",
+   "en": "But fertility remains far below replacement and deaths still exceed births; a short rebound does not mean the problem is solved."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "出生人数回升，显示鼓励生育的努力可能开始见效。",
+    "en": "Rising births suggest efforts to support parenthood may be starting to work."
+   }
+  ],
+  "against": [
+   {
+    "zh": "回升幅度有限，人口仍在自然减少，原因也不一定是政策。",
+    "en": "The rebound is modest, the population is still shrinking, and policy may not be the cause."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "总和生育率",
+   "en": "total fertility rate"
+  },
+  {
+   "zh": "出生人数",
+   "en": "number of births"
+  },
+  {
+   "zh": "人口自然减少",
+   "en": "natural population decline"
+  },
+  {
+   "zh": "生儿育女",
+   "en": "to have children"
+  },
+  {
+   "zh": "回升",
+   "en": "to rebound"
+  },
+  {
+   "zh": "人口老龄化",
+   "en": "population ageing"
+  }
+ ],
+ "useFor": {
+  "zh": "生育率与人口、家庭与社会、政府政策成效，可与新加坡比较。",
+  "en": "Fertility and population, family and society, policy effects; useful for comparison with Singapore."
+ },
+ "careful": {
+  "zh": "所引网页没有说明出生人数回升的原因，写作时不要把它直接归功于某项政策。",
+  "en": "The source gives no cause for the rise; do not credit it to a particular policy."
+ },
+ "sources": [
+  {
+   "publisher": "Korea.net (Ministry of Culture, Sports and Tourism)",
+   "title": "Number of newborns rises for second straight year",
+   "date": "2026-02-26",
+   "url": "https://www.korea.net/NewsFocus/Society/view?articleId=288047",
+   "accessed": "2026-12-14"
+  }
+ ],
+ "related": [
+  {
+   "id": "fertility-rate-2025",
+   "kind": "compare"
+  },
+  {
+   "id": "japan-births-2025",
+   "kind": "compare"
+  },
+  {
+   "id": "large-families-scheme",
+   "kind": "compare"
+  }
+ ]
+}

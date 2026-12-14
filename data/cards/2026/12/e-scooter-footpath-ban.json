@@ -138,5 +138,19 @@
    "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2019/11/1/e-scooters_tobe_prohibited_on_allfootpaths_following_safety_review.html",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "chewing-gum-ban",
+   "kind": "compare"
+  },
+  {
+   "id": "platform-workers-act",
+   "kind": "other-side"
+  },
+  {
+   "id": "smartphone-rules-secondary-schools",
+   "kind": "compare"
+  }
  ]
 }

@@ -150,5 +150,19 @@
    "url": "https://www.police.gov.sg/media-hub/police-life/2026/02/scams-and-cybercrime-fell-by-almost-a-quarter-in-2025",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "personal-data-protection-act",
+   "kind": "support"
+  },
+  {
+   "id": "online-safety-commission",
+   "kind": "support"
+  },
+  {
+   "id": "total-defence",
+   "kind": "support"
+  }
  ]
 }

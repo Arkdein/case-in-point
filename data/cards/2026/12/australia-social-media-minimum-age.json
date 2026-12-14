@@ -1,0 +1,161 @@
+{
+ "id": "australia-social-media-minimum-age",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "inForce": true,
+ "scope": "intl",
+ "themes": [
+  "youth",
+  "tech",
+  "global"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "澳洲禁止 16 岁以下青少年拥有社交媒体账户",
+  "en": "Australia bars under-16s from holding social media accounts"
+ },
+ "background": {
+  "zh": "澳洲从 2025 年 12 月 10 日起，要求社交媒体平台采取合理措施，防止 16 岁以下的澳洲人开设或保留账户。政府称这是世界首创的法律，目的是保护孩子上网安全，让他们好好享受童年。",
+  "en": "From 10 December 2025, Australia requires social media platforms to take reasonable steps to stop Australians under 16 from creating or keeping accounts. The government calls it a world first, meant to keep children safe online and let them have a childhood."
+ },
+ "facts": [
+  {
+   "zh": "法律生效后的头几天，平台已停用、删除或限制超过 470 万个属于 16 岁以下用户的账户。",
+   "en": "Within days of the law taking effect, platforms had deactivated, removed or restricted more than 4.7 million under-16 accounts.",
+   "mark": [
+    "470 万个"
+   ],
+   "source": [
+    0,
+    1
+   ]
+  },
+  {
+   "zh": "这些是初步数字；网络安全专员表示，仍有部分 16 岁以下用户的账户没有被关闭，现在判断平台是否完全遵守还为时过早。",
+   "en": "The figures are preliminary; the eSafety Commissioner says some under-16 accounts remain active and it is too early to judge full compliance.",
+   "mark": [
+    "为时过早"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "法律生效后，其他应用程序的下载量曾短暂激增，但没有明显转化为同等的使用量。",
+   "en": "Downloads of other apps spiked after the law began, but this did not clearly turn into equivalent use.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "部长表示，少用社交媒体，年轻人就有更多时间在线下建立人际关系和自我认同。",
+   "en": "The minister said less time on social media could give young people more time to build community and identity offline.",
+   "mark": [],
+   "source": [
+    1
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "澳洲在 2025 年 12 月禁止 16 岁以下青少年拥有社交媒体账户，几天内就有超过 470 万个账户被停用或限制。",
+   "en": "Australia barred under-16s from social media accounts in December 2025, and over 4.7 million accounts were restricted within days."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明保护青少年免受网络伤害，有时需要政府订立明确的界线，而不能只靠平台自律或家长监督。",
+   "en": "Protecting young people from online harm sometimes needs the state to draw a clear line, rather than relying only on platforms or parents.",
+   "claim": "保护青少年免受网络伤害，有时需要政府订立明确的界线"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，一刀切的禁令难以完全执行，青少年也可能转用监管更少的平台；比起单纯禁止，培养他们辨别和自律的能力同样重要。",
+   "en": "But a blanket ban is hard to enforce fully, and teens may move to less-regulated platforms; building their judgment and self-discipline matters as much as banning."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "减少青少年接触网络伤害的机会，让他们把时间用在线下生活。",
+    "en": "Cuts young people's exposure to online harm and frees time for offline life."
+   }
+  ],
+  "against": [
+   {
+    "zh": "执行困难，可能把青少年推向更不受监管的角落，也限制了他们的自主。",
+    "en": "Hard to enforce, may push teens to less-regulated spaces, and limits their autonomy."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "社交媒体",
+   "en": "social media"
+  },
+  {
+   "zh": "最低年龄",
+   "en": "minimum age"
+  },
+  {
+   "zh": "数码素养",
+   "en": "digital literacy"
+  },
+  {
+   "zh": "网络伤害",
+   "en": "online harm"
+  },
+  {
+   "zh": "一刀切",
+   "en": "one-size-fits-all"
+  },
+  {
+   "zh": "自律",
+   "en": "self-discipline"
+  }
+ ],
+ "useFor": {
+  "zh": "科技与青少年、政府管制与个人自由、网络安全、家庭教育。",
+  "en": "Technology and youth, regulation versus freedom, online safety, parenting."
+ },
+ "careful": {
+  "zh": "470 万是平台在头几天采取行动的账户数，属初步数字，不等于 470 万名儿童。",
+  "en": "4.7 million counts accounts actioned in the first days, a preliminary figure, not 4.7 million children."
+ },
+ "sources": [
+  {
+   "publisher": "eSafety Commissioner",
+   "title": "Platforms restrict access to 4.7 million under-16 accounts across Australia",
+   "date": "2026-12-14",
+   "url": "https://esafety.gov.au/newsroom/media-releases/platforms-restrict-access-to-47-million-under-16-accounts-across-australia",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "Prime Minister of Australia",
+   "title": "4.7 million accounts deactivated, removed or restricted",
+   "date": "2026-01-16",
+   "url": "https://www.pm.gov.au/media/4-7-million-accounts-deactivated-removed-or-restricted",
+   "accessed": "2026-12-14"
+  }
+ ],
+ "related": [
+  {
+   "id": "online-safety-commission",
+   "kind": "compare"
+  },
+  {
+   "id": "smartphone-rules-secondary-schools",
+   "kind": "compare"
+  },
+  {
+   "id": "world-happiness-report-2026",
+   "kind": "support"
+  }
+ ]
+}

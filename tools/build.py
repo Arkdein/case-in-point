@@ -30,6 +30,11 @@ def check(card, path):
     for k in ("published", "updated"):
         if not DATE_RE.match(str(card.get(k, ""))):
             e.append(f"{k}: YYYY-MM-DD")
+    rel = card.get("related", [])
+    if not isinstance(rel, list) or not 2 <= len(rel) <= 4:
+        e.append("related: 2 to 4 links")
+    elif any(not isinstance(r, dict) or r.get("kind") not in ("support", "compare", "other-side") or not ID_RE.match(str(r.get("id", ""))) for r in rel):
+        e.append("related: each needs id and kind (support, compare or other-side)")
     if "inForce" in card and not isinstance(card["inForce"], bool):
         e.append("inForce: true or false")
     if not isinstance(card.get("dataYear"), int):
@@ -105,6 +110,12 @@ def main():
             "inForce": card.get("inForce") is True,
             "text": search_text(card),
         })
+    ids = {x["id"] for x in entries}
+    for path in sorted((DATA / "cards").rglob("*.json")):
+        card = json.loads(path.read_text("utf-8"))
+        bad = [r["id"] for r in card.get("related", []) if isinstance(r, dict) and (r.get("id") not in ids or r.get("id") == card.get("id"))]
+        if bad:
+            errors.setdefault(str(path.relative_to(ROOT)), []).append("related: unknown or self id " + ", ".join(bad))
     if errors:
         for p, errs in errors.items():
             print(p)
@@ -114,7 +125,17 @@ def main():
     entries.sort(key=lambda x: (x["published"], x["id"]), reverse=True)
     out = {"generated": datetime.date.today().isoformat(), "count": len(entries), "cards": entries}
     (DATA / "index.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), "utf-8")
-    print(f"{len(entries)} cards checked, data/index.json written")
+    vocab = {}
+    for x in entries:
+        card = json.loads((ROOT / x["path"]).read_text("utf-8"))
+        bucket = vocab.setdefault(card["themes"][0], {})
+        for v in card["vocab"]:
+            item = bucket.setdefault(v["zh"], {"zh": v["zh"], "en": v["en"], "cards": []})
+            if card["id"] not in item["cards"]:
+                item["cards"].append(card["id"])
+    vocab_out = {t: sorted(b.values(), key=lambda v: v["zh"].encode("gb18030", "ignore")) for t, b in vocab.items()}
+    (DATA / "vocab.json").write_text(json.dumps(vocab_out, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    print(f"{len(entries)} cards checked, data/index.json and data/vocab.json written")
 
 
 if __name__ == "__main__":

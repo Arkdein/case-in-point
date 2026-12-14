@@ -134,5 +134,19 @@
    "url": "https://singaporebudget.gov.sg/budget-speech/budget-statement/f-nurturing-a-caring-and-inclusive-society",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "maintenance-of-parents-act",
+   "kind": "support"
+  },
+  {
+   "id": "age-well-sg",
+   "kind": "support"
+  },
+  {
+   "id": "flexible-work-arrangements",
+   "kind": "support"
+  }
  ]
 }

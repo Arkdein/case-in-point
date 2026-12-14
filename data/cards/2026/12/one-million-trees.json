@@ -125,5 +125,19 @@
    "url": "https://www.nparks.gov.sg/portals/annualreport/chairmans-message",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "global-temperature-2025",
+   "kind": "support"
+  },
+  {
+   "id": "carbon-tax",
+   "kind": "compare"
+  },
+  {
+   "id": "national-giving-study-2023",
+   "kind": "support"
+  }
  ]
 }

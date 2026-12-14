@@ -138,5 +138,19 @@
    "url": "https://www.moe.gov.sg/news/parliamentary-replies/20250925-career-impact-of-skillsfuture-credits-mid-career-training-allowance-and-level-up-programme",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "ai-use-at-work-2026",
+   "kind": "support"
+  },
+  {
+   "id": "jobseeker-support-scheme",
+   "kind": "support"
+  },
+  {
+   "id": "youth-neet-ilo",
+   "kind": "compare"
+  }
  ]
 }

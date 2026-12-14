@@ -1,0 +1,162 @@
+{
+ "id": "youth-neet-ilo",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2023,
+ "scope": "intl",
+ "themes": [
+  "youth",
+  "work",
+  "global"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "全球每五名青年就有一人既不工作也不读书",
+  "en": "One in five young people worldwide is not in work, education or training"
+ },
+ "background": {
+  "zh": "国际劳工组织的《全球青年就业趋势》报告追踪 15 至 24 岁青年的就业情况。除了失业率，报告也关注既不工作、也没有接受教育或培训的青年（简称 NEET）。",
+  "en": "The ILO's Global Employment Trends for Youth tracks 15- to 24-year-olds. Beyond unemployment, it watches young people not in employment, education or training (NEET)."
+ },
+ "facts": [
+  {
+   "zh": "2023 年，全球青年失业率为 13%，约 6490 万人，是 15 年来最低。",
+   "en": "Global youth unemployment was 13% in 2023, about 64.9 million people, a 15-year low.",
+   "mark": [
+    "13%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "同年，20.4% 的青年既不工作也不读书或受训，约每五人中就有一人。",
+   "en": "That year, 20.4% of young people were NEET, about one in five.",
+   "mark": [
+    "20.4%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "年轻女性的比例（28.1%）是年轻男性（13.1%）的两倍多，每三名这类青年中就有两名是女性。",
+   "en": "The rate for young women (28.1%) was more than double that for young men (13.1%); two in three NEETs are women.",
+   "mark": [
+    "28.1%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "超过一半的年轻员工从事非正规工作；在低收入国家，每四人中有三人只能自雇或做临时工。",
+   "en": "More than half of young workers are in informal jobs; in low-income countries three in four are self-employed or in temporary work.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "报告指出，这一代青年是有史以来受教育程度最高的，却对工作前景越来越焦虑。",
+   "en": "The report says this is the most educated generation ever, yet young people are increasingly anxious about work.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "国际劳工组织指出，2023 年全球有 20.4% 的青年既不工作，也没有读书或受训。",
+   "en": "The ILO reports that 20.4% of young people worldwide were not in work, education or training in 2023."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明失业率下降并不代表青年都找到了出路；教育程度提高，也必须配合足够的优质工作，青年的潜能才不会被浪费。",
+   "en": "Falling unemployment does not mean young people have found their way; more education must be matched by enough decent jobs, or their potential is wasted.",
+   "claim": "失业率下降并不代表青年都找到了出路"
+  },
+  {
+   "kind": "counter",
+   "zh": "另一方面，这类青年中有不少是因为照顾家人等原因而无法工作，尤其是女性；解决问题不能只靠青年个人努力。",
+   "en": "On the other hand, many NEETs, especially women, are caring for family; the problem cannot be solved by young people's effort alone."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "提醒社会关注被忽略的青年，尤其是年轻女性。",
+    "en": "Draws attention to overlooked young people, especially young women."
+   }
+  ],
+  "against": [
+   {
+    "zh": "各国情况差异很大，全球平均数可能掩盖地区问题。",
+    "en": "Countries differ greatly, and global averages can hide regional problems."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "青年失业率",
+   "en": "youth unemployment rate"
+  },
+  {
+   "zh": "非正规工作",
+   "en": "informal work"
+  },
+  {
+   "zh": "优质工作",
+   "en": "decent work"
+  },
+  {
+   "zh": "潜能",
+   "en": "potential"
+  },
+  {
+   "zh": "焦虑",
+   "en": "anxiety"
+  },
+  {
+   "zh": "性别差距",
+   "en": "gender gap"
+  }
+ ],
+ "useFor": {
+  "zh": "青年与就业、教育的意义、性别平等、全球议题。",
+  "en": "Youth and jobs, the value of education, gender equality, global issues."
+ },
+ "careful": {
+  "zh": "数据年份是 2023 年，来自 2024 年的报告；“NEET”不等于失业，也包括没有找工作的人。",
+  "en": "The data year is 2023, from the 2024 report; NEET is not the same as unemployed and includes those not seeking work."
+ },
+ "sources": [
+  {
+   "publisher": "International Labour Organization",
+   "title": "Number of youth not in employment, education or training (NEET) a cause for concern, despite falling jobless rate",
+   "date": "2024-08-12",
+   "url": "https://www.ilo.org/node/666121",
+   "accessed": "2026-12-14"
+  }
+ ],
+ "related": [
+  {
+   "id": "out-of-school-children-2026",
+   "kind": "support"
+  },
+  {
+   "id": "skillsfuture-level-up",
+   "kind": "compare"
+  },
+  {
+   "id": "youth-mental-health-study",
+   "kind": "compare"
+  }
+ ]
+}

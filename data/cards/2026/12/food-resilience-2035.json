@@ -134,5 +134,19 @@
    "url": "https://www.sfa.gov.sg/news-publications/newsroom/Asia-Pacific-Agri-Food-Innovation-Summit-Grace-Fu-Speech",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "global-hunger-sofi-2026",
+   "kind": "compare"
+  },
+  {
+   "id": "global-food-waste",
+   "kind": "compare"
+  },
+  {
+   "id": "newater",
+   "kind": "compare"
+  }
  ]
 }

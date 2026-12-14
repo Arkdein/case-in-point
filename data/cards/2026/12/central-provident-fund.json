@@ -164,5 +164,23 @@
    "url": "https://ask.gov.sg/cpf/questions/cmjxi9x86007zdxj6lckxvczt",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "medishield-life",
+   "kind": "support"
+  },
+  {
+   "id": "retirement-re-employment",
+   "kind": "support"
+  },
+  {
+   "id": "workfare-income-supplement",
+   "kind": "support"
+  },
+  {
+   "id": "china-retirement-age",
+   "kind": "compare"
+  }
  ]
 }

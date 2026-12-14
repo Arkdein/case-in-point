@@ -139,5 +139,19 @@
    "url": "https://www.moe.gov.sg/primary/compulsory-education/overview",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "out-of-school-children-2026",
+   "kind": "compare"
+  },
+  {
+   "id": "bilingual-policy",
+   "kind": "support"
+  },
+  {
+   "id": "ethnic-integration-policy",
+   "kind": "support"
+  }
  ]
 }

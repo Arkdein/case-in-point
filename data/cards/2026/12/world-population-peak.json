@@ -1,0 +1,165 @@
+{
+ "id": "world-population-peak",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2024,
+ "scope": "intl",
+ "themes": [
+  "family",
+  "global"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "联合国：世界人口将在 2080 年代中期达到顶峰",
+  "en": "UN: world population will peak in the mid-2080s"
+ },
+ "background": {
+  "zh": "联合国经济和社会事务部每两年发布《世界人口展望》，预测全球人口的变化。2024 年的报告显示，世界人口很可能在本世纪内达到顶峰。",
+  "en": "UN DESA's World Population Prospects projects global population change. The 2024 edition shows world population is likely to peak this century."
+ },
+ "facts": [
+  {
+   "zh": "2024 年世界人口为 82 亿，预计在 2080 年代中期达到约 103 亿的顶峰，之后在本世纪末回落到约 102 亿。",
+   "en": "The world had 8.2 billion people in 2024, projected to peak at about 10.3 billion in the mid-2080s and ease to 10.2 billion by 2100.",
+   "mark": [
+    "103 亿"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "人口在本世纪内达到顶峰的可能性为 80%，而十年前估计只有约 30%。",
+   "en": "The chance of a peak this century is 80%, compared with about 30% a decade ago.",
+   "mark": [
+    "80%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2024 年，全球 28% 的人口生活在人口已经见顶的 63 个国家和地区。",
+   "en": "In 2024, 28% of the world's people lived in 63 countries and areas whose population had already peaked.",
+   "mark": [
+    "28%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "全球生育率从 1990 年的每名女性 3.3 个孩子，降至现在的 2.3 个。",
+   "en": "Global fertility fell from 3.3 births per woman in 1990 to 2.3 today.",
+   "mark": [
+    "2.3 个"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "到 2070 年代末，全球 65 岁或以上的人口将达 22 亿，超过 18 岁以下的人口。",
+   "en": "By the late 2070s, people aged 65 and over will number 2.2 billion, outnumbering those under 18.",
+   "mark": [
+    "22 亿"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "联合国预测，世界人口将在 2080 年代中期达到约 103 亿的顶峰，之后开始下降。",
+   "en": "The UN projects world population will peak at about 10.3 billion in the mid-2080s and then decline."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明人口老龄化和低生育率已不是个别国家的问题，而是全球趋势；各国都必须重新思考如何照顾长者、维持经济活力。",
+   "en": "Ageing and low fertility are no longer one country's problem but a global trend; every country must rethink elder care and economic vitality.",
+   "claim": "人口老龄化和低生育率已不是个别国家的问题，而是全球趋势"
+  },
+  {
+   "kind": "counter",
+   "zh": "另一方面，人口较早见顶也可能减轻环境压力；问题不在于人口多少，而在于每个人的消费方式。",
+   "en": "On the other hand, an earlier peak may ease environmental pressure; what matters is not just numbers but how each person consumes."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "人口增长放缓，可能减少对资源和环境的压力。",
+    "en": "Slower growth may ease pressure on resources and the environment."
+   }
+  ],
+  "against": [
+   {
+    "zh": "老龄化加快，劳动力减少，养老和医疗负担加重。",
+    "en": "Faster ageing shrinks the workforce and raises pension and health costs."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "人口顶峰",
+   "en": "population peak"
+  },
+  {
+   "zh": "生育率",
+   "en": "fertility rate"
+  },
+  {
+   "zh": "人口老龄化",
+   "en": "population ageing"
+  },
+  {
+   "zh": "劳动力",
+   "en": "workforce"
+  },
+  {
+   "zh": "预测",
+   "en": "projection"
+  },
+  {
+   "zh": "全球趋势",
+   "en": "global trend"
+  }
+ ],
+ "useFor": {
+  "zh": "人口与家庭、老龄化、环境与资源、全球议题。",
+  "en": "Population and family, ageing, environment and resources, global issues."
+ },
+ "careful": {
+  "zh": "这些是联合国的预测，不是已经发生的事实；写作时要用“预计”“可能”。",
+  "en": "These are UN projections, not facts; use words like 'projected' or 'likely'."
+ },
+ "sources": [
+  {
+   "publisher": "UN Department of Economic and Social Affairs",
+   "title": "World Population Prospects 2024: Summary of Results — key messages",
+   "date": "2024-07-11",
+   "url": "https://population.un.org/WPP/Publications/Files/WPP2024_Key-Messages.pdf",
+   "accessed": "2026-12-14"
+  }
+ ],
+ "related": [
+  {
+   "id": "super-aged-society",
+   "kind": "support"
+  },
+  {
+   "id": "fertility-rate-2025",
+   "kind": "support"
+  },
+  {
+   "id": "japan-births-2025",
+   "kind": "compare"
+  }
+ ]
+}

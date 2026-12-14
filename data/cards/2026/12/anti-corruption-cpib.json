@@ -152,5 +152,19 @@
    "url": "https://www.cpib.gov.sg/press-room/effective-enforcement-and-collective-action-key-to-keeping-singapore-corruption-free/",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "tripartism",
+   "kind": "support"
+  },
+  {
+   "id": "election-deepfake-ban",
+   "kind": "compare"
+  },
+  {
+   "id": "scams-2025",
+   "kind": "compare"
+  }
  ]
 }

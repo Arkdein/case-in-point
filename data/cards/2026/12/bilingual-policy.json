@@ -148,5 +148,19 @@
    "url": "https://moe.gov.sg/news/speeches/20200829-speech-by-minister-for-education-lawrence-wong-at-the-9th-mother-tongue-languages-symposium-e-mtls",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "speak-mandarin-campaign",
+   "kind": "support"
+  },
+  {
+   "id": "compulsory-education",
+   "kind": "support"
+  },
+  {
+   "id": "reading-habits-2024",
+   "kind": "compare"
+  }
  ]
 }

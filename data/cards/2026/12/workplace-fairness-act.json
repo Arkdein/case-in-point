@@ -143,5 +143,19 @@
    "url": "https://www.mom.gov.sg/newsroom/press-releases/2025/workplace-fairness%2D%2Ddispute-resolution%2D%2D%2D%2Dbill-press-release",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "tripartism",
+   "kind": "support"
+  },
+  {
+   "id": "retirement-re-employment",
+   "kind": "support"
+  },
+  {
+   "id": "flexible-work-arrangements",
+   "kind": "support"
+  }
  ]
 }

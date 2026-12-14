@@ -136,5 +136,19 @@
    "url": "https://www.moh.gov.sg/newsroom/medishield-life-coverage-for-all-singapore-residents-to-start-on-1-november-2015/",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "healthier-sg",
+   "kind": "support"
+  },
+  {
+   "id": "central-provident-fund",
+   "kind": "support"
+  },
+  {
+   "id": "super-aged-society",
+   "kind": "support"
+  }
  ]
 }

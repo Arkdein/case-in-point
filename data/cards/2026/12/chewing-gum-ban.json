@@ -153,5 +153,19 @@
    "url": "https://www.rte.ie/news/2010/0304/singapore.html",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "carrier-bag-charge",
+   "kind": "compare"
+  },
+  {
+   "id": "e-scooter-footpath-ban",
+   "kind": "compare"
+  },
+  {
+   "id": "smartphone-rules-secondary-schools",
+   "kind": "compare"
+  }
  ]
 }

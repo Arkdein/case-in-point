@@ -140,5 +140,19 @@
    "url": "https://www.nea.gov.sg/media/news/news/index/hawker-culture-is-singapore-s-first-inscription-on-unesco-s-representative-list-of-the-intangible-cultural-heritage-of-humanity",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "speak-mandarin-campaign",
+   "kind": "support"
+  },
+  {
+   "id": "food-resilience-2035",
+   "kind": "compare"
+  },
+  {
+   "id": "national-giving-study-2023",
+   "kind": "compare"
+  }
  ]
 }

@@ -1,0 +1,164 @@
+{
+ "id": "extreme-poverty-2026",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "scope": "intl",
+ "themes": [
+  "global",
+  "work"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "世界银行：全球十分之一人口仍生活在极端贫穷中",
+  "en": "World Bank: one in ten people still live in extreme poverty"
+ },
+ "background": {
+  "zh": "世界银行以每人每天 3 美元为极端贫穷线。自 1990 年以来，全球极端贫穷人数大幅减少，但冠病疫情后，减贫进展几乎停滞。",
+  "en": "The World Bank sets the extreme poverty line at US$3 a person a day. Extreme poverty fell sharply after 1990, but progress has stalled since the pandemic."
+ },
+ "facts": [
+  {
+   "zh": "2026 年，全球约有 8 亿 1100 万人每天生活费不足 3 美元，约占全球人口的十分之一。",
+   "en": "In 2026, about 811 million people, one in ten worldwide, live on less than US$3 a day.",
+   "mark": [
+    "8 亿 1100 万人",
+    "十分之一"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "这个比例自疫情以来几乎没有变化；若经济增长没有加快，2030 年的极端贫穷人数可能比现在更多。",
+   "en": "The rate has barely changed since the pandemic; without faster growth, more people may be extremely poor in 2030 than today.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "全球约 37 亿人，接近一半人口，每天生活费不足 8.3 美元。",
+   "en": "About 3.7 billion people, nearly half the world, live on less than US$8.30 a day.",
+   "mark": [
+    "37 亿人"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "预计到 2030 年，87% 的极端贫穷人口将生活在撒哈拉以南非洲或受冲突影响的脆弱地区。",
+   "en": "By 2030, an estimated 87% of the extremely poor will live in Sub-Saharan Africa or fragile, conflict-affected places.",
+   "mark": [
+    "87%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "世界银行估计，若贫穷家庭的成年人就业率提高到 75%，全球极端贫穷可减少约五分之一。",
+   "en": "The World Bank estimates raising employment among adults in poor households to 75% would cut extreme poverty by about a fifth.",
+   "mark": [
+    "五分之一"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "世界银行指出，2026 年全球约有 8 亿 1100 万人每天生活费不足 3 美元。",
+   "en": "The World Bank says about 811 million people lived on under US$3 a day in 2026."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明单靠救济无法让人真正脱贫；创造更多、更好的工作，让人凭自己的能力改善生活，才是长远之计。",
+   "en": "Aid alone cannot end poverty; creating more and better jobs, so people can improve their lives through their own abilities, is the lasting solution.",
+   "claim": "单靠救济无法让人真正脱贫"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，在战乱和脆弱地区，连基本的安全和教育都难以保障，单靠就业并不足够，国际援助仍不可缺少。",
+   "en": "But in war-torn and fragile places even basic safety and schooling are hard to secure; jobs alone are not enough and international aid remains essential."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "以就业带动脱贫，让人保有尊严，成效也更持久。",
+    "en": "Lifting people out of poverty through work preserves dignity and lasts longer."
+   }
+  ],
+  "against": [
+   {
+    "zh": "冲突地区缺乏工作机会，短期内仍需直接援助。",
+    "en": "Conflict zones lack jobs, so direct aid is still needed in the short term."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "极端贫穷",
+   "en": "extreme poverty"
+  },
+  {
+   "zh": "贫穷线",
+   "en": "poverty line"
+  },
+  {
+   "zh": "脱贫",
+   "en": "to escape poverty"
+  },
+  {
+   "zh": "救济",
+   "en": "relief, aid"
+  },
+  {
+   "zh": "脆弱地区",
+   "en": "fragile areas"
+  },
+  {
+   "zh": "长远之计",
+   "en": "long-term solution"
+  }
+ ],
+ "useFor": {
+  "zh": "贫富差距、扶贫与就业、国际合作、全球议题。",
+  "en": "Inequality, poverty and jobs, international cooperation, global issues."
+ },
+ "careful": {
+  "zh": "世界银行在 2025 年把极端贫穷线从 2.15 美元调高到 3 美元，所以与旧数字比较时要注意口径不同。",
+  "en": "The World Bank raised the line from US$2.15 to US$3 in 2025, so older figures are not directly comparable."
+ },
+ "sources": [
+  {
+   "publisher": "World Bank",
+   "title": "More and better jobs key to putting poverty reduction back on track",
+   "date": "2026-10-26",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/10/26/more-and-better-jobs-key-to-putting-poverty-reduction-back-on-track",
+   "accessed": "2026-12-14"
+  }
+ ],
+ "related": [
+  {
+   "id": "youth-neet-ilo",
+   "kind": "support"
+  },
+  {
+   "id": "workfare-income-supplement",
+   "kind": "compare"
+  },
+  {
+   "id": "global-hunger-sofi-2026",
+   "kind": "support"
+  }
+ ]
+}

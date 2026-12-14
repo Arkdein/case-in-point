@@ -127,5 +127,19 @@
    "url": "https://www.population.gov.sg/our-population/population-trends/longevity/",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "age-well-sg",
+   "kind": "support"
+  },
+  {
+   "id": "retirement-re-employment",
+   "kind": "support"
+  },
+  {
+   "id": "world-population-peak",
+   "kind": "compare"
+  }
  ]
 }

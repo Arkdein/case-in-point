@@ -150,5 +150,19 @@
    "url": "https://www.mddi.gov.sg/newsroom/closing-speech-by-minister-josephine-teo-at-the-second-reading-of-the-eliona-bill/",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "eu-ai-act",
+   "kind": "support"
+  },
+  {
+   "id": "total-defence",
+   "kind": "support"
+  },
+  {
+   "id": "online-safety-commission",
+   "kind": "support"
+  }
  ]
 }

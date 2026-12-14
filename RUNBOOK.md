@@ -54,6 +54,7 @@ One JSON file per card at `data/cards/YYYY/MM/<id>.json`, where `<id>` is lowerc
 | `title` | One line stating the finding, zh + en |
 | `themes`, `use` | Theme ids from `data/themes.json`; `Q1` and/or `Q4` |
 | `scope`, `dataYear` | `sg` or `intl`; the year the figures describe |
+| `related` | 2 to 4 hand-picked links: `{"id": "...", "kind": "support" | "compare" | "other-side"}`. Pick cards a student could genuinely pair in one paragraph or use as a counterpoint. When adding a card, also add it to the `related` list of 1 to 3 existing cards it pairs with (keep each list at 4 or fewer) |
 | `inForce` (optional) | `true` when the card is about a law, policy, ban or listing that still applies; re-check it is still in force whenever the card is updated |
 | `background` | 2–3 sentences of context, zh + en |
 | `facts` | 3–6 facts, zh + en; `mark` lists the zh phrases to highlight (figures, dates); `source` lists indexes into `sources` |
@@ -95,3 +96,9 @@ Commit as `Arkdein` with the email already used in this repo's history (never a 
 ## Error reports
 
 Until `assets/config.js` holds a Google Form link, readers are sent to the About page. When reports arrive, Randall passes them to a Claude session; fixes follow this runbook and are logged as `updated` or `retired`.
+
+## Balance (added 14 Dec 2026)
+
+- Keep international cards (`scope: intl`) at about one in four of all cards. If they fall below that, prefer international candidates in the next run.
+- Prefer themes with the fewest cards when choosing between equally good candidates.
+- `data/vocab.json` (the vocabulary page) is rebuilt by `tools/build.py`; never edit it by hand.

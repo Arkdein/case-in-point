@@ -1,0 +1,163 @@
+{
+ "id": "japan-births-2025",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "intl",
+ "themes": [
+  "family",
+  "global"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "日本出生人数连续十年创新低",
+  "en": "Japan's births hit a record low for the tenth year running"
+ },
+ "background": {
+  "zh": "日本的出生人数自 1970 年代中期以来不断下降，人口老龄化也日益严重。2025 年，出生人数再创自 1899 年有统计以来的新低。",
+  "en": "Japan's births have fallen since the mid-1970s as its population ages. In 2025 they hit another low since records began in 1899."
+ },
+ "facts": [
+  {
+   "zh": "2025 年，日本出生人数为 67 万 1236 人，比前一年减少 1 万 4937 人，是 1899 年有统计以来最少的一年。",
+   "en": "Japan had 671,236 births in 2025, 14,937 fewer than in 2024 and the lowest since records began in 1899.",
+   "mark": [
+    "67 万 1236 人"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "这是出生人数连续第十年下降。",
+   "en": "It was the tenth straight year of decline.",
+   "mark": [
+    "连续第十年"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "总和生育率跌至 1.14，再创新低。",
+   "en": "The total fertility rate fell to a new low of 1.14.",
+   "mark": [
+    "1.14"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "同年死亡人数为 158 万 9489 人，人口自然减少超过 91 万人。",
+   "en": "Deaths totalled 1,589,489, a natural decrease of over 910,000.",
+   "mark": [
+    "超过 91 万人"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "结婚对数连续第二年增加，达 48 万 9119 对，但仍处于低水平。",
+   "en": "Marriages rose for a second year to 489,119, though they remain low.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "日本 2025 年出生人数只有约 67 万人，连续十年创新低，总和生育率跌至 1.14。",
+   "en": "Japan recorded only about 671,000 births in 2025, a tenth straight record low, with fertility at 1.14."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明人口问题一旦形成长期趋势，就很难在短时间内扭转；越早正视，越有可能保持社会的活力。",
+   "en": "Once a population trend sets in, it is hard to reverse quickly; the earlier a society faces it, the better its chance of staying vibrant.",
+   "claim": "人口问题一旦形成长期趋势，就很难在短时间内扭转"
+  },
+  {
+   "kind": "counter",
+   "zh": "另一方面，结婚对数已连续两年增加，说明年轻人的家庭观念并未完全消失，关键在于如何减轻他们组织家庭的压力。",
+   "en": "On the other hand, marriages have risen two years running; young people have not given up on family, and the key is easing the pressures of starting one."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "日本的例子提醒其他国家及早应对低生育率和老龄化。",
+    "en": "Japan's case warns other countries to tackle low fertility and ageing early."
+   }
+  ],
+  "against": [
+   {
+    "zh": "人口减少也可能带来更少的拥挤和资源压力，不全是坏事。",
+    "en": "A smaller population may also mean less crowding and pressure on resources."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "出生率",
+   "en": "birth rate"
+  },
+  {
+   "zh": "创新低",
+   "en": "to hit a record low"
+  },
+  {
+   "zh": "人口自然减少",
+   "en": "natural population decrease"
+  },
+  {
+   "zh": "组织家庭",
+   "en": "to start a family"
+  },
+  {
+   "zh": "社会活力",
+   "en": "social vitality"
+  },
+  {
+   "zh": "老龄化",
+   "en": "ageing"
+  }
+ ],
+ "useFor": {
+  "zh": "生育率与家庭、人口老龄化、社会发展，可与新加坡和韩国比较。",
+  "en": "Fertility and family, ageing, social change; compare with Singapore and South Korea."
+ },
+ "careful": {
+  "zh": "67 万 1236 人是确定数字，只计算在日本出生的日本国民；年初公布的初步数字约 70 万，口径不同。",
+  "en": "671,236 is the final count of Japanese nationals born in Japan; an earlier preliminary figure of about 705,000 used a wider definition."
+ },
+ "sources": [
+  {
+   "publisher": "Nippon.com",
+   "title": "Baby Decline: Births in Japan Drop for the Tenth Successive Year",
+   "date": "2026-06-09",
+   "url": "https://www.nippon.com/en/japan-data/h02802/",
+   "accessed": "2026-12-14"
+  }
+ ],
+ "related": [
+  {
+   "id": "fertility-rate-2025",
+   "kind": "compare"
+  },
+  {
+   "id": "south-korea-births-2025",
+   "kind": "compare"
+  },
+  {
+   "id": "world-population-peak",
+   "kind": "support"
+  }
+ ]
+}

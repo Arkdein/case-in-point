@@ -1,6 +1,48 @@
 [
  {
   "date": "2026-12-14",
+  "run": "international-and-features",
+  "summary_zh": "新增 13 张国际论据卡；每张卡加上“相关论据卡”；新增收藏与复习单、词汇表和写作示范。",
+  "summary_en": "13 international cards added; related cards on every card; new saved cards and revision sheet, vocabulary page and writing guide.",
+  "added": [
+   "australia-social-media-minimum-age",
+   "school-phone-bans-worldwide",
+   "south-korea-births-2025",
+   "japan-births-2025",
+   "china-retirement-age",
+   "eu-ai-act",
+   "global-e-waste",
+   "global-food-waste",
+   "world-population-peak",
+   "youth-neet-ilo",
+   "world-military-spending-2025",
+   "world-happiness-report-2026",
+   "extreme-poverty-2026"
+  ],
+  "updated": [],
+  "retired": [],
+  "skipped": [],
+  "notes": [
+   {
+    "zh": "国际论据卡由 7 张增至 20 张，约占全部的四分之一。",
+    "en": "International cards rose from 7 to 20, about a quarter of all cards."
+   },
+   {
+    "zh": "电子垃圾、食物浪费和青年就业三张卡用的是目前最新的全球报告，但数据年份是 2022 和 2023 年，因此标明“可能已过时”；有新版报告时应更新。",
+    "en": "The e-waste, food waste and youth employment cards use the latest global reports, but their data years are 2022 and 2023, so they are marked as possibly out of date; update them when new editions appear."
+   },
+   {
+    "zh": "全球校园手机禁令的 2026 年数字（58%）来自教科文组织团队向媒体公布的数据，2024 年的数字来自教科文组织自己的网页。",
+    "en": "The 2026 school phone ban figure (58%) was given by the UNESCO team to the press; the 2024 figure comes from UNESCO's own page."
+   },
+   {
+    "zh": "日本出生人数采用 6 月公布的确定数字（只计算在日本出生的日本国民），不是 2 月的初步数字。",
+    "en": "Japan's births use the final June figure (Japanese nationals born in Japan), not the February preliminary figure."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
   "run": "long-standing-policies-2",
   "summary_zh": "新增 2 张卡：集选区制度、劳资政三方合作；确认 1 个中文名称。",
   "summary_en": "2 cards added: GRCs and tripartism; 1 Chinese name confirmed.",

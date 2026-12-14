@@ -154,5 +154,19 @@
    "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/15feb19_nr/",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "national-service",
+   "kind": "support"
+  },
+  {
+   "id": "scams-2025",
+   "kind": "support"
+  },
+  {
+   "id": "election-deepfake-ban",
+   "kind": "support"
+  }
  ]
 }

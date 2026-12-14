@@ -146,5 +146,19 @@
    "url": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-facts-and-figures.aspx",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "smart-nation-2",
+   "kind": "compare"
+  },
+  {
+   "id": "out-of-school-children-2026",
+   "kind": "support"
+  },
+  {
+   "id": "global-e-waste",
+   "kind": "other-side"
+  }
  ]
 }

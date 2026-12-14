@@ -1,0 +1,166 @@
+{
+ "id": "global-food-waste",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2022,
+ "scope": "intl",
+ "themes": [
+  "environment",
+  "global"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "全球每天浪费超过 10 亿份餐食",
+  "en": "The world wastes over a billion meals a day"
+ },
+ "background": {
+  "zh": "联合国环境规划署的《食物浪费指数报告》追踪零售、餐饮和家庭三个层面的食物浪费，以衡量各国在 2030 年前把食物浪费减半的进展。",
+  "en": "UNEP's Food Waste Index Report tracks food waste in retail, food service and households, measuring progress towards halving food waste by 2030."
+ },
+ "facts": [
+  {
+   "zh": "2022 年，全球浪费了 10 亿 5000 万吨食物，平均每人 132 公斤，几乎占消费者可得食物的五分之一。",
+   "en": "In 2022, the world wasted 1.05 billion tonnes of food, 132 kg per person, almost a fifth of food available to consumers.",
+   "mark": [
+    "10 亿 5000 万吨",
+    "五分之一"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "其中 60% 来自家庭，餐饮业占 28%，零售业占 12%。",
+   "en": "Households accounted for 60%, food service 28% and retail 12%.",
+   "mark": [
+    "60%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "家庭每天浪费的食物超过 10 亿份餐食。",
+   "en": "Households wasted more than a billion meals a day.",
+   "mark": [
+    "10 亿份"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "同年，全球有 7 亿 8300 万人受饥饿影响，三分之一人口面临粮食不安全。",
+   "en": "That year, 783 million people faced hunger and a third of humanity was food insecure.",
+   "mark": [
+    "7 亿 8300 万人"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "粮食损失和浪费产生的温室气体，占全球每年排放量的 8% 至 10%。",
+   "en": "Food loss and waste generate 8–10% of annual global greenhouse gas emissions.",
+   "mark": [
+    "8% 至 10%"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "联合国环境规划署指出，2022 年全球浪费了超过 10 亿吨食物，而同年有 7 亿 8300 万人受饥饿影响。",
+   "en": "UNEP reports over a billion tonnes of food were wasted in 2022, while 783 million people went hungry."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明粮食问题不只是产量不足，更是分配和珍惜的问题；减少浪费，是每个家庭都能做到的改变。",
+   "en": "Food insecurity is not just about producing too little but about distribution and valuing food; cutting waste is a change every household can make.",
+   "claim": "粮食问题不只是产量不足，更是分配和珍惜的问题"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，单靠个人自觉并不足够，餐饮业和零售业的做法、以及剩余食物的再分配机制，同样需要改善。",
+   "en": "But individual effort alone is not enough; practices in restaurants and retail, and systems to redistribute surplus food, must improve too."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "减少浪费既能节省开支，也能减少碳排放。",
+    "en": "Cutting waste saves money and reduces emissions."
+   }
+  ],
+  "against": [
+   {
+    "zh": "浪费的食物难以直接送到饥饿的人手中，问题涉及更复杂的分配和贫穷。",
+    "en": "Wasted food cannot simply reach the hungry; the problem involves distribution and poverty."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "食物浪费",
+   "en": "food waste"
+  },
+  {
+   "zh": "粮食不安全",
+   "en": "food insecurity"
+  },
+  {
+   "zh": "饥饿",
+   "en": "hunger"
+  },
+  {
+   "zh": "温室气体",
+   "en": "greenhouse gases"
+  },
+  {
+   "zh": "珍惜",
+   "en": "to value, cherish"
+  },
+  {
+   "zh": "再分配",
+   "en": "redistribution"
+  }
+ ],
+ "useFor": {
+  "zh": "环保与消费、贫富差距、全球粮食问题、个人责任。",
+  "en": "The environment and consumption, inequality, global food issues, personal responsibility."
+ },
+ "careful": {
+  "zh": "10 亿 5000 万吨包括不能吃的部分（如骨头、果皮）；数据年份是 2022 年。",
+  "en": "1.05 billion tonnes includes inedible parts such as bones and peels; the data year is 2022."
+ },
+ "sources": [
+  {
+   "publisher": "UN Environment Programme",
+   "title": "World squanders over 1 billion meals a day: UN report",
+   "date": "2024-03-27",
+   "url": "https://www.unep.org/index.php/news-and-stories/press-release/world-squanders-over-1-billion-meals-day-un-report",
+   "accessed": "2026-12-14"
+  }
+ ],
+ "related": [
+  {
+   "id": "global-hunger-sofi-2026",
+   "kind": "other-side"
+  },
+  {
+   "id": "food-resilience-2035",
+   "kind": "compare"
+  },
+  {
+   "id": "recycling-rate-semakau",
+   "kind": "compare"
+  }
+ ]
+}

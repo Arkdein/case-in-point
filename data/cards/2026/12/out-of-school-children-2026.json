@@ -134,5 +134,19 @@
    "url": "https://news.un.org/en/story/2026/03/1167200",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "compulsory-education",
+   "kind": "compare"
+  },
+  {
+   "id": "youth-neet-ilo",
+   "kind": "support"
+  },
+  {
+   "id": "digital-divide-itu-2025",
+   "kind": "support"
+  }
  ]
 }

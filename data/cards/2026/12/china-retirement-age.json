@@ -1,0 +1,166 @@
+{
+ "id": "china-retirement-age",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "inForce": true,
+ "scope": "intl",
+ "themes": [
+  "work",
+  "family",
+  "global"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "中国七十多年来首次提高退休年龄",
+  "en": "China raises its retirement age for the first time in over 70 years"
+ },
+ "background": {
+  "zh": "中国的法定退休年龄自 1950 年代沿用至今。面对人口老龄化和劳动年龄人口减少，中国从 2025 年 1 月 1 日起，用 15 年时间逐步提高退休年龄。",
+  "en": "China's statutory retirement ages dated from the 1950s. Facing ageing and a shrinking workforce, it began raising them gradually over 15 years from 1 January 2025."
+ },
+ "facts": [
+  {
+   "zh": "男性的法定退休年龄将从 60 岁逐步提高到 63 岁。",
+   "en": "Men's statutory retirement age will rise gradually from 60 to 63.",
+   "mark": [
+    "63 岁"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "女干部从 55 岁提高到 58 岁，女工人从 50 岁提高到 55 岁。",
+   "en": "Women cadres' retirement age will rise from 55 to 58, and women blue-collar workers' from 50 to 55.",
+   "mark": [
+    "58 岁",
+    "55 岁"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "从 2030 年起，领取养老金所需的最低缴费年限将从 15 年逐步提高到 20 年。",
+   "en": "From 2030, the minimum years of pension contributions will rise gradually from 15 to 20.",
+   "mark": [
+    "20 年"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2023 年底，中国 60 岁或以上人口达 2 亿 9700 万，占总人口的 21.1%。",
+   "en": "At the end of 2023, 297 million people in China were 60 or older, 21.1% of the population.",
+   "mark": [
+    "21.1%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "员工可以弹性提前最多三年退休，或在雇主同意下推迟最多三年。",
+   "en": "Workers may retire up to three years early, or postpone by up to three years with their employer's agreement.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "中国从 2025 年起用 15 年逐步提高退休年龄，男性将从 60 岁提高到 63 岁。",
+   "en": "From 2025, China is raising retirement ages over 15 years, with men's rising from 60 to 63."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明在人口老龄化的时代，社会制度必须随寿命延长而调整；让人们工作得更久，是减轻养老负担的现实选择。",
+   "en": "As societies age, institutions must adjust to longer lives; working longer is a practical way to ease the pension burden.",
+   "claim": "社会制度必须随寿命延长而调整"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，并非每个人都适合延长工作年限，从事体力劳动的员工尤其辛苦，因此政策保留了弹性选择。",
+   "en": "But not everyone can work longer, especially manual workers, which is why the policy keeps flexible options."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "缓解养老金压力，善用年长者的经验，回应寿命延长。",
+    "en": "Eases pension pressure, uses older workers' experience, reflects longer lives."
+   }
+  ],
+  "against": [
+   {
+    "zh": "推迟退休可能加重体力劳动者负担，也可能影响年轻人的就业机会。",
+    "en": "Later retirement may burden manual workers and could affect young people's job openings."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "法定退休年龄",
+   "en": "statutory retirement age"
+  },
+  {
+   "zh": "养老金",
+   "en": "pension"
+  },
+  {
+   "zh": "缴费年限",
+   "en": "years of contributions"
+  },
+  {
+   "zh": "劳动年龄人口",
+   "en": "working-age population"
+  },
+  {
+   "zh": "弹性",
+   "en": "flexibility"
+  },
+  {
+   "zh": "寿命延长",
+   "en": "longer life expectancy"
+  }
+ ],
+ "useFor": {
+  "zh": "人口老龄化、工作与退休、社会保障，可与新加坡的重新雇佣政策比较。",
+  "en": "Ageing, work and retirement, social security; compare with Singapore's re-employment rules."
+ },
+ "careful": {
+  "zh": "退休年龄是逐月、按出生年份分阶段提高的，并非 2025 年起所有人立即延后三年。",
+  "en": "Ages rise in monthly steps by birth cohort; not everyone retires three years later from 2025."
+ },
+ "sources": [
+  {
+   "publisher": "Xinhua (via Wuxi Municipal Government)",
+   "title": "China implements gradual retirement age increase to address population aging",
+   "date": "2025-01-02",
+   "url": "https://en.wuxi.gov.cn/2025-01/02/c_1061866.htm",
+   "accessed": "2026-12-14"
+  }
+ ],
+ "related": [
+  {
+   "id": "retirement-re-employment",
+   "kind": "compare"
+  },
+  {
+   "id": "world-population-peak",
+   "kind": "support"
+  },
+  {
+   "id": "japan-births-2025",
+   "kind": "support"
+  }
+ ]
+}

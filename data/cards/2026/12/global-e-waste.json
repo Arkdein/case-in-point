@@ -1,0 +1,165 @@
+{
+ "id": "global-e-waste",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2022,
+ "scope": "intl",
+ "themes": [
+  "environment",
+  "tech",
+  "global"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "全球电子垃圾创新高，只有约两成妥善回收",
+  "en": "Global e-waste hits a record, with only about a fifth properly recycled"
+ },
+ "background": {
+  "zh": "手机、电脑和家电不断更新换代，被丢弃的电子产品越来越多。联合国机构发布的《全球电子垃圾监测报告》追踪全球电子垃圾的数量和回收情况。",
+  "en": "As phones, computers and appliances are replaced ever faster, more electronics are thrown away. The UN's Global E-waste Monitor tracks how much e-waste is produced and recycled."
+ },
+ "facts": [
+  {
+   "zh": "2022 年，全球产生创纪录的 6200 万吨电子垃圾，比 2010 年增加 82%。",
+   "en": "The world produced a record 62 million tonnes of e-waste in 2022, up 82% from 2010.",
+   "mark": [
+    "6200 万吨",
+    "82%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "其中只有 22.3% 有记录显示被妥善收集和回收。",
+   "en": "Only 22.3% was documented as properly collected and recycled.",
+   "mark": [
+    "22.3%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "预计到 2030 年，电子垃圾将增至 8200 万吨，回收率则可能跌到 20%。",
+   "en": "E-waste is projected to reach 82 million tonnes by 2030, while the recycling rate may fall to 20%.",
+   "mark": [
+    "8200 万吨"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "没有回收的电子垃圾中，价值约 620 亿美元的可回收资源下落不明。",
+   "en": "About US$62 billion of recoverable resources in e-waste went unaccounted for.",
+   "mark": [
+    "620 亿美元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "亚洲产生的电子垃圾约占全球一半，即约 3000 万吨。",
+   "en": "Asia produced about half of all e-waste, around 30 million tonnes.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "联合国报告显示，2022 年全球产生 6200 万吨电子垃圾，但只有 22.3% 被妥善回收。",
+   "en": "A UN report shows the world produced 62 million tonnes of e-waste in 2022, but only 22.3% was properly recycled."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明科技进步也有代价；我们享受新产品带来的便利时，也必须为旧产品的去向负责。",
+   "en": "Technological progress has a price; as we enjoy new devices, we must also take responsibility for where old ones go.",
+   "claim": "科技进步也有代价"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，回收不是唯一的答案；延长产品寿命、方便维修、减少不必要的更换，才能从源头减少电子垃圾。",
+   "en": "But recycling is not the only answer; longer-lasting products, easier repair and fewer needless upgrades cut e-waste at the source."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "电子垃圾含有珍贵金属，妥善回收既环保又能节省资源。",
+    "en": "E-waste holds valuable metals; proper recycling helps the environment and saves resources."
+   }
+  ],
+  "against": [
+   {
+    "zh": "回收追不上产生的速度，单靠回收无法解决问题。",
+    "en": "Recycling cannot keep pace with growth, so it alone will not solve the problem."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "电子垃圾",
+   "en": "e-waste"
+  },
+  {
+   "zh": "回收",
+   "en": "to recycle"
+  },
+  {
+   "zh": "更新换代",
+   "en": "to upgrade, replace"
+  },
+  {
+   "zh": "资源",
+   "en": "resources"
+  },
+  {
+   "zh": "从源头",
+   "en": "at the source"
+  },
+  {
+   "zh": "可持续",
+   "en": "sustainable"
+  }
+ ],
+ "useFor": {
+  "zh": "科技与环境、消费习惯、可持续发展、个人责任。",
+  "en": "Technology and the environment, consumer habits, sustainability, personal responsibility."
+ },
+ "careful": {
+  "zh": "这是 2024 年报告中 2022 年的数据，是目前所引的最新全球数字；有新版报告时应更新。",
+  "en": "These are 2022 figures from the 2024 report, the latest cited here; update when a new edition appears."
+ },
+ "sources": [
+  {
+   "publisher": "International Telecommunication Union",
+   "title": "Global E-waste Monitor 2024: Electronic waste rising five times faster than documented e-waste recycling",
+   "date": "2024-03-20",
+   "url": "https://www.itu.int/en/mediacentre/pages/pr-2024-03-20-e-waste-recycling.aspx",
+   "accessed": "2026-12-14"
+  }
+ ],
+ "related": [
+  {
+   "id": "recycling-rate-semakau",
+   "kind": "compare"
+  },
+  {
+   "id": "digital-divide-itu-2025",
+   "kind": "other-side"
+  },
+  {
+   "id": "smart-nation-2",
+   "kind": "other-side"
+  }
+ ]
+}

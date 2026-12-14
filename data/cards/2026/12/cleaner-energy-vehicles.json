@@ -144,5 +144,19 @@
    "url": "https://www.nea.gov.sg/media/news/news/index/extension-of-vehicular-emissions-scheme-(ves)-and-ev-early-adoption-incentive-(eeai)-to-support-vehicle-electrification",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "carbon-tax",
+   "kind": "support"
+  },
+  {
+   "id": "certificate-of-entitlement",
+   "kind": "compare"
+  },
+  {
+   "id": "global-temperature-2025",
+   "kind": "support"
+  }
  ]
 }

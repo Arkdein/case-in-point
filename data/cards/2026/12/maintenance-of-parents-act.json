@@ -154,5 +154,19 @@
    "url": "https://msf.gov.sg/media-room/article/Maintenance-applications-submitted-to-the-Tribunal-for-the-Maintenance-of-Parents",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "home-caregiving-grant",
+   "kind": "support"
+  },
+  {
+   "id": "super-aged-society",
+   "kind": "support"
+  },
+  {
+   "id": "age-well-sg",
+   "kind": "compare"
+  }
  ]
 }

@@ -138,5 +138,19 @@
    "url": "https://www.mom.gov.sg/employment-practices/re-employment",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "china-retirement-age",
+   "kind": "compare"
+  },
+  {
+   "id": "super-aged-society",
+   "kind": "support"
+  },
+  {
+   "id": "central-provident-fund",
+   "kind": "support"
+  }
  ]
 }

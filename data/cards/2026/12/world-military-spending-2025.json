@@ -1,0 +1,156 @@
+{
+ "id": "world-military-spending-2025",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "intl",
+ "themes": [
+  "governance",
+  "global"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "全球军费连续 11 年上升，达 2 万 8870 亿美元",
+  "en": "World military spending rises for an 11th year to US$2.887 trillion"
+ },
+ "background": {
+  "zh": "斯德哥尔摩国际和平研究所每年公布全球军费开支数据。近年来，战争和地缘政治紧张局势推动多国增加军费。",
+  "en": "SIPRI publishes global military spending data every year. Wars and geopolitical tension have pushed many countries to spend more."
+ },
+ "facts": [
+  {
+   "zh": "2025 年，全球军费开支达 2 万 8870 亿美元，扣除通胀后比前一年增加 2.9%，是连续第 11 年上升。",
+   "en": "World military spending reached US$2,887 billion in 2025, up 2.9% in real terms, the 11th consecutive rise.",
+   "mark": [
+    "2 万 8870 亿美元",
+    "连续第 11 年"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "军费占全球国内生产总值的 2.5%，是 2009 年以来最高。",
+   "en": "Military spending was 2.5% of global GDP, the highest since 2009.",
+   "mark": [
+    "2.5%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "美国、中国和俄罗斯三国合计 1 万 4800 亿美元，占全球的 51%。",
+   "en": "The US, China and Russia together spent US$1,480 billion, 51% of the global total.",
+   "mark": [
+    "51%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "欧洲军费增加 14%，达 8640 亿美元；亚洲和大洋洲增加 8.1%，是 2009 年以来最大的年增幅。",
+   "en": "Europe's spending rose 14% to US$864 billion; Asia and Oceania rose 8.1%, the largest annual increase since 2009.",
+   "mark": [
+    "14%"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "斯德哥尔摩国际和平研究所指出，2025 年全球军费达 2 万 8870 亿美元，连续 11 年上升。",
+   "en": "SIPRI reports world military spending reached US$2.887 trillion in 2025, rising for an 11th straight year."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明世界正变得越来越不安全，各国都在为可能的冲突做准备；和平不是理所当然的，需要外交和国际合作来维护。",
+   "en": "The world feels less secure and countries are preparing for conflict; peace cannot be taken for granted and must be kept through diplomacy and cooperation.",
+   "claim": "和平不是理所当然的"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，军费增加也意味着用在教育、医疗和扶贫上的资源可能减少；如何在国防和民生之间取得平衡，是各国的难题。",
+   "en": "But more military spending may mean less for education, health and poverty relief; balancing defence and people's livelihoods is a hard choice."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "面对威胁，足够的国防能力可以起到威慑作用，保障国家安全。",
+    "en": "Adequate defence can deter threats and protect national security."
+   }
+  ],
+  "against": [
+   {
+    "zh": "军备竞赛可能加剧紧张，也挤压民生开支。",
+    "en": "An arms race may raise tension and squeeze spending on people's needs."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "军费开支",
+   "en": "military expenditure"
+  },
+  {
+   "zh": "地缘政治",
+   "en": "geopolitics"
+  },
+  {
+   "zh": "威慑",
+   "en": "deterrence"
+  },
+  {
+   "zh": "军备竞赛",
+   "en": "arms race"
+  },
+  {
+   "zh": "民生",
+   "en": "people's livelihoods"
+  },
+  {
+   "zh": "外交",
+   "en": "diplomacy"
+  }
+ ],
+ "useFor": {
+  "zh": "国际关系、和平与安全、国家资源分配，可与新加坡的全面防卫比较。",
+  "en": "International relations, peace and security, how nations allocate resources; compare with Singapore's Total Defence."
+ },
+ "careful": {
+  "zh": "增长率是扣除通胀后的实际增幅；不同国家的军费统计口径可能不同。",
+  "en": "Growth is in real terms after inflation; countries may count military spending differently."
+ },
+ "sources": [
+  {
+   "publisher": "Stockholm International Peace Research Institute",
+   "title": "Global military spending rise continues as European and Asian expenditures surge",
+   "date": "2026-04-27",
+   "url": "https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge",
+   "accessed": "2026-12-14"
+  }
+ ],
+ "related": [
+  {
+   "id": "total-defence",
+   "kind": "compare"
+  },
+  {
+   "id": "national-service",
+   "kind": "compare"
+  },
+  {
+   "id": "forced-displacement-2025",
+   "kind": "support"
+  }
+ ]
+}

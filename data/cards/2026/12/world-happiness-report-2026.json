@@ -1,0 +1,162 @@
+{
+ "id": "world-happiness-report-2026",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "scope": "intl",
+ "themes": [
+  "youth",
+  "tech",
+  "global"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "《世界幸福报告》：大量使用社交媒体拉低青年幸福感",
+  "en": "World Happiness Report: heavy social media use drags down young people's wellbeing"
+ },
+ "background": {
+  "zh": "《世界幸福报告》每年根据盖洛普世界民意调查，请受访者为自己的生活打分（0 至 10 分），并据此排名。2026 年的报告聚焦社交媒体与幸福感的关系。",
+  "en": "The World Happiness Report ranks countries by how people rate their lives from 0 to 10 in the Gallup World Poll. The 2026 edition focuses on social media and wellbeing."
+ },
+ "facts": [
+  {
+   "zh": "芬兰连续第九年被评为全球最幸福的国家，冰岛和丹麦分列第二、三位。",
+   "en": "Finland was ranked the happiest country for the ninth year running, followed by Iceland and Denmark.",
+   "mark": [
+    "连续第九年"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "过去十年，美国、加拿大、澳洲和新西兰 25 岁以下青年对生活的评分下降了将近一分（满分 10 分）。",
+   "en": "Over the past decade, life evaluations of under-25s in the US, Canada, Australia and New Zealand fell by almost one point out of 10.",
+   "mark": [
+    "将近一分"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "同期，世界其他地区青年的平均评分则上升。",
+   "en": "Over the same period, the average for young people elsewhere rose.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "每天使用社交媒体少于一小时的青年，幸福感最高；青少年平均每天使用 2.5 小时。",
+   "en": "Young people using social media for under an hour a day report the highest wellbeing; adolescents average 2.5 hours.",
+   "mark": [
+    "少于一小时"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "报告指出，大量使用社交媒体导致英语国家和西欧青年幸福感下降，女生受影响尤其明显。",
+   "en": "The report says heavy social media use is lowering young people's wellbeing in English-speaking countries and Western Europe, especially girls.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "2026 年《世界幸福报告》显示，每天使用社交媒体少于一小时的青年，幸福感最高。",
+   "en": "The 2026 World Happiness Report finds young people who use social media for under an hour a day are happiest."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明科技本身没有好坏，关键在于用得是否适度；懂得放下手机，才能把时间留给真实的人际关系。",
+   "en": "Technology is not good or bad in itself; what matters is moderation, and putting the phone down leaves time for real relationships.",
+   "claim": "科技本身没有好坏，关键在于用得是否适度"
+  },
+  {
+   "kind": "counter",
+   "zh": "另一方面，青年幸福感下降并非只有社交媒体一个原因；学业压力、经济前景和社会环境同样有影响。",
+   "en": "On the other hand, social media is not the only cause of falling youth wellbeing; study pressure, economic prospects and social conditions matter too."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "提醒青年和家长重视社交媒体的使用时间和方式。",
+    "en": "Reminds young people and parents to watch how long and how social media is used."
+   }
+  ],
+  "against": [
+   {
+    "zh": "调查显示的是关联，不一定是因果；完全不用社交媒体的人也可能错过一些好处。",
+    "en": "Surveys show association, not necessarily cause; those fully off social media may also miss some benefits."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "幸福感",
+   "en": "wellbeing, happiness"
+  },
+  {
+   "zh": "社交媒体",
+   "en": "social media"
+  },
+  {
+   "zh": "适度",
+   "en": "moderation"
+  },
+  {
+   "zh": "人际关系",
+   "en": "relationships"
+  },
+  {
+   "zh": "排名",
+   "en": "ranking"
+  },
+  {
+   "zh": "学业压力",
+   "en": "academic pressure"
+  }
+ ],
+ "useFor": {
+  "zh": "科技与青年、幸福的定义、心理健康、生活方式。",
+  "en": "Technology and youth, what happiness means, mental wellbeing, lifestyle."
+ },
+ "careful": {
+  "zh": "幸福排名依据的是人们对生活的自我评分，不是收入或其他客观指标。",
+  "en": "The ranking is based on people's own ratings of their lives, not income or other objective measures."
+ },
+ "sources": [
+  {
+   "publisher": "IISD SDG Knowledge Hub",
+   "title": "Heavy social media use tanks youth's well-being: World Happiness Report 2026",
+   "date": "2026-03-19",
+   "url": "https://sdg.iisd.org/news/heavy-social-media-use-tanks-youths-well-being-world-happiness-report-2026/",
+   "accessed": "2026-12-14"
+  }
+ ],
+ "related": [
+  {
+   "id": "youth-mental-health-study",
+   "kind": "compare"
+  },
+  {
+   "id": "australia-social-media-minimum-age",
+   "kind": "support"
+  },
+  {
+   "id": "smartphone-rules-secondary-schools",
+   "kind": "support"
+  }
+ ]
+}

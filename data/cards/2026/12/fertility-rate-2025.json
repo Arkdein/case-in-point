@@ -136,5 +136,23 @@
    "url": "https://www.singstat.gov.sg/publication-resources/population-trends-2026",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "large-families-scheme",
+   "kind": "support"
+  },
+  {
+   "id": "japan-births-2025",
+   "kind": "compare"
+  },
+  {
+   "id": "south-korea-births-2025",
+   "kind": "compare"
+  },
+  {
+   "id": "flexible-work-arrangements",
+   "kind": "support"
+  }
  ]
 }

@@ -145,5 +145,19 @@
    "url": "https://nvpc.org.sg/?p=9881",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "loneliness-who-report",
+   "kind": "other-side"
+  },
+  {
+   "id": "age-well-sg",
+   "kind": "support"
+  },
+  {
+   "id": "one-million-trees",
+   "kind": "support"
+  }
  ]
 }

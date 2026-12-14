@@ -143,5 +143,19 @@
    "url": "https://www.unhcr.org/nordic-and-baltic/node/997",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "world-military-spending-2025",
+   "kind": "support"
+  },
+  {
+   "id": "extreme-poverty-2026",
+   "kind": "support"
+  },
+  {
+   "id": "sdg-report-2026",
+   "kind": "support"
+  }
  ]
 }

@@ -146,5 +146,19 @@
    "url": "https://unric.org/en/sdgs-real-progress-but-unprecedented-obstacles/",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "extreme-poverty-2026",
+   "kind": "support"
+  },
+  {
+   "id": "out-of-school-children-2026",
+   "kind": "support"
+  },
+  {
+   "id": "global-hunger-sofi-2026",
+   "kind": "support"
+  }
  ]
 }

@@ -136,5 +136,19 @@
    "url": "https://www.pub.gov.sg/Public/WaterLoop/OurWaterStory/NEWater",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "food-resilience-2035",
+   "kind": "compare"
+  },
+  {
+   "id": "global-temperature-2025",
+   "kind": "support"
+  },
+  {
+   "id": "smart-nation-2",
+   "kind": "support"
+  }
  ]
 }

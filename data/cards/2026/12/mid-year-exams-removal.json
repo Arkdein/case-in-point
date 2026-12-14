@@ -133,5 +133,19 @@
    "url": "https://www.moe.gov.sg/news/press-releases/20220307-nurturing-confident-resilient-learners-and-supporting-students-with-different-needs",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "full-subject-based-banding",
+   "kind": "support"
+  },
+  {
+   "id": "youth-mental-health-study",
+   "kind": "support"
+  },
+  {
+   "id": "edusave",
+   "kind": "compare"
+  }
  ]
 }

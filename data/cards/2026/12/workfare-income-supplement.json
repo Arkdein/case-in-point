@@ -161,5 +161,19 @@
    "url": "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/1103-written-answer-to-pq-on-wis-recipients-by-age-and-disability",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "lower-wage-workers",
+   "kind": "support"
+  },
+  {
+   "id": "central-provident-fund",
+   "kind": "support"
+  },
+  {
+   "id": "extreme-poverty-2026",
+   "kind": "compare"
+  }
  ]
 }

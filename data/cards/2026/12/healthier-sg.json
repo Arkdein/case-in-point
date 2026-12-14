@@ -137,5 +137,19 @@
    "url": "https://www.moh.gov.sg/newsroom/one-time-1-500-healthier-sg-healthpoints-benefit-to-encourage-regular-health-plan-check-ins-/",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "medishield-life",
+   "kind": "support"
+  },
+  {
+   "id": "super-aged-society",
+   "kind": "support"
+  },
+  {
+   "id": "youth-mental-health-study",
+   "kind": "compare"
+  }
  ]
 }

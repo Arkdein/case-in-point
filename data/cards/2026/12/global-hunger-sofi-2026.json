@@ -144,5 +144,19 @@
    "url": "https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "global-food-waste",
+   "kind": "other-side"
+  },
+  {
+   "id": "extreme-poverty-2026",
+   "kind": "support"
+  },
+  {
+   "id": "food-resilience-2035",
+   "kind": "compare"
+  }
  ]
 }

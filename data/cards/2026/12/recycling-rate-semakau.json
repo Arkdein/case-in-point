@@ -152,5 +152,19 @@
    "url": "https://www.mse.gov.sg/policies/waste-management/",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "carrier-bag-charge",
+   "kind": "support"
+  },
+  {
+   "id": "global-e-waste",
+   "kind": "compare"
+  },
+  {
+   "id": "global-food-waste",
+   "kind": "compare"
+  }
  ]
 }

@@ -143,5 +143,19 @@
    "url": "https://www.moe.gov.sg/news/edtalks/what-you-need-to-know-about-full-sbb",
    "accessed": "2026-12-14"
   }
+ ],
+ "related": [
+  {
+   "id": "mid-year-exams-removal",
+   "kind": "support"
+  },
+  {
+   "id": "compulsory-education",
+   "kind": "support"
+  },
+  {
+   "id": "edusave",
+   "kind": "support"
+  }
  ]
 }
