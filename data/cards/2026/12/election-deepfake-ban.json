@@ -23,6 +23,16 @@
  },
  "facts": [
   {
+   "zh": "从选举令状发出到投票结束，禁止发布逼真地显示候选人说了或做了他没说过、没做过的事的网上选举广告。",
+   "en": "From the issue of the Writ to the close of polling, online election advertising that realistically shows a candidate saying or doing something they did not is banned.",
+   "mark": [
+    "从选举令状发出到投票结束"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
    "zh": "法案获得国会议员一致支持；讽刺作品和不误导候选人真实言行的内容不受禁止。",
    "en": "The bill had Parliament's unanimous support; satire and content that does not mislead about a candidate's real words or actions are not banned.",
    "mark": [
@@ -30,14 +40,6 @@
    ],
    "source": [
     1
-   ]
-  },
-  {
-   "zh": "从选举令状发出到投票结束，禁止发布逼真地显示候选人说了或做了他没说过、没做过的事的网上选举广告。",
-   "en": "From the issue of the Writ to the close of polling, online election advertising that realistically shows a candidate saying or doing something they did not is banned.",
-   "mark": [],
-   "source": [
-    0
    ]
   },
   {
