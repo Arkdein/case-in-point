@@ -244,7 +244,7 @@
         return '<li id="src-' + (i + 1) + '">' + esc(s.publisher) + '，<a href="' + esc(s.url) + '" rel="noopener">' + esc(s.title) + "</a>" +
           '<span class="d">，' + esc(fmtDate(s.date)) + "；查阅于 accessed " + esc(s.accessed) + "，更新于 " + esc(fmtDate(c.updated)) + "</span></li>";
       }).join("") + "</ol>" +
-      '<p class="report">发现错误或过时的资料？<a href="' + esc(report) + '">报告这张卡</a>（卡号 ' + esc(c.id) + '）<span class="en-line" lang="en">Spotted something wrong or out of date? <a href="' + esc(report) + '">Report this card</a>.</span></p>' +
+      '<p class="report">发现错误或过时的资料？<a href="' + esc(report) + '">提供反馈</a>（卡号 ' + esc(c.id) + '）<span class="en-line" lang="en">Spotted something wrong or out of date? <a href="' + esc(report) + '">Give feedback</a>.</span></p>' +
       "</div>";
     var main = document.getElementById("main");
     main.innerHTML = html;
