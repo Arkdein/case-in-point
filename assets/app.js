@@ -223,6 +223,7 @@
     };
     var report = (window.CIP_CONFIG && window.CIP_CONFIG.reportFormTemplate) ?
       window.CIP_CONFIG.reportFormTemplate.replace("{id}", encodeURIComponent(c.id)) : "about.html#report";
+    var reportAttr = ' data-report data-card="' + esc(c.id) + '"';
 
     function factItem(f) {
       return '<li><div><span lang="zh-Hans">' + marked(f.zh, f.mark, "hl-fact") + "</span><sup>" + src(f.source) + "</sup>" +
@@ -284,7 +285,7 @@
         return '<li id="src-' + (i + 1) + '">' + esc(s.publisher) + '，<a href="' + esc(s.url) + '" rel="noopener">' + esc(s.title) + "</a>" +
           '<span class="d">，' + esc(fmtDate(s.date)) + "；查阅于 accessed " + esc(s.accessed) + "，更新于 " + esc(fmtDate(c.updated)) + "</span></li>";
       }).join("") + "</ol>" +
-      '<p class="report">发现错误或过时的资料？<a href="' + esc(report) + '">提供反馈</a>（卡号 ' + esc(c.id) + '）<span class="en-line" lang="en">Spotted something wrong or out of date? <a href="' + esc(report) + '">Give feedback</a>.</span></p>' +
+      '<p class="report">发现错误或过时的资料？<a href="' + esc(report) + '"' + reportAttr + '>提供反馈</a>（卡号 ' + esc(c.id) + '）<span class="en-line" lang="en">Spotted something wrong or out of date? <a href="' + esc(report) + '"' + reportAttr + '>Give feedback</a>.</span></p>' +
       "</div>";
     var main = document.getElementById("main");
     main.innerHTML = html;
@@ -425,6 +426,33 @@
   function failed() {
     notFound("页面没能载入资料。", "This page couldn't load its data. Check your connection and reload.");
   }
+
+
+  // Feedback form: open the Tally form as a pop-up; the link itself is the fallback.
+  var tallyLoading = null;
+  function loadTally() {
+    if (window.Tally) return Promise.resolve();
+    if (!tallyLoading) {
+      tallyLoading = new Promise(function (resolve, reject) {
+        var s = document.createElement("script");
+        s.src = "https://tally.so/widgets/embed.js";
+        s.onload = function () { window.Tally ? resolve() : reject(); };
+        s.onerror = reject;
+        document.head.appendChild(s);
+      });
+      tallyLoading.catch(function () { tallyLoading = null; });
+    }
+    return tallyLoading;
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[data-report]");
+    var id = window.CIP_CONFIG && window.CIP_CONFIG.reportFormId;
+    if (!a || !id || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    var opts = { layout: "modal", width: 560, autoClose: 4000 };
+    if (a.dataset.card) opts.hiddenFields = { card: a.dataset.card };
+    loadTally().then(function () { window.Tally.openPopup(id, opts); }, function () { location.href = a.href; });
+  });
 
   var page = document.body.dataset.page;
   if (page === "home") home();
