@@ -141,21 +141,8 @@
         '<h1 lang="zh-Hans">' + esc(t.zh) + '</h1><p class="en-title marker" lang="en">' + esc(t.en) + "</p>" +
         '<p class="lede">' + esc(t.blurb_zh) + '<span class="en-line" lang="en">' + esc(t.blurb_en) + "</span></p>";
       var list = idx.cards.filter(function (c) { return c.themes.indexOf(id) > -1; });
-      var filter = "all";
-      var ul = document.getElementById("theme-cards");
-      function draw() {
-        var shown = list.filter(function (c) { return filter === "all" || c.use.indexOf(filter) > -1; });
-        ul.innerHTML = shown.length ? shown.map(function (c) { return cardRow(c, tm); }).join("") :
-          '<li class="empty">这个主题暂时没有' + (filter === "all" ? "" : filter + " ") + "论据卡；每月都会新增。No cards here yet; new ones arrive every month.</li>";
-      }
-      document.querySelectorAll(".filters button").forEach(function (b) {
-        b.addEventListener("click", function () {
-          filter = b.dataset.f;
-          document.querySelectorAll(".filters button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
-          draw();
-        });
-      });
-      draw();
+      document.getElementById("theme-cards").innerHTML = list.length ? list.map(function (c) { return cardRow(c, tm); }).join("") :
+        '<li class="empty">这个主题暂时没有论据卡；每月都会新增。No cards here yet; new ones arrive every month.</li>';
     }).catch(failed);
   }
 
