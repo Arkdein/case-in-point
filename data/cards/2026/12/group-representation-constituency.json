@@ -1,0 +1,176 @@
+{
+ "id": "group-representation-constituency",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "governance",
+  "cohesion"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "集选区制度：以团队参选，保障少数种族代表",
+  "en": "GRCs: team contests that guarantee minority representation"
+ },
+ "background": {
+  "zh": "新加坡从 1988 年起实行集选区制度。在集选区里，候选人以团队参选，团队中至少要有一名少数种族候选人。官方的理由是确保国会始终由多元种族组成。",
+  "en": "Since 1988, candidates in Group Representation Constituencies stand as teams that must include at least one minority-race candidate. The official reason is to keep Parliament multiracial."
+ },
+ "facts": [
+  {
+   "zh": "1988 年大选首次实行集选区制度，共有 13 个三人集选区，占 81 个议席中的 39 个。",
+   "en": "The 1988 general election was the first with GRCs: 13 three-member GRCs covering 39 of the 81 seats.",
+   "mark": [
+    "13 个三人集选区"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "每支参选团队至少要有一名马来族、印度族或其他少数种族的候选人。",
+   "en": "Each team must include at least one candidate from the Malay, Indian or other minority communities.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "1988 年至 2006 年，国会的少数种族议员从 14 人增加到 33 人，所占比例从 16% 提高到 27.4%。",
+   "en": "Between 1988 and 2006, minority MPs rose from 14 to 33, and their share of Parliament from 16% to 27.4%.",
+   "mark": [
+    "16%",
+    "27.4%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "1991 年至 2001 年，许多集选区的议员人数从三人增加到最多六人，单选区数目也随之减少。",
+   "en": "From 1991 to 2001, many GRCs grew from three members to as many as six, and the number of single-member seats fell.",
+   "mark": [
+    "最多六人"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "2011 年，工人党赢得五人的阿裕尼集选区。",
+   "en": "In 2011, the Workers' Party won the five-member Aljunied GRC.",
+   "mark": [
+    "2011 年"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "2025 年大选共有 18 个集选区和 15 个单选区，民选议员人数增至 97 名。",
+   "en": "The 2025 general election had 18 GRCs and 15 single-member constituencies, with 97 elected MPs.",
+   "mark": [
+    "18 个集选区",
+    "97 名"
+   ],
+   "source": [
+    2
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "集选区制度在 1988 年推出后，国会的少数种族议员从 14 人增加到 2006 年的 33 人。",
+   "en": "After GRCs began in 1988, minority MPs rose from 14 to 33 by 2006."
+  },
+  {
+   "kind": "link",
+   "zh": "支持者认为，这说明多元种族的国会不会自然形成，需要制度来保障；集选区确保少数种族在国家决策中始终有代表。",
+   "en": "Supporters argue that a multiracial Parliament does not form by itself and needs institutional safeguards; GRCs keep minorities represented in national decisions.",
+   "claim": "多元种族的国会不会自然形成，需要制度来保障"
+  },
+  {
+   "kind": "counter",
+   "zh": "批评者则认为，集选区提高了小型政党参选的门槛，也削弱了选民与个别议员的联系；不过，2011 年反对党赢得阿裕尼集选区，说明这个门槛并非无法跨越。",
+   "en": "Critics argue GRCs raise the bar for smaller parties and weaken the link between voters and individual MPs; yet the opposition's 2011 win in Aljunied shows the bar can be cleared."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "保障国会有少数种族议员，体现多元种族的国家原则。",
+    "en": "Guarantees minority MPs and reflects the nation's multiracial principle."
+   }
+  ],
+  "against": [
+   {
+    "zh": "批评者认为集选区不利于小型政党，选民也难以只选择个别候选人。",
+    "en": "Critics say GRCs disadvantage smaller parties, and voters cannot choose individual candidates."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "集选区",
+   "en": "Group Representation Constituency"
+  },
+  {
+   "zh": "单选区",
+   "en": "Single Member Constituency"
+  },
+  {
+   "zh": "少数种族",
+   "en": "minority race"
+  },
+  {
+   "zh": "国会议席",
+   "en": "parliamentary seat"
+  },
+  {
+   "zh": "代表性",
+   "en": "representation"
+  },
+  {
+   "zh": "门槛",
+   "en": "threshold, bar"
+  }
+ ],
+ "useFor": {
+  "zh": "多元种族与政治代表、制度设计、公平与包容。",
+  "en": "Multiracialism and political representation, institutional design, fairness and inclusion."
+ },
+ "careful": {
+  "zh": "集选区制度在政治上有不同看法；写作时应同时呈现支持和批评的观点，并以事实为据，不宜只写一面。",
+  "en": "GRCs are politically debated; present both supporters' and critics' views, grounded in facts, rather than one side only."
+ },
+ "sources": [
+  {
+   "publisher": "National Library Board (Infopedia)",
+   "title": "Group representation constituency (GRC)",
+   "date": "2026-12-14",
+   "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_2013-10-25_182746.html",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "Singapore Research Nexus, NUS Faculty of Arts and Social Sciences",
+   "title": "The history of the Group Representation Constituency",
+   "date": "2019-09-13",
+   "url": "https://fass.nus.edu.sg/srn/2019/09/13/the-history-of-the-group-representation-constituency/",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "Vulcan Post",
+   "title": "GE2025 new electoral boundaries announced",
+   "date": "2025-03-11",
+   "url": "https://vulcanpost.com/882833/ge-2025-new-electoral-boundaries-announcement-singapore",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "id": "tripartism",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2022,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "work",
+  "cohesion",
+  "governance"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "劳资政三方合作：以协商代替对抗",
+  "en": "Tripartism: negotiation instead of confrontation"
+ },
+ "background": {
+  "zh": "劳资政三方指人力部、全国职工总会和新加坡全国雇主联合会。1950、60 年代，新加坡劳资关系对立，罢工频繁；1969 年的工运现代化研讨会后，三方逐渐从对抗走向合作。",
+  "en": "Tripartism links the Ministry of Manpower, the National Trades Union Congress and the Singapore National Employers Federation. In the 1950s and 1960s labour relations were adversarial and strikes frequent; after the 1969 Modernisation Seminar the three sides moved from confrontation to cooperation."
+ },
+ "facts": [
+  {
+   "zh": "1972 年，政府设立全国工资理事会，由雇主、工会和政府代表组成，每年发布薪金指导原则。",
+   "en": "The National Wages Council was set up in 1972 with employer, union and government representatives, and issues wage guidelines every year.",
+   "mark": [
+    "1972 年"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "冠病疫情期间，全国工资理事会打破惯例，在 2020 年和 2021 年两度开会，部分情况下建议减薪以保住工作。",
+   "en": "During COVID-19, the Council broke with convention to meet twice, in 2020 and 2021, recommending wage cuts in some cases to save jobs.",
+   "mark": [
+    "两度开会"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "截至 2022 年的十年间，平均月入扣除通胀后每年增长约 2%，与生产力增长大致相符。",
+   "en": "In the ten years to 2022, average monthly income from work grew about 2% a year after inflation, broadly matching productivity growth.",
+   "mark": [
+    "约 2%"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "同期最近五年，第 20 百分位员工的实际薪金增长快过中位数员工。",
+   "en": "Over the last five years of that period, real wages at the 20th percentile grew faster than the median.",
+   "mark": [
+    "第 20 百分位"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "2017 年 4 月，三方联合设立机构，为劳资纠纷提供咨询和调解服务。",
+   "en": "In April 2017, the three partners jointly set up a body offering advice and mediation for employment disputes.",
+   "mark": [
+    "2017 年 4 月"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "政府承认，工会虽保留组织权，但在集体谈判方面受到约束，这种模式也引来一些批评。",
+   "en": "The government acknowledges that unions keep the right to organise but are constrained in collective bargaining, and that the model has drawn criticism.",
+   "mark": [],
+   "source": [
+    2
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "全国工资理事会自 1972 年成立以来，由劳资政三方代表每年共同制定薪金指导原则。",
+   "en": "Since 1972, employer, union and government representatives on the National Wages Council have jointly set annual wage guidelines."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明以协商代替对抗，劳资双方才能共赢；疫情期间三方共同承担减薪，正是为了保住更多人的饭碗。",
+   "en": "Negotiation instead of confrontation lets both sides win; during COVID-19 the partners shared wage cuts precisely to save more jobs.",
+   "claim": "以协商代替对抗，劳资双方才能共赢"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，也有人认为工会的集体谈判权受到限制，员工的声音未必总能充分表达；三方合作要长久，必须让员工真正感受到公平。",
+   "en": "But some argue unions' bargaining power is limited and workers' voices are not always fully heard; for tripartism to last, workers must feel it is fair."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "减少罢工和劳资纠纷，让经济在危机中更有韧性，也照顾低薪员工。",
+    "en": "Fewer strikes and disputes, more resilience in crises, and attention to low-wage workers."
+   }
+  ],
+  "against": [
+   {
+    "zh": "工会在集体谈判上受约束，有人认为员工的议价能力较弱。",
+    "en": "Unions are constrained in collective bargaining, and some see workers' bargaining power as weak."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "劳资政",
+   "en": "employers, unions and government"
+  },
+  {
+   "zh": "三方合作",
+   "en": "tripartism"
+  },
+  {
+   "zh": "全国工资理事会",
+   "en": "National Wages Council"
+  },
+  {
+   "zh": "薪金指导原则",
+   "en": "wage guidelines"
+  },
+  {
+   "zh": "集体谈判",
+   "en": "collective bargaining"
+  },
+  {
+   "zh": "罢工",
+   "en": "strike"
+  },
+  {
+   "zh": "共赢",
+   "en": "mutual benefit"
+  }
+ ],
+ "useFor": {
+  "zh": "合作与竞争、社会和谐、经济危机应对、工作与公平。",
+  "en": "Cooperation versus conflict, social harmony, handling economic crises, work and fairness."
+ },
+ "careful": {
+  "zh": "薪金指导原则是建议，由雇主和员工参考实行，不是法律规定。",
+  "en": "Wage guidelines are recommendations for employers and workers, not legal requirements."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Manpower",
+   "title": "Tripartite set-ups and initiatives",
+   "date": "2024-03-14",
+   "url": "https://www.mom.gov.sg/employment-practices/tripartism-in-singapore/set-ups-and-initiatives",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "Ministry of Finance",
+   "title": "Speech by DPM Lawrence Wong at the National Wages Council 50th Anniversary Dinner",
+   "date": "2022-09-28",
+   "url": "https://www.mof.gov.sg/news-resources/newsroom/speech-by-deputy-prime-minister-and-minister-for-finance-lawrence-wong-at-the-national-wages-council-50th-anniversary-dinner-on-28-september-2022-parkroyal-collection-pickering/",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "Prime Minister's Office",
+   "title": "May Day Message 2021 (Chinese)",
+   "date": "2021-04-30",
+   "url": "https://www.pmo.gov.sg/newsroom/may-day-message-2021-chinese/",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

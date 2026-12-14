@@ -1,6 +1,35 @@
 [
  {
   "date": "2026-12-14",
+  "run": "long-standing-policies-2",
+  "summary_zh": "新增 2 张卡：集选区制度、劳资政三方合作；确认 1 个中文名称。",
+  "summary_en": "2 cards added: GRCs and tripartism; 1 Chinese name confirmed.",
+  "added": [
+   "group-representation-constituency",
+   "tripartism"
+  ],
+  "updated": [
+   "workfare-income-supplement"
+  ],
+  "retired": [],
+  "skipped": [],
+  "notes": [
+   {
+    "zh": "“就业入息补助计划”与《联合早报》新闻用法一致，已确认。“集选区”和“全国工资理事会”与新加坡华语资料库（推广华语理事会）用法一致；“劳资政”“三方”的用法取自总理公署的华文五一献词。",
+    "en": "就业入息补助计划 matches Lianhe Zaobao news usage and is confirmed. 集选区 and 全国工资理事会 match the Singaporean Mandarin Database (Promote Mandarin Council); 劳资政 and 三方 follow the PMO's Chinese May Day message."
+   },
+   {
+    "zh": "集选区卡同时列出支持者和批评者的看法。2025 年大选的选区数字引自新闻报道，其余数字来自国家图书馆管理局和新加坡国立大学的资料。",
+    "en": "The GRC card gives both supporters' and critics' views. GE2025 boundary figures come from a news report; the rest come from NLB and NUS sources."
+   },
+   {
+    "zh": "劳资政卡中，三方在 2017 年设立的调解机构没有写出中文名称，因为尚未核实。",
+    "en": "The tripartism card does not name the mediation body set up in 2017 in Chinese, as its Chinese name is not yet confirmed."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
   "run": "long-standing-policies",
   "summary_zh": "新增 18 张卡：仍然有效的长期政策。",
   "summary_en": "18 cards added: long-standing policies still in force.",
