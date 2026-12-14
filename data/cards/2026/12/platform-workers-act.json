@@ -14,16 +14,16 @@
   "Q1"
  ],
  "title": {
-  "zh": "《平台工作者法令》：外卖员和私召车司机获得更多保障",
+  "zh": "《平台工人法案》：外卖员和私召车司机获得更多保障",
   "en": "Platform Workers Act: more protection for delivery riders and ride-hail drivers"
  },
  "background": {
-  "zh": "随着外卖和私召车服务普及，越来越多人通过网络平台谋生，但他们不是雇员，过去缺少公积金和工伤保障。《平台工作者法令》（Platform Workers Act）在 2025 年生效，填补这个空缺。",
+  "zh": "随着外卖和私召车服务普及，越来越多人通过网络平台谋生，但他们不是雇员，过去缺少公积金和工伤保障。国会在 2024 年 9 月通过《平台工人法案》（Platform Workers Bill），法令在 2025 年生效，填补这个空缺。",
   "en": "As food delivery and ride-hailing grew, more people earned a living through apps but, not being employees, lacked CPF and injury cover. The Platform Workers Act, in force from 2025, fills that gap."
  },
  "facts": [
   {
-   "zh": "《平台工作者法令》于 2025 年 1 月 1 日生效，在公积金、工伤赔偿和集体代表权三方面加强保障。",
+   "zh": "《平台工人法案》通过后，相关保障于 2025 年 1 月 1 日生效，在公积金、工伤赔偿和集体代表权三方面加强保障。",
    "en": "The Platform Workers Act took effect on 1 January 2025, strengthening protection in three areas: CPF, work injury compensation and representation.",
    "mark": [
     "2025 年 1 月 1 日"
@@ -33,7 +33,7 @@
    ]
   },
   {
-   "zh": "1995 年 1 月 1 日或之后出生的平台工作者必须缴交较高的公积金，较年长者可自愿选择，但选择后不能撤回。",
+   "zh": "1995 年 1 月 1 日或之后出生的平台工人必须缴交较高的公积金，较年长者可自愿选择，但选择后不能撤回。",
    "en": "Higher CPF contributions are mandatory for platform workers born on or after 1 January 1995; older workers may opt in, but cannot reverse the choice.",
    "mark": [],
    "source": [
@@ -41,7 +41,7 @@
    ]
   },
   {
-   "zh": "截至 2024 年 12 月，已有超过 8000 名较年长的平台工作者选择缴交较高的公积金。",
+   "zh": "截至 2024 年 12 月，已有超过 8000 名较年长的平台工人选择缴交较高的公积金。",
    "en": "By December 2024, more than 8,000 older platform workers had opted in to higher CPF contributions.",
    "mark": [
     "8000"
@@ -59,7 +59,7 @@
    ]
   },
   {
-   "zh": "政府在 2025 年全额抵消低收入平台工作者因公积金上调而增加的缴交额。",
+   "zh": "政府在 2025 年全额抵消低收入平台工人因公积金上调而增加的缴交额。",
    "en": "In 2025, the government fully offsets lower-income platform workers' share of the CPF increase.",
    "mark": [
     "全额"
@@ -72,7 +72,7 @@
  "sentences": [
   {
    "kind": "cite",
-   "zh": "《平台工作者法令》从 2025 年起实施，外卖员和私召车司机首次享有公积金、工伤赔偿和集体代表权三方面的保障。",
+   "zh": "《平台工人法案》通过后，从 2025 年起，外卖员和私召车司机首次享有公积金、工伤赔偿和集体代表权三方面的保障。",
    "en": "Since 2025, the Platform Workers Act has given delivery riders and ride-hail drivers CPF, injury compensation and representation."
   },
   {
@@ -83,7 +83,7 @@
   },
   {
    "kind": "counter",
-   "zh": "然而，缴交更多公积金意味着手头的现金减少，对收入本来就不高的平台工作者来说，短期内的压力同样真实。",
+   "zh": "然而，缴交更多公积金意味着手头的现金减少，对收入本来就不高的平台工人来说，短期内的压力同样真实。",
    "en": "But higher CPF contributions mean less cash in hand, a real short-term strain for workers who already earn little."
   }
  ],
@@ -103,7 +103,7 @@
  },
  "vocab": [
   {
-   "zh": "平台工作者",
+   "zh": "平台工人",
    "en": "platform worker"
   },
   {

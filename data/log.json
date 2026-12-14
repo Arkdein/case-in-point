@@ -1,6 +1,29 @@
 [
  {
   "date": "2026-12-14",
+  "run": "name-check-2",
+  "summary_zh": "再次核对中文名称：更正 2 张卡。",
+  "summary_en": "Second Chinese name check: 2 cards corrected.",
+  "added": [],
+  "updated": [
+   "age-well-sg",
+   "platform-workers-act"
+  ],
+  "retired": [],
+  "skipped": [],
+  "notes": [
+   {
+    "zh": "乐龄健康SG 改为“乐龄SG”；平台工作者改为“平台工人”，法案名称改为《平台工人法案》（《联合早报》用法）。社区补救计划与新加坡华文媒体用法一致，保留。",
+    "en": "Age Well SG now 乐龄SG; platform workers now 平台工人, Bill named 《平台工人法案》 (Zaobao usage). 社区补救计划 matches Singapore Chinese media usage and is kept."
+   },
+   {
+    "zh": "仍未找到《联合早报》用法：全国青年心理健康研究、自然通道、《工作场所公平法》、灵活工作安排指导原则。",
+    "en": "Still no Zaobao usage found: National Youth Mental Health Study, Nature Ways, Workplace Fairness Act, FWA guidelines."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
   "run": "name-check",
   "summary_zh": "核对中文名称：8 张卡更正政策和法令名称，4 张卡补上英文原名。",
   "summary_en": "Chinese name check: names corrected on 8 cards; English names added on 4 where the Chinese is still unconfirmed.",
