@@ -1,0 +1,168 @@
+{
+ "id": "central-provident-fund",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "family",
+  "work",
+  "governance"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "中央公积金：七十年的强制储蓄",
+  "en": "The Central Provident Fund: seventy years of compulsory saving"
+ },
+ "background": {
+  "zh": "中央公积金在 1955 年设立，比新加坡独立还早。它要求雇员和雇主每月按薪金比例缴交公积金，让国人为退休、购屋和医疗储蓄。",
+  "en": "The Central Provident Fund began in 1955, before independence. Employees and employers pay a share of wages into it each month, so people save for retirement, housing and healthcare."
+ },
+ "facts": [
+  {
+   "zh": "1955 年公积金刚设立时，总缴交率只有 10%，雇员和雇主各缴 5%。",
+   "en": "When CPF began in 1955, the total contribution rate was 10%, 5% each from employees and employers.",
+   "mark": [
+    "10%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "到 1985 年，总缴交率一度高达 50%，其后经济衰退时，雇主缴交率从 25% 下调到 10%。",
+   "en": "By 1985 the total rate reached 50%; in a later recession the employer rate was cut from 25% to 10%.",
+   "mark": [
+    "50%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2026 年，55 岁及以下雇员的总缴交率为 37%，其中雇主缴 17%，雇员缴 20%。",
+   "en": "In 2026, the total rate for employees aged 55 and below is 37%: 17% from employers and 20% from employees.",
+   "mark": [
+    "37%"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "年长雇员的缴交率较低，例如 60 岁以上至 65 岁为 25%。",
+   "en": "Older workers have lower rates; for example, 25% for those above 60 to 65.",
+   "mark": [
+    "25%"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "公积金后来扩大用途，让国人可用来购买组屋和支付医药费。",
+   "en": "CPF was later extended to help pay for homes and medical bills.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2024 年，公积金会员自愿填补公积金 87 万 5000 次，总额接近 50 亿元。",
+   "en": "In 2024, members made 875,000 voluntary top-ups totalling nearly $5 billion.",
+   "mark": [
+    "接近 50 亿元"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "中央公积金自 1955 年设立，总缴交率从当年的 10% 提高到今天的 37%。",
+   "en": "Since 1955, the CPF total contribution rate has risen from 10% to 37% today."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明为未来作准备需要制度上的约束；强制储蓄让国人在年轻时就为退休、住屋和医疗打下基础，而不必在晚年完全依赖他人。",
+   "en": "Planning ahead needs some compulsion; forced saving lets people build for retirement, housing and health while young, rather than depending entirely on others in old age.",
+   "claim": "为未来作准备需要制度上的约束"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，低收入者的公积金存款本来就少，单靠个人储蓄未必足够养老，政府和家庭的支援仍不可或缺。",
+   "en": "But low-wage workers save little to begin with; personal savings alone may not fund retirement, so government and family support remain essential."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "强制储蓄培养自立精神，减轻政府和下一代的负担。",
+    "en": "Compulsory saving builds self-reliance and eases the burden on the state and the next generation."
+   }
+  ],
+  "against": [
+   {
+    "zh": "收入低的人存款有限，且资金被锁定，日常开销的弹性较小。",
+    "en": "Low earners save little, and locked-in funds leave less flexibility for daily needs."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "中央公积金",
+   "en": "Central Provident Fund"
+  },
+  {
+   "zh": "缴交率",
+   "en": "contribution rate"
+  },
+  {
+   "zh": "强制储蓄",
+   "en": "compulsory saving"
+  },
+  {
+   "zh": "退休保障",
+   "en": "retirement security"
+  },
+  {
+   "zh": "自力更生",
+   "en": "self-reliance"
+  },
+  {
+   "zh": "填补",
+   "en": "to top up"
+  }
+ ],
+ "useFor": {
+  "zh": "个人责任与政府角色、人口老龄化、理财与储蓄、社会保障。",
+  "en": "Personal responsibility and the state, an ageing population, saving, social security."
+ },
+ "careful": {
+  "zh": "37% 只适用于月薪超过 750 元、55 岁及以下的雇员。",
+  "en": "37% applies to employees aged 55 and below earning over $750 a month."
+ },
+ "sources": [
+  {
+   "publisher": "Prime Minister's Office",
+   "title": "SM Lee Hsien Loong at the Launch of the CPF 70th Anniversary Commemorative Book",
+   "date": "2025-07-05",
+   "url": "https://www.pmo.gov.sg/Newsroom/SM-Lee-Hsien-Loong-at-the-Launch-of-the-CPF-70th-Anniversary-Commemorative-Book",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "CPF Board (Ask.gov.sg)",
+   "title": "What are the changes to the CPF contribution rates from 1 January 2026?",
+   "date": "2026-12-14",
+   "url": "https://ask.gov.sg/cpf/questions/cmjxi9x86007zdxj6lckxvczt",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "id": "medishield-life",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2015,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "family",
+  "governance"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "终身健保：所有国人终身受保，不论年龄或病史",
+  "en": "MediShield Life covers everyone for life, whatever their age or health"
+ },
+ "background": {
+  "zh": "终身健保是基本医疗保险，在 2015 年 11 月 1 日取代原有的健保双全，为所有公民和永久居民提供终身保障，帮助支付大额医药费。",
+  "en": "MediShield Life is basic health insurance that replaced MediShield on 1 November 2015, covering all citizens and permanent residents for life against large hospital bills."
+ },
+ "facts": [
+  {
+   "zh": "终身健保从 2015 年 11 月 1 日起实施，涵盖所有公民和永久居民，不论年龄或健康状况。",
+   "en": "From 1 November 2015, MediShield Life covers all citizens and PRs regardless of age or health.",
+   "mark": [
+    "2015 年 11 月 1 日"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "过去因患有已存在病症，或超过 92 岁的最高受保年龄而没有保险的人，也开始受保。",
+   "en": "People previously uninsured because of pre-existing conditions, or past the maximum cover age of 92, are now covered.",
+   "mark": [
+    "92 岁"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "患有严重已存在病症的人须缴付额外 30% 的保费，为期 10 年。",
+   "en": "Those with serious pre-existing conditions pay 30% additional premiums for 10 years.",
+   "mark": [
+    "30%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "政府承担大部分扩大保障的成本，并提供保费津贴；保费可用保健储蓄支付。",
+   "en": "The government bears most of the cost of universal cover and gives premium subsidies; premiums can be paid from MediSave.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "终身健保自 2015 年起为所有公民和永久居民提供终身保障，连患有已存在病症的人也不例外。",
+   "en": "Since 2015, MediShield Life has covered all citizens and PRs for life, including those with pre-existing conditions."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明社会保障的意义在于集体分担风险；健康的人多付一点，生病的人就不必因医药费而陷入困境，这正是“人人为我，我为人人”的精神。",
+   "en": "Social protection means sharing risk: the healthy pay a little more so the sick are not ruined by medical bills, in the spirit of all for one and one for all.",
+   "claim": "社会保障的意义在于集体分担风险"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，保障越全面，保费也越高；如何在全面保障和负担得起之间取得平衡，是人口老龄化社会必须面对的难题。",
+   "en": "But wider cover means higher premiums; balancing protection and affordability is a hard problem for an ageing society."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "人人终身受保，不论年龄或病史，减轻大额医药费的负担。",
+    "en": "Everyone is covered for life, whatever their age or history, easing large bills."
+   }
+  ],
+  "against": [
+   {
+    "zh": "全面保障推高保费，所有人都须多付一些。",
+    "en": "Universal cover pushes premiums up for everyone."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "终身健保",
+   "en": "MediShield Life"
+  },
+  {
+   "zh": "已存在病症",
+   "en": "pre-existing condition"
+  },
+  {
+   "zh": "保费",
+   "en": "premium"
+  },
+  {
+   "zh": "保健储蓄",
+   "en": "MediSave"
+  },
+  {
+   "zh": "分担风险",
+   "en": "to share risk"
+  },
+  {
+   "zh": "社会保障",
+   "en": "social protection"
+  }
+ ],
+ "useFor": {
+  "zh": "医疗与社会保障、人口老龄化、互助精神、政府角色。",
+  "en": "Healthcare and social protection, ageing, mutual help, the government's role."
+ },
+ "careful": {
+  "zh": "终身健保是基本保险，主要应付住院等大额账单，并不支付所有医疗费用。",
+  "en": "MediShield Life is basic insurance for large bills such as hospital stays; it does not cover every medical cost."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Health",
+   "title": "MediShield Life Coverage for All Singapore Residents to Start on 1 November 2015",
+   "date": "2015-08-02",
+   "url": "https://www.moh.gov.sg/newsroom/medishield-life-coverage-for-all-singapore-residents-to-start-on-1-november-2015/",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

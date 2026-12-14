@@ -1,0 +1,176 @@
+{
+ "id": "ethnic-integration-policy",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2010,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "cohesion",
+  "governance"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "组屋种族融合政策：让各族比邻而居",
+  "en": "The HDB Ethnic Integration Policy keeps races living side by side"
+ },
+ "background": {
+  "zh": "1980 年代，一些组屋区开始出现某一种族过度集中的现象。为了防止形成种族聚居区，政府在 1989 年推出种族融合政策，为每个组屋邻区和每座组屋设定各族的比例上限，这项政策沿用至今。",
+  "en": "By the 1980s some HDB estates were becoming dominated by one race. To prevent ethnic enclaves, the government introduced the Ethnic Integration Policy in 1989, capping each group's share of every HDB neighbourhood and block. The policy remains in force."
+ },
+ "facts": [
+  {
+   "zh": "1980 年代，马来族住户在勿洛和淡滨尼占了超过 30%，华族住户在后港则超过 90%。",
+   "en": "By the 1980s, Malay households made up over 30% of residents in Bedok and Tampines, and Chinese households over 90% in Hougang.",
+   "mark": [
+    "超过 30%",
+    "超过 90%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "1989 年 2 月 16 日，国家发展部长丹那巴南在国会提出种族融合政策。",
+   "en": "On 16 February 1989, National Development Minister S. Dhanabalan presented the Ethnic Integration Policy to Parliament.",
+   "mark": [
+    "1989 年 2 月 16 日"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "政策推出时，华族在邻区和大楼的比例上限分别为 84% 和 87%，马来族为 22% 和 25%。",
+   "en": "At launch, the neighbourhood and block limits were 84% and 87% for Chinese, and 22% and 25% for Malays.",
+   "mark": [
+    "84%",
+    "87%",
+    "22%",
+    "25%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2010 年，印度族和其他族群的上限从 10% 和 13% 提高到 12% 和 15%。",
+   "en": "In 2010, the limits for Indians and other groups were raised from 10% and 13% to 12% and 15%.",
+   "mark": [
+    "12%",
+    "15%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "一旦某族达到上限，就不能再把组屋卖给该族买家，除非买卖双方属于同一种族。",
+   "en": "Once a group's limit is reached, flats cannot be sold to buyers of that group unless buyer and seller are of the same race.",
+   "mark": [],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "由于部分少数种族屋主难以按合理价格卖屋，政府在 2022 年推出回购援助。",
+   "en": "Because some owners found it hard to sell at a reasonable price, the government introduced buyback assistance in 2022.",
+   "mark": [
+    "2022 年"
+   ],
+   "source": [
+    1
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新加坡自 1989 年起推行种族融合政策，为每个组屋邻区和每座组屋设定各族的比例上限。",
+   "en": "Since 1989, Singapore's Ethnic Integration Policy has capped each race's share of every HDB neighbourhood and block."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明种族和谐不能只靠口号；让各族在同一条走廊、同一个邻里中朝夕相处，才能在日常生活里培养彼此的了解和信任。",
+   "en": "Racial harmony cannot rest on slogans alone; living along the same corridor and in the same neighbourhood builds understanding and trust in daily life.",
+   "claim": "种族和谐不能只靠口号"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，政策也让部分少数种族屋主卖屋困难、售价偏低，政府因此需要提供回购援助，可见维护和谐也有代价，必须照顾受影响的人。",
+   "en": "But some minority owners struggle to sell or must accept lower prices, so the government now offers buybacks; harmony has costs, and those affected need help."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "防止种族聚居区形成，让不同种族在同一社区生活、互相交流。",
+    "en": "Prevents enclaves and lets different races live and mix in the same community."
+   }
+  ],
+  "against": [
+   {
+    "zh": "限制了买卖自由，少数种族屋主可能卖屋较难、售价较低。",
+    "en": "It limits free buying and selling; minority owners may find it harder to sell, at lower prices."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "种族融合政策",
+   "en": "Ethnic Integration Policy"
+  },
+  {
+   "zh": "种族聚居区",
+   "en": "ethnic enclave"
+  },
+  {
+   "zh": "比例上限",
+   "en": "quota limit"
+  },
+  {
+   "zh": "邻区",
+   "en": "neighbourhood"
+  },
+  {
+   "zh": "比邻而居",
+   "en": "to live side by side"
+  },
+  {
+   "zh": "多元种族",
+   "en": "multiracial"
+  },
+  {
+   "zh": "转售组屋",
+   "en": "resale flat"
+  }
+ ],
+ "useFor": {
+  "zh": "种族和谐、政府干预与个人自由、社区凝聚力、国家认同。",
+  "en": "Racial harmony, state intervention versus personal freedom, community cohesion, national identity."
+ },
+ "careful": {
+  "zh": "2010 年后华族和马来族的现行上限，所引网页没有另外列出；写作时可只写 1989 年的数字并说明年份。",
+  "en": "The sources do not restate current Chinese and Malay limits after 2010; cite the 1989 figures with their year."
+ },
+ "sources": [
+  {
+   "publisher": "SG101 (Government of Singapore)",
+   "title": "HDB Ethnic Integration Policy (1989)",
+   "date": "2026-12-14",
+   "url": "https://www.sg101.gov.sg/society/examples/hdb/",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "Gov.sg",
+   "title": "HDB's Ethnic Integration Policy: Why It Still Matters",
+   "date": "2026-12-14",
+   "url": "https://www.gov.sg/article/hdbs-ethnic-integration-policy-why-it-still-matters",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

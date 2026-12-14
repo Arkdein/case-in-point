@@ -1,0 +1,156 @@
+{
+ "id": "anti-corruption-cpib",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "governance"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "对贪污零容忍：新加坡清廉指数全球第三",
+  "en": "Zero tolerance for corruption: Singapore ranks third in the world"
+ },
+ "background": {
+  "zh": "新加坡对贪污采取零容忍态度，由贪污调查局根据《防止贪污法令》等法律调查公共和私人领域的贪污行为。",
+  "en": "Singapore takes a zero-tolerance stance on corruption. The Corrupt Practices Investigation Bureau investigates graft in both the public and private sectors under laws such as the Prevention of Corruption Act."
+ },
+ "facts": [
+  {
+   "zh": "在 2025 年透明国际的贪污印象指数中，新加坡在 182 个国家中排名第三，得分 84 分。",
+   "en": "In Transparency International's 2025 Corruption Perceptions Index, Singapore ranked third of 182 countries with a score of 84.",
+   "mark": [
+    "第三",
+    "84 分"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2025 年，贪污调查局收到 160 宗与贪污有关的举报，比前一年的 177 宗减少 10%。",
+   "en": "In 2025, CPIB received 160 corruption-related reports, 10% fewer than the 177 in 2024.",
+   "mark": [
+    "160 宗"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "同年有 90 人被控上法庭，其中 84 人（94%）来自私人领域，只有 6 人是公共领域员工。",
+   "en": "That year 90 people were prosecuted; 84 (94%) were from the private sector and only 6 were public sector employees.",
+   "mark": [
+    "94%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "把撤控案件计算在内，定罪率为 91%。",
+   "en": "Including withdrawn cases, the conviction rate was 91%.",
+   "mark": [
+    "91%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "在公众调查中，98% 的受访者认为新加坡的贪污情况“良好、很好或非常好”。",
+   "en": "In a public survey, 98% rated Singapore's corruption situation as good, very good or excellent.",
+   "mark": [
+    "98%"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新加坡在 2025 年贪污印象指数中排名全球第三，得分 84 分。",
+   "en": "Singapore ranked third in the world in the 2025 Corruption Perceptions Index, scoring 84."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明廉洁的政府需要严格的法律和果断的执法；只有让人民相信规则对所有人一视同仁，社会才能建立互信。",
+   "en": "Clean government needs strict laws and firm enforcement; only when people trust that rules apply equally to all can society build mutual trust.",
+   "claim": "廉洁的政府需要严格的法律和果断的执法"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，被控者大多来自私人领域，说明廉洁不能只靠政府把关，企业和每个员工也必须坚守诚信。",
+   "en": "But most of those charged were from the private sector; integrity cannot rest on the government alone, and businesses and every employee must hold the line."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "严格执法和高透明度，让新加坡长期维持廉洁形象，吸引投资。",
+    "en": "Strict enforcement and transparency keep Singapore clean and attract investment."
+   }
+  ],
+  "against": [
+   {
+    "zh": "排名反映的是“印象”，不能代表没有贪污，仍须保持警惕。",
+    "en": "Rankings measure perception, not the absence of corruption, so vigilance is still needed."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "贪污",
+   "en": "corruption"
+  },
+  {
+   "zh": "零容忍",
+   "en": "zero tolerance"
+  },
+  {
+   "zh": "廉洁",
+   "en": "integrity, clean"
+  },
+  {
+   "zh": "贪污调查局",
+   "en": "Corrupt Practices Investigation Bureau"
+  },
+  {
+   "zh": "透明度",
+   "en": "transparency"
+  },
+  {
+   "zh": "诚信",
+   "en": "honesty, integrity"
+  },
+  {
+   "zh": "执法",
+   "en": "law enforcement"
+  }
+ ],
+ "useFor": {
+  "zh": "良好治理、诚信与道德、法治、国家竞争力。",
+  "en": "Good governance, honesty and ethics, rule of law, national competitiveness."
+ },
+ "careful": {
+  "zh": "贪污印象指数衡量的是专家和商界的印象，不是实际案件数量。",
+  "en": "The index measures expert and business perceptions, not actual case counts."
+ },
+ "sources": [
+  {
+   "publisher": "Corrupt Practices Investigation Bureau",
+   "title": "Effective Enforcement and Collective Action Key to Keeping Singapore Corruption Free",
+   "date": "2026-04-28",
+   "url": "https://www.cpib.gov.sg/press-room/effective-enforcement-and-collective-action-key-to-keeping-singapore-corruption-free/",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

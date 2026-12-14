@@ -1,0 +1,158 @@
+{
+ "id": "maintenance-of-parents-act",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2018,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "family",
+  "governance"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "《赡养父母法令》：孝道也有法律保障",
+  "en": "The Maintenance of Parents Act puts filial duty into law"
+ },
+ "background": {
+  "zh": "《赡养父母法令》在 1995 年通过，1996 年 6 月 1 日生效。60 岁或以上、无法自给自足的父母，可以要求有能力却不愿赡养的子女提供生活费。",
+  "en": "The Maintenance of Parents Act was passed in 1995 and took effect on 1 June 1996. Parents aged 60 and above who cannot support themselves can claim maintenance from children who can pay but will not."
+ },
+ "facts": [
+  {
+   "zh": "法案由当时的官委议员胡赐道副教授提出，1995 年 11 月 2 日在国会通过。",
+   "en": "The bill was introduced by then Nominated MP Associate Professor Walter Woon and passed on 2 November 1995.",
+   "mark": [
+    "1995 年 11 月 2 日"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "父母须先尝试调解，调解不成才由赡养父母审裁庭聆讯；审裁庭可判子女按月或一次过付款。",
+   "en": "Parents must try conciliation first; if that fails, the Tribunal hears the case and can order monthly or lump-sum payments.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "1996 年至 2009 年，审裁庭共收到 1411 宗申请，发出 1047 道赡养令。",
+   "en": "From 1996 to 2009, the Tribunal received 1,411 applications and made 1,047 maintenance orders.",
+   "mark": [
+    "1411 宗",
+    "1047 道"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2013 年至 2017 年，审裁庭共收到 262 宗新申请，每年介于 36 宗至 70 宗。",
+   "en": "From 2013 to 2017, there were 262 new applications, between 36 and 70 a year.",
+   "mark": [
+    "262 宗"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "通过调解解决的申请，从 2013 年的 39% 增加到 2017 年的 51%。",
+   "en": "The share resolved through mediation rose from 39% in 2013 to 51% in 2017.",
+   "mark": [
+    "51%"
+   ],
+   "source": [
+    1
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新加坡在 1995 年通过《赡养父母法令》，60 岁以上无法自给的父母可向子女索取生活费。",
+   "en": "Singapore passed the Maintenance of Parents Act in 1995, letting parents over 60 who cannot support themselves claim maintenance from their children."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明当传统价值受到冲击时，法律可以成为最后一道防线；但孝道真正的力量，仍在于子女发自内心的关怀，而不是法庭的判令。",
+   "en": "When traditional values weaken, the law can be a last line of defence; yet the real strength of filial piety lies in children's care, not court orders.",
+   "claim": "当传统价值受到冲击时，法律可以成为最后一道防线"
+  },
+  {
+   "kind": "counter",
+   "zh": "另一方面，每年申请的案件只有数十宗，说明绝大多数子女仍自愿照顾父母，法令更多是一种象征和提醒。",
+   "en": "On the other hand, only dozens of cases are filed each year; most children care for their parents willingly, and the Act is more a symbol and a reminder."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "保障年长父母的基本生活，也表明社会重视孝道。",
+    "en": "Protects elderly parents' basic needs and signals that society values filial duty."
+   }
+  ],
+  "against": [
+   {
+    "zh": "孝道难以靠法律强制，诉讼也可能进一步破坏家庭关系。",
+    "en": "Filial piety cannot be forced by law, and litigation may further damage family ties."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "赡养",
+   "en": "to support (one's parents)"
+  },
+  {
+   "zh": "孝道",
+   "en": "filial piety"
+  },
+  {
+   "zh": "审裁庭",
+   "en": "tribunal"
+  },
+  {
+   "zh": "调解",
+   "en": "mediation, conciliation"
+  },
+  {
+   "zh": "赡养令",
+   "en": "maintenance order"
+  },
+  {
+   "zh": "自给自足",
+   "en": "self-supporting"
+  }
+ ],
+ "useFor": {
+  "zh": "孝道与家庭价值、法律与道德、人口老龄化、代际关系。",
+  "en": "Filial piety and family values, law versus morality, ageing, relations between generations."
+ },
+ "careful": {
+  "zh": "最新的申请数字来自 2018 年的国会答复；更早的数字截至 2009 年。",
+  "en": "The latest application figures come from a 2018 parliamentary answer; the earlier ones run to 2009."
+ },
+ "sources": [
+  {
+   "publisher": "National Library Board (Infopedia)",
+   "title": "Maintenance of Parents Act",
+   "date": "2026-12-14",
+   "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1614_2009-11-30.html",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "Ministry of Social and Family Development",
+   "title": "Maintenance applications submitted to the Tribunal for the Maintenance of Parents",
+   "date": "2018-02-04",
+   "url": "https://msf.gov.sg/media-room/article/Maintenance-applications-submitted-to-the-Tribunal-for-the-Maintenance-of-Parents",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

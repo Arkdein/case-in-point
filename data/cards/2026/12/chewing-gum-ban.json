@@ -1,0 +1,157 @@
+{
+ "id": "chewing-gum-ban",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2004,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "environment",
+  "governance"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "禁售口香糖三十多年，至今仍未解禁",
+  "en": "Singapore's chewing gum sales ban, still in force after three decades"
+ },
+ "background": {
+  "zh": "口香糖渣被随意丢弃，曾黏在椅子、电梯和地铁车门上，造成清洁困难和列车延误。新加坡在 1992 年禁止进口和售卖口香糖。",
+  "en": "Discarded gum once stuck to seats, lifts and train doors, making cleaning hard and delaying trains. Singapore banned the import and sale of chewing gum in 1992."
+ },
+ "facts": [
+  {
+   "zh": "新加坡在 1992 年禁止进口和售卖口香糖。",
+   "en": "Singapore banned the import and sale of chewing gum in 1992.",
+   "mark": [
+    "1992 年"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "禁令的原因之一，是口香糖渣黏在地铁车门上，导致列车服务延误。",
+   "en": "One reason was gum stuck on train doors, which delayed train services.",
+   "mark": [
+    "列车服务延误"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "2004 年，新加坡在与美国签订自由贸易协定后，部分解禁，允许售卖有益健康的口香糖。",
+   "en": "In 2004, after a free trade agreement with the US, Singapore partly lifted the ban to allow health-related gum.",
+   "mark": [
+    "2004 年"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "现行条例规定，售卖或刊登广告售卖口香糖属违法，最高可罚款 2000 元。",
+   "en": "Under current regulations, selling or advertising chewing gum for sale is an offence, with a fine of up to $2,000.",
+   "mark": [
+    "2000 元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "只有注册为保健产品的口香糖可获豁免。",
+   "en": "Only gum registered as a health product is exempt.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新加坡自 1992 年禁售口香糖，至今只有注册为保健产品的口香糖可以合法售卖。",
+   "en": "Singapore has banned gum sales since 1992; today only gum registered as a health product may be sold."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明当劝导无效时，政府有时需要以严格的条规维护公共环境；清洁的城市，是规则与公民意识共同维持的结果。",
+   "en": "When persuasion fails, the government sometimes needs strict rules to protect shared spaces; a clean city is kept by both rules and civic-mindedness.",
+   "claim": "当劝导无效时，政府有时需要以严格的条规维护公共环境"
+  },
+  {
+   "kind": "counter",
+   "zh": "另一方面，有人认为禁令因少数人的不良行为而限制了多数人的选择，也让新加坡背上“罚款城市”的形象。",
+   "en": "On the other hand, some argue the ban restricts the many for the misdeeds of a few, and feeds Singapore's 'fine city' image."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "从源头解决口香糖垃圾问题，保护公共设施。",
+    "en": "Solves gum litter at its source and protects public facilities."
+   }
+  ],
+  "against": [
+   {
+    "zh": "限制个人选择，也显得管得过严。",
+    "en": "Restricts personal choice and can seem heavy-handed."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "禁令",
+   "en": "ban"
+  },
+  {
+   "zh": "口香糖",
+   "en": "chewing gum"
+  },
+  {
+   "zh": "公共设施",
+   "en": "public facilities"
+  },
+  {
+   "zh": "公民意识",
+   "en": "civic-mindedness"
+  },
+  {
+   "zh": "条规",
+   "en": "rules and regulations"
+  },
+  {
+   "zh": "罚款",
+   "en": "fine"
+  }
+ ],
+ "useFor": {
+  "zh": "条规与教育、公民意识、个人自由与公共利益、清洁环境。",
+  "en": "Rules versus education, civic-mindedness, personal freedom and the common good, a clean environment."
+ },
+ "careful": {
+  "zh": "禁令针对的是进口和售卖，不是嚼口香糖本身。",
+  "en": "The ban covers import and sale, not chewing itself."
+ },
+ "sources": [
+  {
+   "publisher": "Singapore Statutes Online",
+   "title": "Sale of Food (Prohibition of Chewing Gum) Regulations",
+   "date": "2026-12-14",
+   "url": "https://sso.agc.gov.sg/SL/SFA1973-RG2",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "RTÉ News",
+   "title": "Singapore sticks to ban on chewing gum",
+   "date": "2026-12-14",
+   "url": "https://www.rte.ie/news/2010/0304/singapore.html",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

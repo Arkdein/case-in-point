@@ -4,6 +4,7 @@
  "published": "2026-12-14",
  "updated": "2026-12-14",
  "dataYear": 2019,
+ "inForce": true,
  "scope": "sg",
  "themes": [
   "governance",

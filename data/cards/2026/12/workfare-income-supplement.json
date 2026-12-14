@@ -1,0 +1,165 @@
+{
+ "id": "workfare-income-supplement",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "work",
+  "cohesion"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "就业入息补助：多劳多得，帮助低薪员工",
+  "en": "Workfare rewards low-wage workers for working"
+ },
+ "background": {
+  "zh": "政府在 2007 年推出就业入息补助计划（Workfare Income Supplement），作为社会保障的长期措施，补贴低薪国人的收入和公积金储蓄，并鼓励他们持续工作。",
+  "en": "The government introduced the Workfare Income Supplement in 2007 as a permanent part of social security, topping up the income and CPF savings of lower-wage Singaporeans and encouraging them to keep working."
+ },
+ "facts": [
+  {
+   "zh": "符合资格的新加坡公民须年满 30 岁，残障人士则年满 13 岁。",
+   "en": "Eligible Singapore citizens must be at least 30, or 13 for persons with disabilities.",
+   "mark": [
+    "30 岁"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "从 2025 年起，月薪上限从 2500 元提高到 3000 元。",
+   "en": "From 2025, the qualifying monthly wage cap rose from $2,500 to $3,000.",
+   "mark": [
+    "3000 元"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "雇员每年最多可获 2450 元（30 至 34 岁）至 4900 元（60 岁或以上）。",
+   "en": "Employees can receive up to $2,450 a year (aged 30 to 34) and up to $4,900 (60 and above).",
+   "mark": [
+    "4900 元"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "补助以现金和公积金的形式发放。",
+   "en": "Payments are made in cash and into CPF.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2026 年 9 月，约 31 万 6000 名员工获得补助，其中约 18 万 8000 人年过 60 岁。",
+   "en": "In September 2026, about 316,000 workers received Workfare, about 188,000 of them over 60.",
+   "mark": [
+    "31 万 6000 名",
+    "18 万 8000 人"
+   ],
+   "source": [
+    2
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "人力部的数据显示，2026 年 9 月约有 31 万 6000 名员工获得就业入息补助，其中超过一半年过 60 岁。",
+   "en": "MOM figures show about 316,000 workers received Workfare in September 2026, more than half of them over 60."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明帮助弱势群体，不一定要无条件发钱；把援助与工作挂钩，既能改善低薪者的生活，也能维护他们自力更生的尊严。",
+   "en": "Helping the vulnerable need not mean unconditional handouts; tying support to work improves low earners' lives while preserving the dignity of self-reliance.",
+   "claim": "帮助弱势群体，不一定要无条件发钱"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，补助只针对有工作的人；因病、照顾家人而无法工作的人，仍需要其他形式的援助。",
+   "en": "But Workfare only reaches those in work; people unable to work because of illness or caregiving need other help."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "鼓励就业、补贴收入和退休储蓄，减少贫富差距。",
+    "en": "Encourages work, lifts income and retirement savings, narrows inequality."
+   }
+  ],
+  "against": [
+   {
+    "zh": "无法工作的人得不到这项补助，且补助多存入公积金，现金较少。",
+    "en": "Those who cannot work get nothing from it, and much of it goes into CPF rather than cash."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "就业入息补助",
+   "en": "Workfare Income Supplement"
+  },
+  {
+   "zh": "低薪员工",
+   "en": "lower-wage worker"
+  },
+  {
+   "zh": "社会保障",
+   "en": "social security"
+  },
+  {
+   "zh": "自力更生",
+   "en": "self-reliance"
+  },
+  {
+   "zh": "贫富差距",
+   "en": "income inequality"
+  },
+  {
+   "zh": "弱势群体",
+   "en": "vulnerable groups"
+  }
+ ],
+ "useFor": {
+  "zh": "扶贫与社会公平、工作的价值、政府角色、年长员工。",
+  "en": "Helping the poor, fairness, the value of work, the government's role, older workers."
+ },
+ "careful": {
+  "zh": "中文名称尚未与联合早报核实，已保留英文原名。",
+  "en": "The Chinese name is not yet confirmed against Zaobao, so the English name is kept in brackets."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Manpower",
+   "title": "Workfare",
+   "date": "2026-12-14",
+   "url": "https://www.mom.gov.sg/workfare",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "CPF Board",
+   "title": "What are the enhancements to the Workfare Income Supplement (WIS) from 2025 onwards?",
+   "date": "2026-12-14",
+   "url": "https://cpf.gov.sg/member/faq/growing-your-savings/workfare-for-lower-wage-workers/what-are-the-enhancements-to-the-workfare-income-supplement--wis",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "Ministry of Manpower",
+   "title": "Written answer to PQ on WIS recipients by age and disability",
+   "date": "2026-11-03",
+   "url": "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2026/1103-written-answer-to-pq-on-wis-recipients-by-age-and-disability",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

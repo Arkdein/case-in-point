@@ -1,0 +1,153 @@
+{
+ "id": "edusave",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "youth",
+  "family"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "教育储蓄：每年为每名学生存入学习经费",
+  "en": "Edusave puts money into every student's account each year"
+ },
+ "background": {
+  "zh": "教育储蓄计划在 1993 年设立，政府每年为在教育部资助学校就读的新加坡公民学生，存入一笔款项供学习之用，并颁发各类奖励。",
+  "en": "Edusave began in 1993. Each year the government pays money into the accounts of Singapore citizen students in MOE-funded schools for their learning, and gives out awards."
+ },
+ "facts": [
+  {
+   "zh": "教育储蓄基金和学生基金都在 1993 年 1 月 1 日设立。",
+   "en": "The Edusave Endowment Fund and Pupils Fund were both set up on 1 January 1993.",
+   "mark": [
+    "1993 年 1 月 1 日"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "自 2019 年起，政府每年为每名小学生存入 230 元，每名中学生存入 290 元。",
+   "en": "Since 2019, each primary pupil receives $230 a year and each secondary student $290.",
+   "mark": [
+    "230 元",
+    "290 元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "在截至 2026 年 3 月的财政年，政府为 39 万 112 名学生存入共 9890 万元。",
+   "en": "In the financial year to March 2026, $98.9 million went to the accounts of 390,112 children.",
+   "mark": [
+    "9890 万元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "同年，各类教育储蓄奖励和奖学金共发出 1 亿 8870 万元。",
+   "en": "That year, $188.7 million was paid out in Edusave awards and scholarships.",
+   "mark": [
+    "1 亿 8870 万元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "其中，好进展奖颁给 3 万 3946 名学生，品格奖颁给 7896 名学生。",
+   "en": "They included the Good Progress Award for 33,946 students and the Character Award for 7,896.",
+   "mark": [
+    "3 万 3946 名"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "教育部的数据显示，在截至 2026 年 3 月的财政年，政府为 39 万多名学生存入教育储蓄，并发出 1 亿 8870 万元的奖励和奖学金。",
+   "en": "MOE figures show that in the year to March 2026, the government paid into the Edusave accounts of over 390,000 students and gave $188.7 million in awards."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明政府把教育视为对未来的投资；除了奖励成绩优异的学生，也通过好进展奖和品格奖，肯定努力和品格同样重要。",
+   "en": "The government treats education as an investment in the future; besides rewarding top results, awards for good progress and character affirm that effort and values matter too.",
+   "claim": "政府把教育视为对未来的投资"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，每年数百元的款项有限，家庭环境对学习的影响仍然很大，教育公平还需要更多配套。",
+   "en": "But a few hundred dollars a year is limited, and family background still shapes learning a great deal, so equity needs further support."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "每个公民学生都有学习经费，奖励也肯定努力和品格，不只看成绩。",
+    "en": "Every citizen student gets learning funds, and awards recognise effort and character, not just grades."
+   }
+  ],
+  "against": [
+   {
+    "zh": "金额有限，难以抵消家庭背景造成的差距。",
+    "en": "The sums are small and cannot offset gaps from family background."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "教育储蓄",
+   "en": "Edusave"
+  },
+  {
+   "zh": "增益课程",
+   "en": "enrichment programme"
+  },
+  {
+   "zh": "奖学金",
+   "en": "scholarship"
+  },
+  {
+   "zh": "品格",
+   "en": "character"
+  },
+  {
+   "zh": "教育公平",
+   "en": "equity in education"
+  },
+  {
+   "zh": "投资未来",
+   "en": "to invest in the future"
+  }
+ ],
+ "useFor": {
+  "zh": "教育与社会流动、多元的成功定义、品格教育、政府角色。",
+  "en": "Education and mobility, broader definitions of success, character education, the government's role."
+ },
+ "careful": {
+  "zh": "230 元和 290 元是每年的基本款项，不包括奖励和政府另外发放的一次性填补。",
+  "en": "$230 and $290 are the basic yearly sums, excluding awards and separate one-off top-ups."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Education",
+   "title": "Edusave Endowment Fund, Edusave Pupils Fund and Post-Secondary Education Fund: financial statements for the year ended 31 March 2026",
+   "date": "2026-05-18",
+   "url": "https://www.moe.gov.sg/media/files/financial-matters/f7edd300-3dfa-4d16-a6cc-62eb9b148038.pdf",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

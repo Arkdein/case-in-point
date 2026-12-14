@@ -1,6 +1,61 @@
 [
  {
   "date": "2026-12-14",
+  "run": "long-standing-policies",
+  "summary_zh": "新增 18 张卡：仍然有效的长期政策。",
+  "summary_en": "18 cards added: long-standing policies still in force.",
+  "added": [
+   "ethnic-integration-policy",
+   "bilingual-policy",
+   "speak-mandarin-campaign",
+   "national-service",
+   "total-defence",
+   "central-provident-fund",
+   "maintenance-of-parents-act",
+   "workfare-income-supplement",
+   "retirement-re-employment",
+   "personal-data-protection-act",
+   "anti-corruption-cpib",
+   "certificate-of-entitlement",
+   "electronic-road-pricing",
+   "newater",
+   "chewing-gum-ban",
+   "compulsory-education",
+   "edusave",
+   "medishield-life"
+  ],
+  "updated": [
+   "e-scooter-footpath-ban",
+   "hawker-culture-unesco",
+   "mid-year-exams-removal"
+  ],
+  "retired": [],
+  "skipped": [],
+  "notes": [
+   {
+    "zh": "这批卡介绍实施多年、至今仍然有效的政策，例如种族融合政策、国民服役、中央公积金和拥车证。政策推出的年份较早，但所引资料已确认政策仍在实施。",
+    "en": "These cards cover policies introduced years ago that still apply, such as the Ethnic Integration Policy, National Service, CPF and the COE. The policies are old, but the sources confirm they remain in force."
+   },
+   {
+    "zh": "这 18 张卡以及电动踏板车、小贩文化和取消年中考试三张旧卡，加上“政策至今仍然有效”的标签，取代原本的“数据可能已过时”提示。",
+    "en": "These 18 cards, plus the older e-scooter, hawker culture and mid-year exam cards, now carry a 'Still in force' label instead of the 'may be out of date' notice."
+   },
+   {
+    "zh": "部分网页没有标明日期，以查阅日期（2026 年 12 月 14 日）代替：建屋局种族融合政策、国民服役、公积金缴交率、就业入息补助、重新雇佣、拥车证与电子道路收费、新生水、口香糖禁令、义务教育。",
+    "en": "Some pages are undated, so the access date (14 December 2026) is used: EIP, National Service, CPF rates, Workfare, re-employment, COE and ERP, NEWater, the gum ban and compulsory education."
+   },
+   {
+    "zh": "“就业入息补助计划”尚未与《联合早报》核实，卡上保留英文原名。",
+    "en": "就业入息补助计划 (Workfare Income Supplement) is not yet confirmed against Zaobao, so the English name is kept on the card."
+   },
+   {
+    "zh": "未收录：婴儿花红（已有多子女家庭计划卡）、集选区制度和三方合作，留待日后评估。",
+    "en": "Not included: Baby Bonus (covered by the large families card), the GRC system and tripartism, left for a later run."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
   "run": "name-check-2",
   "summary_zh": "再次核对中文名称：更正 2 张卡。",
   "summary_en": "Second Chinese name check: 2 cards corrected.",

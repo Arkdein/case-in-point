@@ -1,0 +1,143 @@
+{
+ "id": "compulsory-education",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "youth",
+  "cohesion"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "义务教育：每个孩子都要上小学",
+  "en": "Compulsory education: every child must attend primary school"
+ },
+ "background": {
+  "zh": "根据《2000 年义务教育法令》，在新加坡居住、1996 年 1 月 1 日以后出生的公民，必须在国民小学接受小学教育。",
+  "en": "Under the Compulsory Education Act 2000, Singapore citizens living in Singapore and born after 1 January 1996 must receive primary education in a national primary school."
+ },
+ "facts": [
+  {
+   "zh": "义务教育适用于 6 岁以上、15 岁以下的学龄儿童。",
+   "en": "Compulsory education applies to children of compulsory school age, above 6 and under 15.",
+   "mark": [
+    "6 岁以上、15 岁以下"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "义务教育的目标，是让每个孩子掌握共同的基础知识，并通过共同的学校经历培养国家认同和社会凝聚力。",
+   "en": "It aims to give every child common foundational knowledge, and shared school experiences that build national identity and social cohesion.",
+   "mark": [
+    "国家认同和社会凝聚力"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2012 年 1 月 1 日以后出生、有中度至严重特殊教育需要的孩子，也纳入义务教育。",
+   "en": "Children with moderate to severe special educational needs born after 1 January 2012 are also covered.",
+   "mark": [
+    "特殊教育需要"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "孩子若没有正常上学，家长一经定罪，可被罚款最高 5000 元、监禁最长 12 个月，或两者兼施。",
+   "en": "If a child does not attend regularly, parents can be fined up to $5,000, jailed up to 12 months, or both.",
+   "mark": [
+    "5000 元",
+    "12 个月"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "根据《2000 年义务教育法令》，在新加坡居住的公民孩子必须在国民小学完成小学教育。",
+   "en": "Under the Compulsory Education Act 2000, citizen children living in Singapore must complete primary school in a national school."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明教育不只是个人的选择，更是国家的基础；让不同背景的孩子在同一所学校一起成长，才能培养共同的价值观和国家认同。",
+   "en": "Education is not only a private choice but a national foundation; children of all backgrounds growing up in the same schools build shared values and identity.",
+   "claim": "教育不只是个人的选择，更是国家的基础"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，“有学上”不等于“学得好”；在确保每个孩子入学之后，更重要的是照顾不同学习需要，让每个孩子都能发挥潜能。",
+   "en": "But a place in school is not the same as learning well; after ensuring every child enrols, what matters is meeting different needs so each can reach their potential."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "保障每个孩子的受教育权，培养共同的国家认同。",
+    "en": "Guarantees every child's right to education and builds a shared identity."
+   }
+  ],
+  "against": [
+   {
+    "zh": "统一要求未必适合每个孩子，例如因病或残障而无法上国民小学的孩子，须申请豁免。",
+    "en": "One rule may not suit every child; those unable to attend because of illness or disability must apply for exemption."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "义务教育",
+   "en": "compulsory education"
+  },
+  {
+   "zh": "受教育权",
+   "en": "right to education"
+  },
+  {
+   "zh": "国民小学",
+   "en": "national primary school"
+  },
+  {
+   "zh": "特殊教育需要",
+   "en": "special educational needs"
+  },
+  {
+   "zh": "社会凝聚力",
+   "en": "social cohesion"
+  },
+  {
+   "zh": "发挥潜能",
+   "en": "to realise one's potential"
+  }
+ ],
+ "useFor": {
+  "zh": "教育的意义、社会凝聚力、国家认同、教育公平。",
+  "en": "Why education matters, social cohesion, national identity, equity in education."
+ },
+ "careful": {
+  "zh": "义务教育只涵盖小学，不包括中学。",
+  "en": "Compulsory education covers primary school only, not secondary."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Education",
+   "title": "Compulsory education: overview",
+   "date": "2026-12-14",
+   "url": "https://www.moe.gov.sg/primary/compulsory-education/overview",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

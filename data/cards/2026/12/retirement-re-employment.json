@@ -1,0 +1,142 @@
+{
+ "id": "retirement-re-employment",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "work",
+  "family"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "退休年龄提高到 64 岁，重新雇佣年龄到 69 岁",
+  "en": "Retirement age rises to 64, re-employment age to 69"
+ },
+ "background": {
+  "zh": "新加坡的法律规定，雇主不得在员工达到最低退休年龄前，因年龄而解雇他们；员工到了退休年龄后，雇主还须为符合条件的员工提供重新雇佣，直到重新雇佣年龄为止。",
+  "en": "Singapore law bars employers from dismissing staff on grounds of age before the minimum retirement age, and requires them to offer eligible staff re-employment up to the re-employment age."
+ },
+ "facts": [
+  {
+   "zh": "从 2026 年 7 月 1 日起，最低退休年龄提高到 64 岁，重新雇佣年龄从 68 岁提高到 69 岁。",
+   "en": "From 1 July 2026, the minimum retirement age rose to 64 and the re-employment age from 68 to 69.",
+   "mark": [
+    "64 岁",
+    "69 岁"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "从 2029 年 1 月 1 日起，两者将再提高到 65 岁和 70 岁。",
+   "en": "From 1 January 2029, they will rise again to 65 and 70.",
+   "mark": [
+    "65 岁",
+    "70 岁"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "雇主须至少在员工年满 64 岁前六个月开始商讨，并至少提前三个月提出重新雇佣。",
+   "en": "Employers must start discussions at least six months before an employee turns 64 and make the offer at least three months before retirement.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "若无法重新雇佣，雇主可支付就业援助金，相等于三个半月薪金，介于 6250 元至 1 万 4750 元。",
+   "en": "If they cannot re-employ someone, employers may pay an Employment Assistance Payment of 3.5 months' salary, between $6,250 and $14,750.",
+   "mark": [
+    "三个半月薪金"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "从 2026 年 7 月起，新加坡的退休年龄提高到 64 岁，重新雇佣年龄提高到 69 岁，并将在 2029 年再提高到 65 岁和 70 岁。",
+   "en": "From July 2026, Singapore's retirement age is 64 and re-employment age 69, rising to 65 and 70 in 2029."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明在人口老龄化的社会，年长者不应被视为负担；让愿意工作的人继续发挥所长，既能保障他们的生活，也能缓解人力短缺。",
+   "en": "In an ageing society, older people should not be seen as a burden; letting willing workers keep contributing secures their livelihoods and eases manpower shortages.",
+   "claim": "年长者不应被视为负担"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，并非每个年长者都适合或愿意继续工作，政策也应照顾健康欠佳者，让他们能有尊严地退休。",
+   "en": "But not every older person is able or willing to keep working; policy must also let those in poorer health retire with dignity."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "让年长者继续工作、保障收入，也善用他们的经验，缓解人力短缺。",
+    "en": "Keeps older people earning, uses their experience and eases labour shortages."
+   }
+  ],
+  "against": [
+   {
+    "zh": "雇主成本可能增加，健康欠佳的年长者也未必能继续工作。",
+    "en": "Employers' costs may rise, and older workers in poor health may be unable to continue."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "退休年龄",
+   "en": "retirement age"
+  },
+  {
+   "zh": "重新雇佣",
+   "en": "re-employment"
+  },
+  {
+   "zh": "人口老龄化",
+   "en": "population ageing"
+  },
+  {
+   "zh": "年长员工",
+   "en": "older worker"
+  },
+  {
+   "zh": "人力短缺",
+   "en": "manpower shortage"
+  },
+  {
+   "zh": "老有所为",
+   "en": "to stay active and useful in old age"
+  }
+ ],
+ "useFor": {
+  "zh": "人口老龄化、工作与尊严、年龄歧视、经济与人力。",
+  "en": "Ageing, work and dignity, age discrimination, the economy and manpower."
+ },
+ "careful": {
+  "zh": "64 岁适用于 1963 年 7 月 1 日或之后出生的员工；较早出生者的退休年龄是 62 或 63 岁。",
+  "en": "64 applies to those born on or after 1 July 1963; earlier cohorts retire at 62 or 63."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Manpower",
+   "title": "Re-employment",
+   "date": "2026-12-14",
+   "url": "https://www.mom.gov.sg/employment-practices/re-employment",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

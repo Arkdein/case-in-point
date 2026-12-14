@@ -1,0 +1,140 @@
+{
+ "id": "newater",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "environment",
+  "tech"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "新生水：把用过的水变成可饮用的水源",
+  "en": "NEWater turns used water into a water source"
+ },
+ "background": {
+  "zh": "新加坡天然水资源有限，必须开拓多元水源。新生水是把用过的水经过先进处理后再利用的高纯度再生水。",
+  "en": "Singapore has limited natural water, so it has built diverse sources. NEWater is high-grade reclaimed water produced by treating used water with advanced technology."
+ },
+ "facts": [
+  {
+   "zh": "2002 年 8 月 9 日国庆庆典上，6 万名观众举起新生水为国家庆生，新生水正式向公众推介。",
+   "en": "At the National Day Parade on 9 August 2002, 60,000 people toasted the nation with NEWater, introducing it to the public.",
+   "mark": [
+    "6 万名"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2003 年，首两座新生水厂在勿洛和克兰芝启用。",
+   "en": "The first two NEWater plants opened at Bedok and Kranji in 2003.",
+   "mark": [
+    "2003 年"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "目前有 4 座新生水厂在运作。",
+   "en": "Four NEWater plants are currently in operation.",
+   "mark": [
+    "4 座"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "新加坡的水源还包括本地集水区、从柔佛进口的水和淡化海水。",
+   "en": "Singapore's other water sources include local catchments, water imported from Johor and desalinated water.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新生水在 2002 年向公众推介，2003 年首两座新生水厂启用，目前共有 4 座新生水厂。",
+   "en": "NEWater was introduced in 2002, the first plants opened in 2003, and four plants now operate."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明科技可以化劣势为优势；面对天然资源不足的困境，新加坡用创新开拓水源，把生存挑战变成了发展的契机。",
+   "en": "Technology can turn weakness into strength; short of natural resources, Singapore innovated its way to new water sources, turning a survival challenge into an opportunity.",
+   "claim": "科技可以化劣势为优势"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，再先进的技术也要消耗能源和成本，节约用水的习惯仍是每个人的责任。",
+   "en": "But even advanced technology costs energy and money, so saving water remains everyone's responsibility."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "减少对外来水源的依赖，提高水供的自主和安全。",
+    "en": "Reduces dependence on imported water and strengthens water security."
+   }
+  ],
+  "against": [
+   {
+    "zh": "处理过程耗能，成本较高，仍须配合节约用水。",
+    "en": "Treatment uses energy and costs more, so water conservation is still needed."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "新生水",
+   "en": "NEWater"
+  },
+  {
+   "zh": "再生水",
+   "en": "reclaimed water"
+  },
+  {
+   "zh": "淡化海水",
+   "en": "desalinated water"
+  },
+  {
+   "zh": "集水区",
+   "en": "water catchment"
+  },
+  {
+   "zh": "水供安全",
+   "en": "water security"
+  },
+  {
+   "zh": "化劣势为优势",
+   "en": "to turn weakness into strength"
+  }
+ ],
+ "useFor": {
+  "zh": "科技与创新、资源短缺、环保与可持续发展、国家生存。",
+  "en": "Technology and innovation, scarce resources, sustainability, national survival."
+ },
+ "careful": {
+  "zh": "所引网页没有列出新生水满足多少用水需求，写作时不要自行补上百分比。",
+  "en": "The source gives no share of water demand met by NEWater; do not add a percentage."
+ },
+ "sources": [
+  {
+   "publisher": "PUB, Singapore's National Water Agency",
+   "title": "NEWater",
+   "date": "2026-12-14",
+   "url": "https://www.pub.gov.sg/Public/WaterLoop/OurWaterStory/NEWater",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

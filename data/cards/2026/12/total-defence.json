@@ -1,0 +1,158 @@
+{
+ "id": "total-defence",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2024,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "governance",
+  "cohesion",
+  "tech"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "全面防卫：保卫国家是每个人的事",
+  "en": "Total Defence: everyone has a part in defending Singapore"
+ },
+ "background": {
+  "zh": "全面防卫在 1984 年推出，借鉴了瑞典和瑞士的经验，强调国防不只是军队的责任，每个国民都有一份。每年 2 月 15 日的全面防卫日，纪念 1942 年新加坡沦陷。",
+  "en": "Total Defence was introduced in 1984, adapted from Sweden and Switzerland, on the idea that defence is not the military's job alone. Total Defence Day on 15 February marks the fall of Singapore in 1942."
+ },
+ "facts": [
+  {
+   "zh": "全面防卫在 1984 年 1 月 22 日推出，最初有五大支柱。",
+   "en": "Total Defence was introduced on 22 January 1984, originally with five pillars.",
+   "mark": [
+    "1984 年 1 月 22 日"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2019 年，政府加入数码防卫，成为第六大支柱。",
+   "en": "In 2019, Digital Defence was added as the sixth pillar.",
+   "mark": [
+    "第六大支柱"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "六大支柱是军事防卫、民事防卫、经济防卫、社会防卫、心理防卫和数码防卫。",
+   "en": "The six pillars are Military, Civil, Economic, Social, Psychological and Digital Defence.",
+   "mark": [],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "政府指出，新加坡高度联网，也更容易受到网络攻击和敌对信息战的威胁。",
+   "en": "The government said Singapore's connectivity makes it vulnerable to cyberattacks and hostile information campaigns.",
+   "mark": [
+    "网络攻击"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "冠病疫情期间，约 6700 名国防部和武装部队人员被调派支援全国抗疫工作。",
+   "en": "During COVID-19, about 6,700 MINDEF and SAF personnel were deployed to national taskforces.",
+   "mark": [
+    "约 6700 名"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "全面防卫自 1984 年推出，2019 年加入数码防卫，成为六大支柱。",
+   "en": "Total Defence began in 1984 and gained Digital Defence as a sixth pillar in 2019."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明保卫国家不只是军人的责任；在网络谣言和网络攻击面前，每个国民辨别真假、保护个人资料，都是在守护国家。",
+   "en": "Defending the nation is not just soldiers' work; when each citizen spots falsehoods and guards personal data online, they are defending the country.",
+   "claim": "保卫国家不只是军人的责任"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，全面防卫的口号如果只停留在每年的纪念活动，就难以转化为日常行动，关键在于让每个人明白自己能做什么。",
+   "en": "But if Total Defence stays an annual commemoration, it will not turn into daily action; people need to know what they can actually do."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "让全民参与国防，面对军事、经济、网络等多种威胁时更有韧性。",
+    "en": "Involving everyone makes the nation more resilient against military, economic and online threats."
+   }
+  ],
+  "against": [
+   {
+    "zh": "概念较抽象，不少人未必清楚自己在日常生活中能做些什么。",
+    "en": "The idea is abstract, and many people are unsure what they can do day to day."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "全面防卫",
+   "en": "Total Defence"
+  },
+  {
+   "zh": "数码防卫",
+   "en": "Digital Defence"
+  },
+  {
+   "zh": "心理防卫",
+   "en": "Psychological Defence"
+  },
+  {
+   "zh": "网络攻击",
+   "en": "cyberattack"
+  },
+  {
+   "zh": "敌对信息战",
+   "en": "hostile information campaign"
+  },
+  {
+   "zh": "韧性",
+   "en": "resilience"
+  }
+ ],
+ "useFor": {
+  "zh": "国家安全、公民责任、网络安全与假新闻、社会凝聚力。",
+  "en": "National security, civic responsibility, cybersecurity and fake news, social cohesion."
+ },
+ "careful": {
+  "zh": "6700 人是国防部和武装部队调派的人数，不是全体参与抗疫的人数。",
+  "en": "6,700 counts MINDEF and SAF personnel only, not everyone involved in the COVID-19 response."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Defence",
+   "title": "The Evolution and History of Total Defence over the Past 40 Years",
+   "date": "2024-01-22",
+   "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/22jan24_fs2/",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "Ministry of Defence",
+   "title": "Total Defence Strengthened with Addition of Digital Defence as the Sixth Pillar",
+   "date": "2019-02-15",
+   "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/15feb19_nr/",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

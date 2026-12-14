@@ -30,6 +30,8 @@ def check(card, path):
     for k in ("published", "updated"):
         if not DATE_RE.match(str(card.get(k, ""))):
             e.append(f"{k}: YYYY-MM-DD")
+    if "inForce" in card and not isinstance(card["inForce"], bool):
+        e.append("inForce: true or false")
     if not isinstance(card.get("dataYear"), int):
         e.append("dataYear: the year the figures describe")
     if card.get("scope") not in ("sg", "intl"):
@@ -100,6 +102,7 @@ def main():
             "title": card["title"], "themes": card["themes"], "use": card["use"],
             "scope": card["scope"], "published": card["published"], "updated": card["updated"],
             "dataYear": card["dataYear"], "stale": this_year - card["dataYear"] > STALE_YEARS,
+            "inForce": card.get("inForce") is True,
             "text": search_text(card),
         })
     if errors:

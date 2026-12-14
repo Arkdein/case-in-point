@@ -1,0 +1,152 @@
+{
+ "id": "bilingual-policy",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2020,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "cohesion",
+  "youth"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "双语政策：英语连接世界，母语连接根源",
+  "en": "The bilingual policy: English for the world, Mother Tongue for our roots"
+ },
+ "background": {
+  "zh": "自 1960 年代起，几乎每个在新加坡上学的人都要学英语和一种母语。建国总理李光耀在 1966 年提出双语愿景：各族保留自己的语言和文化，同时以英语作为共同语言。",
+  "en": "Since the 1960s almost everyone schooled in Singapore has learnt English and a Mother Tongue. In 1966 founding Prime Minister Lee Kuan Yew set out a bilingual vision: each race keeps its language and culture, with English as a common language."
+ },
+ "facts": [
+  {
+   "zh": "在家同时使用英语和母语的小一学生比例，从 1990 年代的十分之八，增加到 2020 年的十分之九。",
+   "en": "The share of Primary One children bilingual at home rose from 8 in 10 in the 1990s to 9 in 10 in 2020.",
+   "mark": [
+    "十分之九"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "然而，约十分之七的小一学生在家主要讲英语，这个比例在过去 20 年不断上升。",
+   "en": "But about 7 in 10 Primary One children speak mainly English at home, a share that has risen over 20 years.",
+   "mark": [
+    "十分之七"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2020 年一项调查显示，78% 的受访者说自己英语说得好或非常好。",
+   "en": "A 2020 survey found 78% of respondents said they spoke English well or very well.",
+   "mark": [
+    "78%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "说自己母语说得好或非常好的比例，华族为 80%，马来族为 95%，泰米尔族为 75%。",
+   "en": "For Mother Tongues, 80% of Chinese, 95% of Malay and 75% of Tamil respondents said the same.",
+   "mark": [
+    "80%",
+    "95%",
+    "75%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "18 至 25 岁的青年英语较强，母语能力则略逊于年长者。",
+   "en": "Youths aged 18 to 25 had stronger English and slightly weaker Mother Tongue skills than older groups.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "教育部的数据显示，在家同时使用英语和母语的小一学生，已从 1990 年代的十分之八增加到 2020 年的十分之九。",
+   "en": "MOE data show bilingual Primary One homes rose from 8 in 10 in the 1990s to 9 in 10 in 2020."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明双语政策让新加坡人既能用英语走向世界，又能用母语守住文化根源；语言不仅是谋生的工具，也是身份认同的依托。",
+   "en": "The policy lets Singaporeans reach the world in English while keeping cultural roots through their Mother Tongue; language is a tool for work and also an anchor of identity.",
+   "claim": "语言不仅是谋生的工具，也是身份认同的依托"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，越来越多家庭以英语为主要用语，年轻一代的母语能力略有下降，说明单靠学校课程并不足够，家庭和社会的使用环境同样重要。",
+   "en": "Yet more homes speak mainly English and the young are slightly weaker in their Mother Tongue; school alone is not enough, and use at home and in society matters too."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "英语促进各族沟通和国际竞争力，母语保留文化与价值观。",
+    "en": "English links the races and the world; Mother Tongues keep culture and values alive."
+   }
+  ],
+  "against": [
+   {
+    "zh": "英语逐渐主导家庭用语，母语面临只在课堂使用的危机。",
+    "en": "English is taking over at home, and Mother Tongues risk becoming classroom-only languages."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "双语政策",
+   "en": "bilingual policy"
+  },
+  {
+   "zh": "母语",
+   "en": "Mother Tongue"
+  },
+  {
+   "zh": "共同语言",
+   "en": "common language"
+  },
+  {
+   "zh": "文化根源",
+   "en": "cultural roots"
+  },
+  {
+   "zh": "身份认同",
+   "en": "identity"
+  },
+  {
+   "zh": "语言环境",
+   "en": "language environment"
+  }
+ ],
+ "useFor": {
+  "zh": "语言与文化传承、国家认同、教育政策、全球化与本土文化。",
+  "en": "Language and heritage, national identity, education policy, globalisation versus local culture."
+ },
+ "careful": {
+  "zh": "“十分之九”指在家使用双语的小一学生，不是全体国人。",
+  "en": "'9 in 10' refers to Primary One children bilingual at home, not the whole population."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Education",
+   "title": "Speech by Minister for Education Lawrence Wong at the 9th Mother Tongue Languages Symposium",
+   "date": "2020-08-29",
+   "url": "https://moe.gov.sg/news/speeches/20200829-speech-by-minister-for-education-lawrence-wong-at-the-9th-mother-tongue-languages-symposium-e-mtls",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

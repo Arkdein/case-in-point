@@ -54,6 +54,7 @@ One JSON file per card at `data/cards/YYYY/MM/<id>.json`, where `<id>` is lowerc
 | `title` | One line stating the finding, zh + en |
 | `themes`, `use` | Theme ids from `data/themes.json`; `Q1` and/or `Q4` |
 | `scope`, `dataYear` | `sg` or `intl`; the year the figures describe |
+| `inForce` (optional) | `true` when the card is about a law, policy, ban or listing that still applies; re-check it is still in force whenever the card is updated |
 | `background` | 2–3 sentences of context, zh + en |
 | `facts` | 3–6 facts, zh + en; `mark` lists the zh phrases to highlight (figures, dates); `source` lists indexes into `sources` |
 | `sentences` | `cite` and `link` required, `counter` where the evidence allows; `claim` on the link sentence is the zh phrase stating the claim |

@@ -1,0 +1,142 @@
+{
+ "id": "speak-mandarin-campaign",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2019,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "cohesion",
+  "youth"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "讲华语运动推行四十多年，目标随时代改变",
+  "en": "The Speak Mandarin Campaign: four decades of a changing goal"
+ },
+ "background": {
+  "zh": "建国总理李光耀在 1979 年发起讲华语运动，鼓励华人“多讲华语，少说方言”。当时不同籍贯的华人各说方言，彼此难以沟通。运动至今仍每年举办。",
+  "en": "Founding Prime Minister Lee Kuan Yew launched the Speak Mandarin Campaign in 1979, urging Chinese Singaporeans to speak more Mandarin and less dialect, since speakers of different dialects often could not understand one another. The campaign still runs every year."
+ },
+ "facts": [
+  {
+   "zh": "运动推行几年后，只会说方言的人数大幅减少，讲华语的人增加，华语水平也有所提高。",
+   "en": "Within a few years, dialect-only speakers fell sharply, Mandarin speakers increased and standards improved.",
+   "mark": [
+    "大幅减少"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "约在 1999 年，超过一半的华族家庭在家主要讲华语。",
+   "en": "Around 1999, more than half of Chinese households mainly used Mandarin at home.",
+   "mark": [
+    "超过一半"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2019 年，教育部对小一学生家长的调查显示，71% 的华族家庭以英语为主要家庭用语。",
+   "en": "In 2019, an MOE survey of Primary One parents found 71% of Chinese families used English as their main home language.",
+   "mark": [
+    "71%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "1990 年代起，运动的对象转向讲英语的华人。",
+   "en": "From the 1990s, the campaign shifted its focus to English-speaking Chinese Singaporeans.",
+   "mark": [
+    "1990 年代"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "李显龙总理在讲华语运动 40 周年时指出，2019 年已有 71% 的华族家庭以英语为主要家庭用语。",
+   "en": "At the campaign's 40th anniversary, PM Lee Hsien Loong noted that 71% of Chinese families used mainly English at home in 2019."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明语言环境会随着社会变化而改变；当年要解决的是方言造成的隔阂，今天要面对的却是华语在家庭中逐渐被英语取代。",
+   "en": "Language environments shift with society: the campaign once tackled the divide caused by dialects, and now faces Mandarin giving way to English at home.",
+   "claim": "语言环境会随着社会变化而改变"
+  },
+  {
+   "kind": "counter",
+   "zh": "另一方面，有人认为推广华语时冷落了方言，也让年轻一代与祖辈之间少了一座沟通的桥梁。",
+   "en": "On the other hand, some argue that promoting Mandarin sidelined dialects and cost the young a bridge to their grandparents."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "统一了华社的沟通语言，也配合双语教育，提高了华语水平。",
+    "en": "Gave Chinese Singaporeans a common language and supported bilingual education."
+   }
+  ],
+  "against": [
+   {
+    "zh": "方言迅速流失，部分年轻人难以与只说方言的长辈沟通。",
+    "en": "Dialects declined fast, and some young people struggle to talk with dialect-speaking elders."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "讲华语运动",
+   "en": "Speak Mandarin Campaign"
+  },
+  {
+   "zh": "方言",
+   "en": "dialect"
+  },
+  {
+   "zh": "籍贯",
+   "en": "ancestral origin"
+  },
+  {
+   "zh": "家庭用语",
+   "en": "home language"
+  },
+  {
+   "zh": "文化传承",
+   "en": "cultural heritage"
+  },
+  {
+   "zh": "隔阂",
+   "en": "barrier, divide"
+  }
+ ],
+ "useFor": {
+  "zh": "语言与文化传承、代际沟通、社会变迁、华族文化。",
+  "en": "Language and heritage, communication across generations, social change, Chinese culture."
+ },
+ "careful": {
+  "zh": "71% 是以英语为主要家庭用语的华族家庭，不代表这些家庭完全不讲华语。",
+  "en": "71% use English as the main home language; it does not mean they never speak Mandarin."
+ },
+ "sources": [
+  {
+   "publisher": "Prime Minister's Office",
+   "title": "PM Lee Hsien Loong at 40th Anniversary of Speak Mandarin Campaign",
+   "date": "2019-10-22",
+   "url": "https://www.pmo.gov.sg/Newsroom/PM-Lee-Hsien-Loong-at-40th-Anniversary-of-Speak-Mandarin-Campaign",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "id": "certificate-of-entitlement",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "environment",
+  "governance"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "车辆配额制度：拥车先要竞标拥车证",
+  "en": "Owning a car starts with bidding for a COE"
+ },
+ "background": {
+  "zh": "新加坡土地有限，道路不能无限扩建。自 1990 年起，政府以车辆配额制度控制车辆增长：想买新车的人必须先竞标拥车证。",
+  "en": "Singapore's land is limited and roads cannot keep expanding. Since 1990, the Vehicle Quota System has controlled vehicle growth: anyone buying a new vehicle must first bid for a Certificate of Entitlement."
+ },
+ "facts": [
+  {
+   "zh": "车辆配额制度自 1990 年起实施，控制全国车辆的增长。",
+   "en": "The Vehicle Quota System has regulated vehicle growth since 1990.",
+   "mark": [
+    "1990 年"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "拥车证赋予车主拥有一辆车 10 年的权利。",
+   "en": "A COE gives the right to own a vehicle for 10 years.",
+   "mark": [
+    "10 年"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "由于土地有限，政府多年来逐步调低每年的车辆增长率，并将继续检讨。",
+   "en": "Because of land constraints, the annual vehicle growth rate has been gradually reduced and will be kept under review.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "拥车证的价格由市场竞标决定。",
+   "en": "The price of a COE is set by the market through bidding.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新加坡自 1990 年实施车辆配额制度，买新车前必须先竞标拥有车辆 10 年的拥车证。",
+   "en": "Since 1990, buyers of new cars in Singapore must first bid for a 10-year Certificate of Entitlement."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明在资源有限的城市，个人的便利有时必须让位给整体利益；控制车辆数量，才能让道路畅通、空气清新。",
+   "en": "In a city with scarce resources, personal convenience must sometimes yield to the common good; capping vehicle numbers keeps roads flowing and air cleaner.",
+   "claim": "个人的便利有时必须让位给整体利益"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，拥车证价格高昂，拥车逐渐成为富人的特权，政府必须同时提供方便可靠的公共交通，才算公平。",
+   "en": "But COE prices are high and car ownership is becoming a privilege of the rich; fairness requires convenient, reliable public transport."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "控制车辆增长，减少交通堵塞和空气污染。",
+    "en": "Controls vehicle growth, cutting congestion and pollution."
+   }
+  ],
+  "against": [
+   {
+    "zh": "车价昂贵，造成拥车机会不平等。",
+    "en": "Cars become very expensive, making ownership unequal."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "拥车证",
+   "en": "Certificate of Entitlement"
+  },
+  {
+   "zh": "车辆配额制度",
+   "en": "Vehicle Quota System"
+  },
+  {
+   "zh": "竞标",
+   "en": "to bid"
+  },
+  {
+   "zh": "交通堵塞",
+   "en": "traffic congestion"
+  },
+  {
+   "zh": "土地有限",
+   "en": "limited land"
+  },
+  {
+   "zh": "公共交通",
+   "en": "public transport"
+  }
+ ],
+ "useFor": {
+  "zh": "城市规划、环保、公平与效率、政府政策与个人选择。",
+  "en": "Urban planning, the environment, fairness versus efficiency, policy and personal choice."
+ },
+ "careful": {
+  "zh": "所引网页没有列出现行的车辆增长率，写作时不要自行补上数字。",
+  "en": "The source gives no current growth rate; do not add a figure."
+ },
+ "sources": [
+  {
+   "publisher": "Land Transport Authority",
+   "title": "Road: managing vehicle population and road usage",
+   "date": "2026-12-14",
+   "url": "https://www.lta.gov.sg/content/ltagov/en/who_we_are/our_work/road.html",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

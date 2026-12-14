@@ -1,0 +1,138 @@
+{
+ "id": "electronic-road-pricing",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "environment",
+  "tech"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "电子道路收费：用价格疏导交通",
+  "en": "Electronic Road Pricing uses prices to manage traffic"
+ },
+ "background": {
+  "zh": "新加坡在 1998 年推出电子道路收费系统，按“用多少，付多少”的原则，向在繁忙时段使用拥挤道路的车辆收费。",
+  "en": "Singapore introduced Electronic Road Pricing in 1998, a pay-as-you-use system charging vehicles that use congested roads at busy times."
+ },
+ "facts": [
+  {
+   "zh": "电子道路收费自 1998 年实施，车辆经过闸门时自动扣费。",
+   "en": "ERP has operated since 1998; charges are deducted automatically when a vehicle passes a gantry.",
+   "mark": [
+    "1998 年"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "收费会定期检讨，按路段、交通状况和时段调整，让车流保持理想速度。",
+   "en": "Rates are reviewed regularly and vary by road, traffic and time of day to keep traffic at optimal speeds.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "收费主要针对中央商业区、乌节路一带和主要高速公路。",
+   "en": "Charging targets the Central Business District, the Orchard Road area and major expressways.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "新一代系统将采用卫星定位技术，不再需要实体闸门，日后也可按行驶距离收费。",
+   "en": "The next-generation system will use satellite positioning without physical gantries and could support distance-based charging.",
+   "mark": [
+    "不再需要实体闸门"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新加坡自 1998 年实施电子道路收费，按路段和时段向繁忙道路上的车辆收费。",
+   "en": "Since 1998, Singapore's ERP has charged vehicles on busy roads by location and time."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明善用科技和价格机制，可以改变人们的行为；当开车进城要付费，不少人便会改搭公共交通或错开时间出行。",
+   "en": "Technology and pricing can change behaviour: when driving into town costs money, many switch to public transport or travel at other times.",
+   "claim": "善用科技和价格机制，可以改变人们的行为"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，收费对富人影响不大，却可能加重必须开车工作者的负担，政策须兼顾公平。",
+   "en": "But charges hardly affect the wealthy while burdening those who must drive for work, so policy must consider fairness."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "以价格疏导交通，减少堵塞，鼓励使用公共交通。",
+    "en": "Prices smooth traffic, cut congestion and encourage public transport."
+   }
+  ],
+  "against": [
+   {
+    "zh": "对必须开车的人增加开支，富人则较不受影响。",
+    "en": "It costs those who must drive, while the rich are less affected."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "电子道路收费",
+   "en": "Electronic Road Pricing"
+  },
+  {
+   "zh": "闸门",
+   "en": "gantry"
+  },
+  {
+   "zh": "交通堵塞",
+   "en": "traffic congestion"
+  },
+  {
+   "zh": "价格机制",
+   "en": "price mechanism"
+  },
+  {
+   "zh": "卫星定位",
+   "en": "satellite positioning"
+  },
+  {
+   "zh": "错开时间",
+   "en": "to stagger timings"
+  }
+ ],
+ "useFor": {
+  "zh": "科技与城市生活、环保、政府政策如何影响行为、公平。",
+  "en": "Technology and city life, the environment, how policy shapes behaviour, fairness."
+ },
+ "careful": {
+  "zh": "新一代系统的车载器仍在逐步安装，按距离收费只是将来可能采用的选项。",
+  "en": "Second-generation on-board units are still being rolled out; distance-based charging is only a possible future option."
+ },
+ "sources": [
+  {
+   "publisher": "Land Transport Authority",
+   "title": "Road: managing vehicle population and road usage",
+   "date": "2026-12-14",
+   "url": "https://www.lta.gov.sg/content/ltagov/en/who_we_are/our_work/road.html",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

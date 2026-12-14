@@ -1,0 +1,148 @@
+{
+ "id": "personal-data-protection-act",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2022,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "tech",
+  "governance"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "《个人资料保护法令》：机构须妥善保管个人资料",
+  "en": "The PDPA makes organisations responsible for personal data"
+ },
+ "background": {
+  "zh": "《个人资料保护法令》在 2012 年制定，规范机构如何收集、使用和披露个人资料，在保护个人资料与机构合理使用资料之间取得平衡。",
+  "en": "The Personal Data Protection Act was enacted in 2012 to govern how organisations collect, use and disclose personal data, balancing individuals' protection with organisations' reasonable needs."
+ },
+ "facts": [
+  {
+   "zh": "法令分阶段生效，主要的资料保护条文从 2014 年 7 月 2 日起实施。",
+   "en": "The Act came into force in phases; its main data protection provisions took effect on 2 July 2014.",
+   "mark": [
+    "2014 年 7 月 2 日"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "法令规定，机构只能为合理的人认为恰当的目的使用个人资料。",
+   "en": "Organisations may use personal data only for purposes a reasonable person would consider appropriate.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "修订法令在 2020 年 12 月 10 日刊宪，进一步加强执法。",
+   "en": "An Amendment Act was gazetted on 10 December 2020 to strengthen enforcement.",
+   "mark": [
+    "2020 年 12 月 10 日"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "从 2022 年 10 月 1 日起，违规机构最高可被罚款其在新加坡年营业额的 10%，或 100 万元。",
+   "en": "From 1 October 2022, organisations can be fined up to 10% of their Singapore annual turnover, or $1 million.",
+   "mark": [
+    "10%",
+    "100 万元"
+   ],
+   "source": [
+    1
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新加坡的《个人资料保护法令》规定，违规机构最高可被罚款其本地年营业额的 10%。",
+   "en": "Under Singapore's PDPA, organisations can be fined up to 10% of their local annual turnover."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明在数码时代，个人资料已成为珍贵的资产；只有用法律清楚规定机构的责任，公众才敢放心使用数码服务。",
+   "en": "In the digital age personal data is a valuable asset; only clear legal duties on organisations let the public use digital services with confidence.",
+   "claim": "个人资料已成为珍贵的资产"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，法律只能约束机构，个人在网上随意分享资料、使用简单密码，同样会带来风险，自我保护意识不可缺少。",
+   "en": "But the law binds organisations only; individuals who overshare or use weak passwords are still at risk, so self-protection matters too."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "明确机构的责任，重罚违规者，增加公众对数码服务的信任。",
+    "en": "Sets clear duties and heavy penalties, raising public trust in digital services."
+   }
+  ],
+  "against": [
+   {
+    "zh": "法律无法完全阻止黑客入侵，个人也须提高警惕。",
+    "en": "No law can stop every hack, and individuals must stay alert."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "个人资料",
+   "en": "personal data"
+  },
+  {
+   "zh": "资料外泄",
+   "en": "data breach"
+  },
+  {
+   "zh": "隐私",
+   "en": "privacy"
+  },
+  {
+   "zh": "营业额",
+   "en": "turnover"
+  },
+  {
+   "zh": "网络安全",
+   "en": "cybersecurity"
+  },
+  {
+   "zh": "信任",
+   "en": "trust"
+  }
+ ],
+ "useFor": {
+  "zh": "科技与隐私、网络安全、法律与个人责任、数码生活。",
+  "en": "Technology and privacy, cybersecurity, law and personal responsibility, digital life."
+ },
+ "careful": {
+  "zh": "10% 的上限只适用于本地年营业额超过 1000 万元的机构，其余机构的上限是 100 万元。",
+  "en": "The 10% cap applies to organisations with local turnover above $10 million; for others it is $1 million."
+ },
+ "sources": [
+  {
+   "publisher": "Singapore Statutes Online",
+   "title": "Personal Data Protection Act 2012",
+   "date": "2026-12-14",
+   "url": "https://sso.agc.gov.sg/Act/PDPA2012?WholeDoc=1",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "Allen & Gledhill",
+   "title": "Increased maximum financial penalties under Personal Data Protection Act 2012 from 1 October 2022",
+   "date": "2026-12-14",
+   "url": "https://www.allenandgledhill.com/sg/publication/articles/22617/increased-maximum-financial-penalties-under-personal-data-protection-act-2012-from-1-october-2022",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

@@ -210,7 +210,8 @@
       "<dt>适用 Use for</dt><dd>" + esc(c.use.join("、")) + "</dd>" +
       "<dt>数据 Data</dt><dd>" + c.dataYear + " 年 Figures from " + c.dataYear + "</dd>" +
       "<dt>更新 Updated</dt><dd>" + esc(fmtDate(c.updated)) + "</dd></dl>" +
-      (entry.stale ? '<p class="stale"><strong>数据可能已过时</strong>：用之前先查看有没有更新的数字。<span class="en-line" lang="en">This data may be out of date; check for newer figures first.</span></p>' : "") +
+      (entry.stale && entry.inForce ? '<p class="stale"><strong>政策至今仍然有效</strong>：部分数字较早，但截至 ' + esc(fmtDate(c.updated)) + '，政策仍在实施。<span class="en-line" lang="en">Still in force: some figures are older, but the policy still applied as of ' + esc(new Date(c.updated + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })) + '.</span></p>' :
+       entry.stale ? '<p class="stale"><strong>数据可能已过时</strong>：用之前先查看有没有更新的数字。<span class="en-line" lang="en">This data may be out of date; check for newer figures first.</span></p>' : "") +
       "</header>" +
       '<h2>关键论据<span class="en" lang="en">Key evidence</span></h2>' +
       '<div class="keypair">' +

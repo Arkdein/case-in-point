@@ -1,0 +1,143 @@
+{
+ "id": "national-service",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "inForce": true,
+ "scope": "sg",
+ "themes": [
+  "governance",
+  "youth",
+  "cohesion"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "国民服役：超过一百万人守护家园",
+  "en": "National Service: over a million have served"
+ },
+ "background": {
+  "zh": "新加坡在 1965 年独立后必须尽快建立自己的国防力量。1967 年，政府推行国民服役，规定符合资格的男性公民服役。",
+  "en": "After independence in 1965, Singapore had to build its own defence quickly. In 1967 it introduced National Service, requiring eligible male citizens to serve."
+ },
+ "facts": [
+  {
+   "zh": "1967 年，《国民服役（修正）法令》通过，首批征召约 9000 名 1949 年上半年出生的青年。",
+   "en": "The NS (Amendment) Act was passed in 1967, and the first call-up covered 9,000 youths born in the first half of 1949.",
+   "mark": [
+    "9000 名"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2005 年，全职国民服役从两年半缩短为两年。",
+   "en": "In 2005, full-time NS was shortened from two and a half years to two years.",
+   "mark": [
+    "两年"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "战备役期原本是 10 年，1983 年延长至 13 年，2006 年再缩短回 10 年。",
+   "en": "Reservist service was originally 10 years, extended to 13 in 1983 and cut back to 10 in 2006.",
+   "mark": [
+    "10 年"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "至今已有超过一百万人参加过国民服役。",
+   "en": "More than a million people have gone through NS.",
+   "mark": [
+    "超过一百万人"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新加坡自 1967 年推行国民服役，至今已有超过一百万人服役。",
+   "en": "Since National Service began in 1967, more than a million people have served."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明国家安全不能只依赖少数职业军人；国民服役让不同背景的年轻人同吃同住同训练，也在保卫家园的过程中凝聚了国民意识。",
+   "en": "National security cannot rest on a few professional soldiers; NS puts young people of all backgrounds through the same training and builds a shared sense of nationhood.",
+   "claim": "国家安全不能只依赖少数职业军人"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，两年的全职服役也会推迟男性升学和就业，因此社会须思考如何让国民服役的经验与个人发展更好地结合。",
+   "en": "But two years of full-time service delays men's studies and careers, so society must think about linking NS experience with personal development."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "建立足够的国防力量，并让不同种族、阶层的青年一起生活，增强凝聚力。",
+    "en": "Builds credible defence and brings youths of all races and classes together."
+   }
+  ],
+  "against": [
+   {
+    "zh": "服役推迟升学与就业，对个人的时间和机会造成一定代价。",
+    "en": "Service delays study and work, a real cost in time and opportunity."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "国民服役",
+   "en": "National Service"
+  },
+  {
+   "zh": "全职国民服役人员",
+   "en": "full-time national serviceman"
+  },
+  {
+   "zh": "战备役",
+   "en": "operationally ready national service"
+  },
+  {
+   "zh": "国防",
+   "en": "national defence"
+  },
+  {
+   "zh": "保卫家园",
+   "en": "to defend the homeland"
+  },
+  {
+   "zh": "国民意识",
+   "en": "national consciousness"
+  }
+ ],
+ "useFor": {
+  "zh": "国家安全、青年责任、国家认同、牺牲与奉献。",
+  "en": "National security, youth responsibility, national identity, sacrifice and service."
+ },
+ "careful": {
+  "zh": "“超过一百万人”指历来服役的总人数，不是现役人数。",
+  "en": "'Over a million' is everyone who has ever served, not the current force."
+ },
+ "sources": [
+  {
+   "publisher": "SG101 (Government of Singapore)",
+   "title": "National Service Through the Years",
+   "date": "2026-12-14",
+   "url": "https://www.sg101.gov.sg/defence-and-security/case-studies/national-service/",
+   "accessed": "2026-12-14"
+  }
+ ]
+}
