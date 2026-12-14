@@ -15,7 +15,7 @@
   "Q4"
  ],
  "title": {
-  "zh": "网络安全委员会成立，为网络伤害受害者提供援助",
+  "zh": "互联网安全委员会成立，为网络伤害受害者提供援助",
   "en": "An Online Safety Commission to help victims of online harms"
  },
  "background": {
@@ -24,7 +24,7 @@
  },
  "facts": [
   {
-   "zh": "《网络安全（救济与问责）法令》于 2025 年 11 月 5 日通过，网络安全委员会于 2026 年 6 月 29 日开始运作。",
+   "zh": "《互联网安全（援助与问责）法》于 2025 年 11 月 5 日通过，互联网安全委员会于 2026 年 6 月 29 日开始运作。",
    "en": "The Online Safety (Relief and Accountability) Act was passed on 5 November 2025, and the Online Safety Commission began operating on 29 June 2026.",
    "mark": [
     "2026 年 6 月 29 日"
@@ -64,7 +64,7 @@
  "sentences": [
   {
    "kind": "cite",
-   "zh": "新加坡网络安全委员会于 2026 年 6 月开始运作，可以下令删除伤害他人的内容，首阶段处理起底、网络骚扰等五类伤害。",
+   "zh": "新加坡互联网安全委员会于 2026 年 6 月开始运作，可以下令删除伤害他人的内容，首阶段处理起底、网络骚扰等五类伤害。",
    "en": "Singapore's Online Safety Commission began work in June 2026 and can order harmful content removed, starting with five harms such as doxxing and harassment."
   },
   {
@@ -120,7 +120,7 @@
   }
  ],
  "useFor": {
-  "zh": "网络安全、科技的利与弊、言论自由与责任、条规与教育。",
+  "zh": "互联网安全、科技的利与弊、言论自由与责任、条规与教育。",
   "en": "Online safety, pros and cons of technology, free speech and responsibility, rules versus education."
  },
  "careful": {

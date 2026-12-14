@@ -13,16 +13,16 @@
   "Q4"
  ],
  "title": {
-  "zh": "大家庭计划：第三胎起获得更多津贴",
+  "zh": "多子女家庭计划：第三胎起获得更多津贴",
   "en": "Large Families Scheme: more support from the third child"
  },
  "background": {
-  "zh": "在生育率持续下降的背景下，政府在 2025 年财政预算案中推出大家庭计划，支持有意生育三个或以上孩子的夫妇。",
+  "zh": "在生育率持续下降的背景下，政府在 2025 年财政预算案中推出多子女家庭计划，支持有意生育三个或以上孩子的夫妇。",
   "en": "With fertility falling, Budget 2025 introduced the Large Families Scheme to support couples who have, or hope to have, three or more children."
  },
  "facts": [
   {
-   "zh": "第三胎及以后的每个孩子，儿童发展户头首笔津贴增加 5000 元。",
+   "zh": "第三胎及以后的每个孩子，儿童培育户头起步津贴增加 5000 元。",
    "en": "For each third and subsequent child, the Child Development Account First Step Grant rises by $5,000.",
    "mark": [
     "5000 元"
@@ -40,7 +40,7 @@
    ]
   },
   {
-   "zh": "母亲的保健储蓄户头也会为第三胎及以后的每个孩子获得 5000 元的新津贴。",
+   "zh": "母亲可凭第三胎及以后的每个孩子，获得 5000 元的“多子女家庭保健储蓄补助金”。",
    "en": "A new $5,000 Large Family MediSave Grant goes into the mother's MediSave account for each third and subsequent child.",
    "mark": [],
    "source": [
@@ -48,7 +48,7 @@
    ]
   },
   {
-   "zh": "第三胎及以后的每个孩子，从 1 岁到 6 岁每年可获 1000 元的 LifeSG 补助。",
+   "zh": "第三胎及以后的每个孩子，从 1 岁到 6 岁每年可获 1000 元的“多子女家庭SG生活助手补助券”。",
    "en": "Each third and subsequent child gets $1,000 a year in LifeSG credits from age one to six.",
    "mark": [
     "1000 元"
@@ -61,7 +61,7 @@
  "sentences": [
   {
    "kind": "cite",
-   "zh": "政府在 2025 年推出大家庭计划，第三胎及以后的每个孩子可获更多津贴，包括每年 1000 元的 LifeSG 补助。",
+   "zh": "政府在 2025 年推出多子女家庭计划，第三胎及以后的每个孩子可获更多津贴，包括每年 1000 元的 SG生活助手补助券。",
    "en": "Budget 2025's Large Families Scheme gives extra support for each third and later child, including $1,000 a year in LifeSG credits."
   },
   {
