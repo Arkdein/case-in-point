@@ -50,7 +50,7 @@
     return '<li><a href="card.html?id=' + encodeURIComponent(c.id) + '">' +
       '<span class="t" lang="zh-Hans">' + esc(c.title.zh) + "</span>" +
       '<span class="e" lang="en">' + esc(c.title.en) + "</span>" +
-      '<span class="m">' + esc(names) + "<br>" + esc(c.use.join("、")) + "，" + esc(fmtDate(c.published)) + "</span>" +
+      '<span class="m">' + esc(names) + "<br>" + esc(fmtDate(c.published)) + "</span>" +
       "</a></li>";
   }
 
@@ -194,7 +194,6 @@
       '<h1 lang="zh-Hans"><span class="ul">' + esc(c.title.zh) + "</span></h1>" +
       '<p class="en-title" lang="en">' + esc(c.title.en) + "</p>" +
       '<dl class="meta"><dt>主题 Themes</dt><dd>' + themeLinks + "</dd>" +
-      "<dt>适用 Use for</dt><dd>" + esc(c.use.join("、")) + "</dd>" +
       "<dt>数据 Data</dt><dd>" + c.dataYear + " 年 Figures from " + c.dataYear + "</dd>" +
       "<dt>更新 Updated</dt><dd>" + esc(fmtDate(c.updated)) + "</dd></dl>" +
       (entry.stale && entry.inForce ? '<p class="stale"><strong>政策至今仍然有效</strong>：部分数字较早，但截至 ' + esc(fmtDate(c.updated)) + '，政策仍在实施。<span class="en-line" lang="en">Still in force: some figures are older, but the policy still applied as of ' + esc(new Date(c.updated + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })) + '.</span></p>' :
