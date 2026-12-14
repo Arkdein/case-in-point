@@ -99,9 +99,9 @@ Commit as `Arkdein` with the email already used in this repo's history (never a 
 
 Do this before step 2, so confirmed fixes go out in the same run.
 
-**Where it comes from.** The feedback form is Tally form `dbYVGd` (https://tally.so/r/dbYVGd). Each response is copied to a Google Sheet on Randall's personal Google account. Read the Sheet with the Google Sheets tool `get_values`.
-- Feedback Sheet ID: `NOT SET YET`. While it says NOT SET YET, use Tally's `fetch_submissions` for form `dbYVGd` if the Tally tools are available. If neither works, skip this section and tell Randall in the final message.
-- Match columns by their header names (submission ID, submitted time, the card ID column `card` or 哪一张卡？, 是什么问题？, 请说明), not by position.
+**Where it comes from.** The feedback form is Tally form `dbYVGd` (https://tally.so/r/dbYVGd). Read responses with the Tally connector: load `mcp__Tally__fetch_submissions` with ToolSearch and fetch all completed submissions for form `dbYVGd`, page by page until there are no more.
+- Backup: each response is also copied to a Google Sheet on Randall's personal Google account. Sheet ID: `NOT SET YET`. Use it with the Google Sheets tool `get_values` only if Tally is unavailable and the ID is set. If neither works, skip this section and tell Randall in the final message.
+- In the Sheet, match columns by their header names (submission ID, submitted time, the card ID column `card` or 哪一张卡？, 是什么问题？, 请说明), not by position.
 - Read only. Never edit, add, delete or reorder anything in the Sheet or in Tally, and never delete a submission.
 
 **Which submissions to handle.** `data/feedback.json` records every submission already handled: `{"id": "<submission ID>", "date": "YYYY-MM-DD", "card": "<card id or blank>", "outcome": "fixed | no-change | held | new-card | ignored"}`. Handle each submission whose ID is not in the file, plus every entry still marked `held`. Add or update one entry per submission. The repo is public, so this file holds IDs and outcomes only, never what the reader wrote.
