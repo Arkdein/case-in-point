@@ -1,0 +1,137 @@
+{
+ "id": "smartphone-rules-secondary-schools",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "scope": "sg",
+ "themes": [
+  "youth",
+  "tech"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "中学生在校时间不得使用智能手机",
+  "en": "Secondary students may not use smartphones during school hours"
+ },
+ "background": {
+  "zh": "教育部原本只禁止中学生在上课时使用智能手机。为了培养健康的屏幕使用习惯，教育部在 2025 年 11 月宣布收紧规定，从 2026 年起适用于整个在校时间。",
+  "en": "MOE had barred secondary students from using smartphones only during lessons. To build healthier screen habits, it announced in November 2025 that the rule would cover all school hours from 2026."
+ },
+ "facts": [
+  {
+   "zh": "从 2026 年 1 月起，中学生在校时间不得使用智能手机和智能手表，包括休息时间、课外活动和补习课。",
+   "en": "From January 2026, secondary students may not use smartphones or smartwatches during school hours, including recess, CCAs and supplementary lessons.",
+   "mark": [
+    "2026 年 1 月"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "学生须把设备存放在指定的储物处或书包里；学校在必要时可允许例外。",
+   "en": "Devices must be kept in designated storage or school bags; schools may allow exceptions where necessary.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "教育部发给学生的个人学习设备，默认的“睡眠时间”从晚上 11 时提前到晚上 10 时 30 分。",
+   "en": "The default sleep hour on MOE-issued personal learning devices moved from 11pm to 10.30pm.",
+   "mark": [
+    "10 时 30 分"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "教育部指出，使用屏幕会挤占睡眠、运动以及与家人朋友交流的时间，并与较差的整体身心健康有关。",
+   "en": "MOE said screen use displaces sleep, physical activity and time with family and friends, and is linked to poorer overall well-being.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "从 2026 年起，新加坡中学生在整个在校时间，包括休息和课外活动，都不得使用智能手机。",
+   "en": "From 2026, secondary students in Singapore may not use smartphones at any time in school, including recess and CCAs."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明在自律尚未养成之前，适当的规定能为青少年创造专注学习、面对面交流的空间；条规的目的不是惩罚，而是帮助他们找回生活的平衡。",
+   "en": "Until self-discipline is built, sensible rules make room for focus and face-to-face contact; the aim is not punishment but restoring balance.",
+   "claim": "在自律尚未养成之前，适当的规定能为青少年创造专注学习、面对面交流的空间"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，学校只能管住在校的几个小时，放学后的屏幕时间，仍要靠家长以身作则、学生学会自我管理。",
+   "en": "Yet schools control only school hours; screen time after school depends on parents setting an example and students learning to manage themselves."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "规定能减少分心，让学生多与同学互动，培养健康习惯。",
+    "en": "The rule cuts distraction, encourages peer interaction and builds healthy habits."
+   }
+  ],
+  "against": [
+   {
+    "zh": "规定只能管在校时间，真正的关键在于培养学生的自律和家长的配合。",
+    "en": "It covers school hours only; the real key is students' self-discipline and parents' support."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "屏幕时间",
+   "en": "screen time"
+  },
+  {
+   "zh": "自律",
+   "en": "self-discipline"
+  },
+  {
+   "zh": "沉迷",
+   "en": "to be addicted to"
+  },
+  {
+   "zh": "以身作则",
+   "en": "to lead by example"
+  },
+  {
+   "zh": "网络健康",
+   "en": "cyber wellness"
+  },
+  {
+   "zh": "面对面交流",
+   "en": "face-to-face interaction"
+  }
+ ],
+ "useFor": {
+  "zh": "条规与教育、青少年与科技、自律、学校与家庭的角色。",
+  "en": "Rules versus education, youth and technology, self-discipline, schools and families."
+ },
+ "careful": {
+  "zh": "规定针对中学；教育部的公告没有提到初级学院，不要扩大范围。",
+  "en": "The rule applies to secondary schools; MOE's release does not mention JCs."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Education",
+   "title": "MOE to introduce enhanced measures to promote healthier screen use in students",
+   "date": "2025-11-30",
+   "url": "https://www.moe.gov.sg/news/press-releases/20251130-moe-to-introduce-enhanced-measures-to-promote-healthier-screen-use-in-students",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

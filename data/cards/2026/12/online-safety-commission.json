@@ -1,0 +1,139 @@
+{
+ "id": "online-safety-commission",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "scope": "sg",
+ "themes": [
+  "tech",
+  "governance",
+  "youth"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "网络安全委员会成立，为网络伤害受害者提供援助",
+  "en": "An Online Safety Commission to help victims of online harms"
+ },
+ "background": {
+  "zh": "网络骚扰、泄露个人资料等伤害日益常见，受害者往往求助无门。国会在 2025 年 11 月通过新法令，并设立专门机构协助受害者。",
+  "en": "Online harassment, doxxing and similar harms are increasingly common, and victims often struggle to get help. Parliament passed a new law in November 2025 and set up a dedicated agency."
+ },
+ "facts": [
+  {
+   "zh": "《网络安全（救济与问责）法令》于 2025 年 11 月 5 日通过，网络安全委员会于 2026 年 6 月 29 日开始运作。",
+   "en": "The Online Safety (Relief and Accountability) Act was passed on 5 November 2025, and the Online Safety Commission began operating on 29 June 2026.",
+   "mark": [
+    "2026 年 6 月 29 日"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "第一阶段处理 13 类网络伤害中的 5 类：私密图像滥用、儿童图像虐待、起底、网络骚扰和网络跟踪。",
+   "en": "The first phase covers five of 13 categories of online harm: intimate image abuse, image-based child abuse, doxxing, online harassment and online stalking.",
+   "mark": [
+    "13 类",
+    "5 类"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "专员可下令删除内容或限制施害者的账户，指示对象包括发布者、群组管理员和网络平台。",
+   "en": "The Commissioner can order content taken down or a perpetrator's account restricted, directing posters, group administrators and platforms.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "受害者也可向法院起诉，要求赔偿或禁令。",
+   "en": "Victims can also sue for damages and injunctions.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新加坡网络安全委员会于 2026 年 6 月开始运作，可以下令删除伤害他人的内容，首阶段处理起底、网络骚扰等五类伤害。",
+   "en": "Singapore's Online Safety Commission began work in June 2026 and can order harmful content removed, starting with five harms such as doxxing and harassment."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明网络空间并非法外之地，言论自由不等于可以随意伤害他人；有了明确的问责机制，网民才会对自己的言行更加负责。",
+   "en": "The internet is not lawless and free speech is no licence to hurt; clear accountability makes users more responsible for what they say.",
+   "claim": "网络空间并非法外之地"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，删除内容往往是在伤害发生之后；要减少网络欺凌，更根本的还是从小培养同理心和网络素养。",
+   "en": "But takedowns come after the harm is done; cutting cyberbullying at its root needs empathy and digital literacy taught from young."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "专门机构让受害者更快获得援助，也让施害者和平台承担责任。",
+    "en": "A dedicated agency gets victims help faster and holds perpetrators and platforms to account."
+   }
+  ],
+  "against": [
+   {
+    "zh": "执法只能事后补救，预防网络伤害还需要教育和个人修养。",
+    "en": "Enforcement only repairs after the fact; prevention needs education and personal character."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "网络伤害",
+   "en": "online harms"
+  },
+  {
+   "zh": "网络骚扰",
+   "en": "online harassment"
+  },
+  {
+   "zh": "起底",
+   "en": "doxxing"
+  },
+  {
+   "zh": "问责",
+   "en": "accountability"
+  },
+  {
+   "zh": "受害者",
+   "en": "victim"
+  },
+  {
+   "zh": "网络素养",
+   "en": "digital literacy"
+  }
+ ],
+ "useFor": {
+  "zh": "网络安全、科技的利与弊、言论自由与责任、条规与教育。",
+  "en": "Online safety, pros and cons of technology, free speech and responsibility, rules versus education."
+ },
+ "careful": {
+  "zh": "委员会分阶段处理网络伤害，目前只涵盖五类，不是所有网络问题都能处理。",
+  "en": "The Commission is phased in and currently covers five harms only."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Law",
+   "title": "Online Safety Commission and Online Safety (Relief and Accountability) Act 2025 to start on 29 June 2026",
+   "date": "2026-05-14",
+   "url": "https://www.mlaw.gov.sg/online-safety-commission-and-online-safety-relief-and-accountability-act-2025-to-start-on-29-june-2026/",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

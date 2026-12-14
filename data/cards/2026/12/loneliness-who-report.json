@@ -1,0 +1,141 @@
+{
+ "id": "loneliness-who-report",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "intl",
+ "themes": [
+  "youth",
+  "global",
+  "family"
+ ],
+ "use": [
+  "Q1"
+ ],
+ "title": {
+  "zh": "世卫：全球每六人就有一人感到孤独",
+  "en": "WHO: one in six people worldwide feels lonely"
+ },
+ "background": {
+  "zh": "世界卫生组织的社会联系委员会在 2025 年 6 月发表第一份全球报告，指出孤独和社会孤立已成为不容忽视的公共卫生问题。",
+  "en": "In June 2025, the WHO Commission on Social Connection published its first global report, finding that loneliness and social isolation are a public health problem that can no longer be ignored."
+ },
+ "facts": [
+  {
+   "zh": "全球约 15.8% 的人，即大约每六人中有一人，表示感到孤独。",
+   "en": "About 15.8% of people worldwide, roughly one in six, report feeling lonely.",
+   "mark": [
+    "15.8%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "青少年和年轻人感到孤独的比例最高，达 21%；年纪越大，比例大致越低。",
+   "en": "Young people, especially adolescents, report the highest rate at 21%; rates generally fall with age.",
+   "mark": [
+    "21%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "低收入国家有 24.3% 的人感到孤独，高收入国家则是 11%。",
+   "en": "24.3% of people in low-income countries feel lonely, against 11% in high-income countries.",
+   "mark": [
+    "24.3%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "孤独估计每年导致约 87 万 1000 人死亡。",
+   "en": "Loneliness is estimated to cause about 871,000 deaths a year.",
+   "mark": [
+    "87 万 1000 人"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "世界卫生组织 2025 年的报告指出，全球约每六人就有一人感到孤独，而年轻人的比例最高，达 21%。",
+   "en": "A 2025 WHO report found about one in six people feel lonely, with the highest rate, 21%, among young people."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明网络让联系变得方便，却未必让人更亲近；真正的人际关系，还是需要面对面的陪伴和用心的交流。",
+   "en": "Being online makes contact easy but does not bring people closer; real relationships still need time together and genuine conversation.",
+   "claim": "网络让联系变得方便，却未必让人更亲近"
+  },
+  {
+   "kind": "counter",
+   "zh": "不过，孤独的原因复杂，把问题全归咎于科技并不公平；对一些身处异乡或行动不便的人来说，网络反而是重要的联系渠道。",
+   "en": "Still, loneliness has many causes and blaming technology alone is unfair; for people far from home or with limited mobility, the internet is a lifeline."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "孤独已成为公共卫生问题，社会应重视人际联系，尤其是年轻人。",
+    "en": "Loneliness is a public health issue, and society must value connection, especially for the young."
+   }
+  ],
+  "against": [
+   {
+    "zh": "孤独的成因多样，科技既可能加剧孤独，也可以成为联系的桥梁。",
+    "en": "Causes vary; technology can deepen loneliness or bridge it."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "孤独",
+   "en": "loneliness"
+  },
+  {
+   "zh": "社会孤立",
+   "en": "social isolation"
+  },
+  {
+   "zh": "人际关系",
+   "en": "relationships"
+  },
+  {
+   "zh": "公共卫生",
+   "en": "public health"
+  },
+  {
+   "zh": "陪伴",
+   "en": "companionship"
+  },
+  {
+   "zh": "疏离",
+   "en": "estrangement, alienation"
+  }
+ ],
+ "useFor": {
+  "zh": "人际关系、科技与社交、青少年心理健康、家庭。",
+  "en": "Relationships, technology and social life, youth well-being, family."
+ },
+ "careful": {
+  "zh": "这是全球数据，不能直接当作新加坡的情况。",
+  "en": "These are global figures, not Singapore's."
+ },
+ "sources": [
+  {
+   "publisher": "World Health Organization",
+   "title": "Social connection (questions and answers)",
+   "date": "2025-06-30",
+   "url": "https://www.who.int/news-room/questions-and-answers/item/social-connection",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

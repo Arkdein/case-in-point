@@ -1,0 +1,147 @@
+{
+ "id": "full-subject-based-banding",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2024,
+ "scope": "sg",
+ "themes": [
+  "youth",
+  "cohesion"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "全面科目编班取代分流制度",
+  "en": "Full Subject-Based Banding replaces streaming"
+ },
+ "background": {
+  "zh": "新加坡中学多年来把学生分为快捷、普通（学术）和普通（工艺）源流。从 2024 年起，教育部以全面科目编班取代源流，让学生按各科的强弱选择不同程度。",
+  "en": "For decades, secondary students were split into Express, Normal (Academic) and Normal (Technical) streams. From 2024, MOE replaced streams with Full Subject-Based Banding, letting students take each subject at the level that suits them."
+ },
+ "facts": [
+  {
+   "zh": "从 2024 年中一学生开始，快捷、普通（学术）和普通（工艺）源流被取消。",
+   "en": "From the 2024 Secondary 1 cohort, the Express, Normal (Academic) and Normal (Technical) streams were removed.",
+   "mark": [
+    "2024 年"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "学生按小六会考成绩分为三个派位组别，组别只用于升中派位和决定中一开始时的科目程度。",
+   "en": "Students enter secondary school through three Posting Groups based on PSLE scores, used only for admission and to set starting subject levels.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "学生约三分之一的课时在混合班级上课，美术、品格与公民教育、体育等科目一起学习。",
+   "en": "About one-third of curriculum time is spent in mixed form classes, taking subjects such as art, CCE and PE together.",
+   "mark": [
+    "三分之一"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "分流制度当年是为了减少辍学而推行：上世纪 70 年代，每届约有三分之一学生辍学，如今已不到 1%。",
+   "en": "Streaming was introduced to cut dropouts, about a third of each cohort in the 1970s and under 1% today.",
+   "mark": [
+    "不到 1%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "教育部指出，源流可能给学生贴上标签，而且对各科强弱不一的学生来说过于笼统。",
+   "en": "MOE said streams could stigmatise students and were too blunt for those with uneven strengths across subjects.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新加坡从 2024 年起取消中学分流，改行全面科目编班，学生约三分之一的课时与不同背景的同学在混合班级上课。",
+   "en": "From 2024, Singapore ended streaming for Full Subject-Based Banding, with about a third of lessons in mixed classes."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明教育的目标不是给学生贴标签，而是让每个人按自己的强项发展；同时，与不同背景的同学共处，也能培养互相尊重的品格。",
+   "en": "Education should not label students but let each grow by their strengths; mixing with peers of different backgrounds also builds mutual respect.",
+   "claim": "教育的目标不是给学生贴标签"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，制度改了，观念未必跟着改；如果家长和社会仍以成绩高低论英雄，标签只会换个形式存在。",
+   "en": "But changing the system does not change mindsets; if parents and society still judge by grades, labels just take a new form."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "取消分流减少标签效应，让学生按各科强弱灵活学习。",
+    "en": "Ending streams reduces stigma and lets students learn flexibly by subject."
+   }
+  ],
+  "against": [
+   {
+    "zh": "制度改变需要观念配合，否则比较和压力依然存在。",
+    "en": "Reform needs a change in mindsets, or comparison and pressure remain."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "分流",
+   "en": "streaming"
+  },
+  {
+   "zh": "标签",
+   "en": "label"
+  },
+  {
+   "zh": "因材施教",
+   "en": "to teach according to ability"
+  },
+  {
+   "zh": "多元发展",
+   "en": "diverse development"
+  },
+  {
+   "zh": "混合班级",
+   "en": "mixed form class"
+  },
+  {
+   "zh": "以成绩论英雄",
+   "en": "to judge people by grades"
+  }
+ ],
+ "useFor": {
+  "zh": "教育制度、成功的定义、学生压力、包容与尊重。",
+  "en": "Education, definitions of success, student stress, inclusion and respect."
+ },
+ "careful": {
+  "zh": "直通车课程学校等少数学校不实行这项制度。",
+  "en": "A few schools, such as Integrated Programme schools, do not run Full SBB."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Education",
+   "title": "What you need to know about Full Subject-Based Banding",
+   "date": "2026-12-14",
+   "url": "https://www.moe.gov.sg/news/edtalks/what-you-need-to-know-about-full-sbb",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

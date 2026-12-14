@@ -1,0 +1,147 @@
+{
+ "id": "forced-displacement-2025",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "intl",
+ "themes": [
+  "global"
+ ],
+ "use": [
+  "Q1"
+ ],
+ "title": {
+  "zh": "全球被迫流离失所人数十年来首次下降",
+  "en": "Forced displacement falls for the first time in a decade"
+ },
+ "background": {
+  "zh": "联合国难民署每年发表《全球趋势》报告，统计因战争、迫害和暴力而被迫离开家园的人数。2026 年 6 月的报告显示，人数十年来首次下降，但问题依然严峻。",
+  "en": "UNHCR's annual Global Trends report counts people forced from their homes by war, persecution and violence. Its June 2026 report showed the first fall in a decade, though the problem remains grave."
+ },
+ "facts": [
+  {
+   "zh": "2025 年底，全球有 1 亿 1780 万人被迫流离失所，低于 2024 年的 1 亿 2320 万人。",
+   "en": "At the end of 2025, 117.8 million people were forcibly displaced, down from 123.2 million in 2024.",
+   "mark": [
+    "1 亿 1780 万人"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "这是十年来全球被迫流离失所人数首次下降。",
+   "en": "This was the first fall in global forced displacement in ten years.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2025 年全球约每 70 人中就有一人被迫流离失所。",
+   "en": "About one in 70 people worldwide was forcibly displaced in 2025.",
+   "mark": [
+    "70 人"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "被迫流离失所者中有 39% 是儿童，而儿童只占世界人口的 29%。",
+   "en": "39% of the forcibly displaced are children, though children make up 29% of the world's population.",
+   "mark": [
+    "39%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "七成难民流亡在外已经五年或以上。",
+   "en": "70% of refugees had been in exile for five years or more.",
+   "mark": [
+    "七成"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "联合国难民署的报告显示，2025 年底全球仍有 1 亿 1780 万人被迫流离失所，约每 70 人中就有一人。",
+   "en": "UNHCR reported 117.8 million people forcibly displaced at the end of 2025, about one in every 70."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明在全球化的时代，远方的战乱并不遥远；一个负责任的世界公民，应当关心他人的苦难，并支持国际社会伸出援手。",
+   "en": "In a globalised world distant wars are not far away; a responsible global citizen cares about others' suffering and supports international help.",
+   "claim": "远方的战乱并不遥远"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，人数下降并不全是好消息：报告指出，许多人是在困难的条件下被迫返乡，回去后的生活仍然艰苦。",
+   "en": "Yet the fall is not all good news: many returns happened under hard conditions, and life back home remains difficult."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "流离失所问题规模庞大，国际社会有责任提供援助与保护。",
+    "en": "The scale is vast, and the world has a duty to aid and protect."
+   }
+  ],
+  "against": [
+   {
+    "zh": "援助只能治标，结束冲突、建立和平才是根本。",
+    "en": "Aid treats symptoms; ending conflict and building peace is the cure."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "流离失所",
+   "en": "displaced"
+  },
+  {
+   "zh": "难民",
+   "en": "refugee"
+  },
+  {
+   "zh": "人道援助",
+   "en": "humanitarian aid"
+  },
+  {
+   "zh": "迫害",
+   "en": "persecution"
+  },
+  {
+   "zh": "世界公民",
+   "en": "global citizen"
+  },
+  {
+   "zh": "背井离乡",
+   "en": "to leave one's home"
+  }
+ ],
+ "useFor": {
+  "zh": "全球议题、战争与和平、同理心、国际合作。",
+  "en": "Global issues, war and peace, empathy, international cooperation."
+ },
+ "careful": {
+  "zh": "“被迫流离失所者”包括难民、寻求庇护者和国内流离失所者，不等于难民人数。",
+  "en": "'Forcibly displaced' includes refugees, asylum-seekers and internally displaced people; it is not the refugee count."
+ },
+ "sources": [
+  {
+   "publisher": "UNHCR",
+   "title": "10 things to know about the Global Trends",
+   "date": "2026-08-19",
+   "url": "https://www.unhcr.org/nordic-and-baltic/node/997",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

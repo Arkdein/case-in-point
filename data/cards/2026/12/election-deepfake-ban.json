@@ -1,0 +1,152 @@
+{
+ "id": "election-deepfake-ban",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2024,
+ "scope": "sg",
+ "themes": [
+  "tech",
+  "governance"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "选举期间禁止发布候选人的深度伪造内容",
+  "en": "Deepfakes of candidates banned during elections"
+ },
+ "background": {
+  "zh": "生成式人工智能让伪造影音变得容易，可能在选举时误导选民。国会在 2024 年 10 月通过法案，在选举期间禁止发布伪造候选人言行的网上内容。",
+  "en": "Generative AI makes fake audio and video easy to produce and could mislead voters. In October 2024 Parliament passed a bill banning online content that fakes what candidates say or do during elections."
+ },
+ "facts": [
+  {
+   "zh": "从选举令状发出到投票结束，禁止发布逼真地显示候选人说了或做了他没说过、没做过的事的网上选举广告。",
+   "en": "From the issue of the Writ to the close of polling, online election advertising that realistically shows a candidate saying or doing something they did not is banned.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "禁令涵盖以人工智能或修图、配音、剪接等非人工智能方式制作的内容。",
+   "en": "The ban covers content made with AI or with non-AI techniques such as photo-editing, dubbing and splicing.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "被歪曲的候选人可要求选举官审查相关内容，选举官可指示发布者、社交媒体和网络服务商撤下内容。",
+   "en": "Misrepresented candidates can ask the Returning Officer to review content, and the Officer can direct publishers, social media services and internet providers to take it down.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "法案获得国会议员一致支持；讽刺作品和不误导候选人真实言行的内容不受禁止。",
+   "en": "The bill had Parliament's unanimous support; satire and content that does not mislead about a candidate's real words or actions are not banned.",
+   "mark": [
+    "一致支持"
+   ],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "不遵守纠正指示最高可被罚款 100 万元。",
+   "en": "Failing to comply with a corrective direction can draw a fine of up to $1 million.",
+   "mark": [
+    "100 万元"
+   ],
+   "source": [
+    1
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新加坡在 2024 年立法，在选举期间禁止发布伪造候选人言行的深度伪造内容，违者可被下令撤下。",
+   "en": "Since 2024, Singapore law has banned deepfakes of candidates during elections, with takedown orders for offenders."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明科技越先进，越需要规则来守护真相；选民只有在真实的信息基础上，才能作出负责任的选择。",
+   "en": "The more advanced technology gets, the more rules are needed to protect the truth; voters can only choose responsibly on the basis of real information.",
+   "claim": "科技越先进，越需要规则来守护真相"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，法律只在选举期间适用，平时的深度伪造和网络谣言，仍要靠每个人提高媒体素养，学会求证。",
+   "en": "But the law applies only during elections; at other times, deepfakes and rumours must be met by everyone's media literacy and habit of checking."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "禁令保护选举的公正，防止人工智能被用来误导选民。",
+    "en": "The ban protects fair elections from AI-driven deception."
+   }
+  ],
+  "against": [
+   {
+    "zh": "法律范围有限，提高公众辨别真伪的能力同样重要。",
+    "en": "The law's reach is limited; public skill in spotting fakes matters as much."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "深度伪造",
+   "en": "deepfake"
+  },
+  {
+   "zh": "生成式人工智能",
+   "en": "generative AI"
+  },
+  {
+   "zh": "误导",
+   "en": "to mislead"
+  },
+  {
+   "zh": "媒体素养",
+   "en": "media literacy"
+  },
+  {
+   "zh": "求证",
+   "en": "to verify"
+  },
+  {
+   "zh": "公正",
+   "en": "fairness, integrity"
+  }
+ ],
+ "useFor": {
+  "zh": "科技的利与弊、网络谣言、条规与教育、媒体素养。",
+  "en": "Pros and cons of technology, online falsehoods, rules versus education, media literacy."
+ },
+ "careful": {
+  "zh": "禁令只适用于选举期间，而且只针对候选人。",
+  "en": "The ban applies only during elections and only to content about candidates."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Digital Development and Information",
+   "title": "New legal measures to uphold integrity of online advertising during elections",
+   "date": "2024-09-09",
+   "url": "https://www.mddi.gov.sg/newsroom/new-legal-measures-uphold-integrity-online-advertising-elections/",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "Ministry of Digital Development and Information",
+   "title": "Closing speech by Minister Josephine Teo at the second reading of the ELIONA Bill",
+   "date": "2024-10-15",
+   "url": "https://www.mddi.gov.sg/newsroom/closing-speech-by-minister-josephine-teo-at-the-second-reading-of-the-eliona-bill/",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

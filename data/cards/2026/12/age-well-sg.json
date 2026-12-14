@@ -1,0 +1,141 @@
+{
+ "id": "age-well-sg",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2024,
+ "scope": "sg",
+ "themes": [
+  "family",
+  "cohesion"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "乐龄健康SG：让年长者在社区里活跃老去",
+  "en": "Age Well SG: helping seniors age actively in their communities"
+ },
+ "background": {
+  "zh": "随着人口老化，政府在 2023 年 11 月推出乐龄健康SG，通过活跃乐龄中心、住屋和交通改善等措施，让年长者在熟悉的社区里安享晚年。",
+  "en": "With the population ageing, the government launched Age Well SG in November 2023, using active ageing centres, housing and transport changes to help seniors live well in familiar neighbourhoods."
+ },
+ "facts": [
+  {
+   "zh": "政府在 2024 年财政预算案中为乐龄健康SG 拨出 35 亿元，在未来十年推行。",
+   "en": "Budget 2024 set aside $3.5 billion for Age Well SG over the next decade.",
+   "mark": [
+    "35 亿元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "截至 2024 年 10 月，全国有 214 个活跃乐龄中心，过去一年增加了 60 个，目标是 2025 年达到 220 个。",
+   "en": "As of October 2024 there were 214 active ageing centres, 60 more than a year earlier, with a target of 220 by 2025.",
+   "mark": [
+    "214 个"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "参与活跃乐龄中心活动的年长者，从 2021 财年的约 1 万 7000 人增至 2023 财年的近 8 万人。",
+   "en": "Seniors taking part in centre activities rose from about 17,000 in FY2021 to close to 80,000 in FY2023.",
+   "mark": [
+    "近 8 万人"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "自 2022 年以来，乐龄大使通过上门探访接触了超过 48 万名年长者。",
+   "en": "Since 2022, Silver Generation Ambassadors have reached over 480,000 seniors through home visits.",
+   "mark": [
+    "48 万"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "卫生部的数据显示，参与活跃乐龄中心活动的年长者，从 2021 财年的约 1 万 7000 人增至 2023 财年的近 8 万人。",
+   "en": "MOH figures show seniors joining active ageing centre activities rose from about 17,000 in FY2021 to nearly 80,000 in FY2023."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明只要在家门口提供合适的机会，年长者很愿意走出家门、结交朋友；保持社交和活力，正是安享晚年的关键。",
+   "en": "Given chances close to home, seniors readily go out and make friends, and staying social and active is key to ageing well.",
+   "claim": "保持社交和活力，正是安享晚年的关键"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，社区设施再多，也不能代替家人的陪伴；照顾年长者的责任，不能完全交给政府和社区。",
+   "en": "Yet no amount of facilities replaces family; caring for elders cannot be left entirely to the state and community."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "社区支援让年长者保持活跃、减少孤独，也减轻家庭的照顾压力。",
+    "en": "Community support keeps seniors active and less lonely, and eases families' caregiving load."
+   }
+  ],
+  "against": [
+   {
+    "zh": "政府和社区的支援只是辅助，家人的关怀仍然不可取代。",
+    "en": "State and community help is a supplement; family care remains irreplaceable."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "活跃乐龄",
+   "en": "active ageing"
+  },
+  {
+   "zh": "乐龄中心",
+   "en": "active ageing centre"
+  },
+  {
+   "zh": "社交孤立",
+   "en": "social isolation"
+  },
+  {
+   "zh": "居家养老",
+   "en": "ageing in place"
+  },
+  {
+   "zh": "陪伴",
+   "en": "companionship"
+  },
+  {
+   "zh": "敬老",
+   "en": "respecting the elderly"
+  }
+ ],
+ "useFor": {
+  "zh": "乐龄生活、社区凝聚力、照顾父母、政府与家庭的角色。",
+  "en": "Ageing well, community bonds, caring for parents, roles of government and family."
+ },
+ "careful": {
+  "zh": "数字截至 2024 年 10 月，之后中心数目已有增加；引用时写明时间。",
+  "en": "Figures are as of October 2024; the number of centres has grown since."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Health",
+   "title": "Good progress in the implementation of Age Well SG",
+   "date": "2024-10-12",
+   "url": "https://www.moh.gov.sg/newsroom/good-progress-in-the-implementation-of-age-well-sg/",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

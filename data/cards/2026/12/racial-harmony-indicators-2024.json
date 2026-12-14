@@ -1,0 +1,135 @@
+{
+ "id": "racial-harmony-indicators-2024",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2024,
+ "scope": "sg",
+ "themes": [
+  "cohesion"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "调查：认为种族宗教和谐程度高的国人增加",
+  "en": "Survey: more Singaporeans rate racial and religious harmony as high"
+ },
+ "background": {
+  "zh": "政策研究所与种族和谐资源中心合作，定期调查国人对种族与宗教和谐的看法。2025 年 2 月公布的 2024 年调查，与 2018 年和 2013 年的数据作比较。",
+  "en": "The Institute of Policy Studies and OnePeople.sg regularly survey views on racial and religious harmony. The 2024 results, released in February 2025, compare with 2018 and 2013."
+ },
+ "facts": [
+  {
+   "zh": "2024 年有 65.4% 的国人认为种族与宗教和谐程度高或非常高，高于 2018 年的 57.1%。",
+   "en": "In 2024, 65.4% rated racial and religious harmony as high or very high, up from 57.1% in 2018.",
+   "mark": [
+    "65.4%",
+    "57.1%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "与 2018 年相比，不同种族之间的信任和接纳有所提升，更多人重视多元。",
+   "en": "Trust and acceptance have improved since 2018, with more people valuing diversity.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "工作场所的歧视比 2018 年减少。",
+   "en": "Workplace discrimination has fallen since 2018.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "但刻板印象、排斥以及人际关系上的差距依然存在，少数族群的感受尤其明显。",
+   "en": "But stereotyping, exclusion and gaps in personal relationships remain, especially for minorities.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "政策研究所的调查显示，2024 年有 65.4% 的国人认为种族与宗教和谐程度高或非常高，比 2018 年的 57.1% 明显上升。",
+   "en": "An IPS survey found 65.4% rated racial and religious harmony high or very high in 2024, up clearly from 57.1% in 2018."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明多年来推动多元种族的努力确实见效；但和谐不是一劳永逸的成果，需要每一代人用心维护。",
+   "en": "Years of work on multiracialism are paying off, but harmony is never won for good and each generation must tend it.",
+   "claim": "和谐不是一劳永逸的成果"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，调查也发现刻板印象和排斥仍然存在，少数族群感受更深；表面的和谐，不等于真正的相互理解。",
+   "en": "Yet stereotyping and exclusion persist, felt more by minorities; surface harmony is not real mutual understanding."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "国人对种族和谐的评价上升，信任和接纳都有进步。",
+    "en": "Views of harmony are rising, with more trust and acceptance."
+   }
+  ],
+  "against": [
+   {
+    "zh": "刻板印象和排斥仍在，少数族群的经历提醒我们不能自满。",
+    "en": "Stereotyping and exclusion remain, and minorities' experiences warn against complacency."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "刻板印象",
+   "en": "stereotype"
+  },
+  {
+   "zh": "排斥",
+   "en": "exclusion"
+  },
+  {
+   "zh": "多元种族",
+   "en": "multiracialism"
+  },
+  {
+   "zh": "相互理解",
+   "en": "mutual understanding"
+  },
+  {
+   "zh": "一劳永逸",
+   "en": "solved once and for all"
+  },
+  {
+   "zh": "少数族群",
+   "en": "minority groups"
+  }
+ ],
+ "useFor": {
+  "zh": "种族和谐、社会凝聚力、多元文化、偏见与包容。",
+  "en": "Racial harmony, social cohesion, multiculturalism, prejudice and inclusion."
+ },
+ "careful": {
+  "zh": "这是认知调查，反映的是看法，不是客观测量；讨论时避免对任何族群下结论。",
+  "en": "This measures perceptions, not objective outcomes; avoid conclusions about any community."
+ },
+ "sources": [
+  {
+   "publisher": "Institute of Policy Studies, NUS",
+   "title": "IPS Update, February 2025",
+   "date": "2025-02-14",
+   "url": "https://lkyspp.nus.edu.sg/news-events/news/details/ips-update-issue-february-2025",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

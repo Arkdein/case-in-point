@@ -1,0 +1,142 @@
+{
+ "id": "lower-wage-workers",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "sg",
+ "themes": [
+  "work",
+  "cohesion"
+ ],
+ "use": [
+  "Q4",
+  "Q1"
+ ],
+ "title": {
+  "zh": "低薪员工收入增长快过中位数",
+  "en": "Lower-wage workers' incomes grow faster than the median"
+ },
+ "background": {
+  "zh": "为了缩小收入差距，新加坡通过渐进式薪金模式、本地员工合格薪金和就业入息补助等措施，帮助低薪员工提高收入。",
+  "en": "To narrow the income gap, Singapore uses the Progressive Wage Model, the Local Qualifying Salary and Workfare to lift the pay of lower-wage workers."
+ },
+ "facts": [
+  {
+   "zh": "2021 至 2025 年，处于第 20 百分位的员工实际收入累计增长 10.1%，高于中位数员工的 7.4%。",
+   "en": "From 2021 to 2025, real income at the 20th percentile rose 10.1% cumulatively, outpacing 7.4% at the median.",
+   "mark": [
+    "10.1%",
+    "7.4%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "渐进式薪金模式的“薪金阶梯”已涵盖九个行业和职业，约 15 万名低薪员工受惠，是 2020 年的五倍多。",
+   "en": "Progressive Wage ladders now cover nine sectors and occupations, benefiting about 150,000 lower-wage workers, more than five times the 2020 number.",
+   "mark": [
+    "15 万"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "就业入息补助计划自 2007 年以来已帮助超过 110 万名员工，发放总额达 127 亿元。",
+   "en": "Since 2007, Workfare has supported over 1.1 million workers with $12.7 billion in payments.",
+   "mark": [
+    "127 亿元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "本地员工合格薪金从 2026 年 7 月 1 日起，由 1600 元提高到 1800 元。",
+   "en": "The Local Qualifying Salary rises from $1,600 to $1,800 on 1 July 2026.",
+   "mark": [
+    "1800 元"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "人力部的数据显示，2021 至 2025 年，低薪员工的实际收入累计增长 10.1%，高于中位数员工的 7.4%。",
+   "en": "MOM data show real incomes of lower-wage workers rose 10.1% from 2021 to 2025, ahead of the median's 7.4%."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明经济增长的成果可以、也应该惠及每一个人；让辛勤工作的低薪员工获得应有的回报，正是一个公平、有温度的社会该有的样子。",
+   "en": "The fruits of growth can and should reach everyone; fair reward for hard-working lower-wage workers is what a fair and caring society looks like.",
+   "claim": "经济增长的成果可以、也应该惠及每一个人"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，增长率高不等于差距已经消失；低薪员工的起点低，生活成本的压力依然沉重。",
+   "en": "Still, faster growth does not mean the gap is gone; lower-wage workers start from a low base and still feel cost-of-living pressure."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "政策有效提高低薪员工收入，缩小了与中位数的差距。",
+    "en": "Policy is lifting lower-wage incomes and narrowing the gap with the median."
+   }
+  ],
+  "against": [
+   {
+    "zh": "收入起点低，生活成本上升，差距问题仍需长期努力。",
+    "en": "From a low base and with rising costs, the gap needs long-term work."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "低薪员工",
+   "en": "lower-wage worker"
+  },
+  {
+   "zh": "收入差距",
+   "en": "income gap"
+  },
+  {
+   "zh": "实际收入",
+   "en": "real income"
+  },
+  {
+   "zh": "中位数",
+   "en": "median"
+  },
+  {
+   "zh": "渐进式薪金模式",
+   "en": "Progressive Wage Model"
+  },
+  {
+   "zh": "社会流动",
+   "en": "social mobility"
+  }
+ ],
+ "useFor": {
+  "zh": "公平与包容、工作的尊严、贫富差距、政府角色。",
+  "en": "Fairness and inclusion, dignity of work, inequality, the government's role."
+ },
+ "careful": {
+  "zh": "10.1% 是扣除通胀后的累计增长，不是每年的增长。",
+  "en": "10.1% is cumulative real growth over five years, not per year."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Manpower",
+   "title": "Speech by Minister of State Dinesh Vasu Dash at the Committee of Supply 2026",
+   "date": "2026-03-03",
+   "url": "https://www.mom.gov.sg/newsroom/speeches/2026/0303-mos-speech-for-cos-2026",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

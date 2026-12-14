@@ -1,0 +1,129 @@
+{
+ "id": "one-million-trees",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "scope": "sg",
+ "themes": [
+  "environment",
+  "cohesion"
+ ],
+ "use": [
+  "Q4",
+  "Q1"
+ ],
+ "title": {
+  "zh": "百万棵树运动：已种下超过 85 万棵树",
+  "en": "OneMillionTrees: more than 855,000 trees planted"
+ },
+ "background": {
+  "zh": "国家公园局在 2020 年发起百万棵树运动，号召公众在 2020 至 2030 年间一起多种一百万棵树，这是“大自然里的城市”愿景和新加坡绿色发展蓝图的一部分。",
+  "en": "NParks launched the OneMillionTrees movement in 2020, inviting the public to help plant a million more trees between 2020 and 2030, as part of its City in Nature vision and the Singapore Green Plan 2030."
+ },
+ "facts": [
+  {
+   "zh": "根据国家公园局 2025/2026 年度报告，百万棵树运动已种下超过 85 万 5000 棵树。",
+   "en": "According to NParks' 2025/2026 annual report, more than 855,000 trees have been planted under the movement.",
+   "mark": [
+    "85 万 5000 棵"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "种树工作继续集中在工业区，以缓解城市热岛效应。",
+   "en": "Planting continues to focus on industrial estates to ease the urban heat island effect.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "当年新增 20 公里自然走廊，总长达到 260 公里；公园连道网络增至 424 公里。",
+   "en": "20 km of new Nature Ways were added, bringing the total to 260 km; the park connector network reached 424 km.",
+   "mark": [
+    "424 公里"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "国家公园局的年度报告显示，百万棵树运动已种下超过 85 万棵树，并集中在工业区以缓解城市热岛效应。",
+   "en": "NParks reports more than 855,000 trees planted under OneMillionTrees, focused on industrial estates to ease urban heat."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明绿化不只是政府的工作，也可以是全民参与的行动；当居民亲手种下一棵树，他们对环境和社区的归属感也随之加深。",
+   "en": "Greening can be everyone's work, not just the government's; planting a tree with your own hands deepens your bond with the environment and community.",
+   "claim": "绿化不只是政府的工作，也可以是全民参与的行动"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，种树的数量并不等于绿化的全部；如果发展过程中砍掉的是成熟的森林，新种的树苗需要很多年才能弥补。",
+   "en": "But tree counts are not the whole story; if development clears mature forest, saplings take many years to make up for it."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "全民种树能改善环境、缓解高温，也凝聚社区。",
+    "en": "Community tree-planting improves the environment, cools the city and brings people together."
+   }
+  ],
+  "against": [
+   {
+    "zh": "种树数量不能完全反映生态保护，开发与保育之间仍需平衡。",
+    "en": "Tree counts do not capture conservation fully; development and nature must still be balanced."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "绿化",
+   "en": "greening"
+  },
+  {
+   "zh": "城市热岛效应",
+   "en": "urban heat island effect"
+  },
+  {
+   "zh": "生物多样性",
+   "en": "biodiversity"
+  },
+  {
+   "zh": "全民参与",
+   "en": "whole-of-society participation"
+  },
+  {
+   "zh": "保育",
+   "en": "conservation"
+  },
+  {
+   "zh": "归属感",
+   "en": "sense of belonging"
+  }
+ ],
+ "useFor": {
+  "zh": "环保、社区参与、城市规划、开发与保育的平衡。",
+  "en": "The environment, community action, urban planning, development versus conservation."
+ },
+ "careful": {
+  "zh": "85 万多棵是该年度报告期内的数字，最新数目可能更高。",
+  "en": "The 855,000 figure is from the report year; the current count may be higher."
+ },
+ "sources": [
+  {
+   "publisher": "National Parks Board",
+   "title": "Chairman's message, Annual and Sustainability Report 2025/2026",
+   "date": "2026-12-14",
+   "url": "https://www.nparks.gov.sg/portals/annualreport/chairmans-message",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

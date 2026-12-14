@@ -1,6 +1,45 @@
 [
  {
   "date": "2026-12-14",
+  "run": "starter-2",
+  "summary_zh": "第二、三批常备论据卡：18 张。",
+  "summary_en": "Second and third batches of evergreen starter cards: 18 cards.",
+  "added": [
+   "fertility-rate-2025",
+   "workplace-fairness-act",
+   "smartphone-rules-secondary-schools",
+   "online-safety-commission",
+   "carrier-bag-charge",
+   "food-resilience-2035",
+   "age-well-sg",
+   "global-temperature-2025",
+   "platform-workers-act",
+   "loneliness-who-report",
+   "forced-displacement-2025",
+   "full-subject-based-banding",
+   "reading-habits-2024",
+   "racial-harmony-indicators-2024",
+   "one-million-trees",
+   "ai-use-at-work-2026",
+   "election-deepfake-ban",
+   "lower-wage-workers"
+  ],
+  "updated": [],
+  "retired": [],
+  "skipped": [],
+  "notes": [
+   {
+    "zh": "以下中文名称为自译，尚待核对：《工作场所公平法》、《网络安全（救济与问责）法令》、网络安全委员会、乐龄健康SG、全面科目编班、百万棵树运动、自然走廊。",
+    "en": "Chinese names still to be checked against official usage: Workplace Fairness Act, Online Safety (Relief and Accountability) Act, Online Safety Commission, Age Well SG, Full Subject-Based Banding, OneMillionTrees, Nature Ways."
+   },
+   {
+    "zh": "全面科目编班和百万棵树两张卡引用的是无发布日期的网页，出处日期记为查阅日期。",
+    "en": "The Full SBB and OneMillionTrees cards cite undated web pages; the source date is the date accessed."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
   "run": "starter-1",
   "summary_zh": "首批常备论据卡：13 张，涵盖全部八个主题。",
   "summary_en": "First batch of evergreen starter cards: 13 cards across all eight themes.",

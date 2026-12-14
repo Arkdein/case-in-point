@@ -1,0 +1,138 @@
+{
+ "id": "ai-use-at-work-2026",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2026,
+ "scope": "sg",
+ "themes": [
+  "tech",
+  "work"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "超过八成五的职员在工作中使用人工智能",
+  "en": "More than 85% of workers use AI at work"
+ },
+ "background": {
+  "zh": "资讯通信媒体发展局每年发表新加坡数码经济报告。2026 年的报告显示，人工智能已迅速走进职场。",
+  "en": "IMDA publishes the Singapore Digital Economy Report each year. The 2026 edition shows AI moving rapidly into the workplace."
+ },
+ "facts": [
+  {
+   "zh": "受访职员中，在工作中使用人工智能工具的比例从 2025 年的 77.6% 增至 2026 年的 85.7%。",
+   "en": "Among surveyed workers, AI use at work rose from 77.6% in 2025 to 85.7% in 2026.",
+   "mark": [
+    "77.6%",
+    "85.7%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "大多数使用者每天或每周使用人工智能，并表示生产力、工作质量和解决问题的能力有所提升。",
+   "en": "Most users rely on AI daily or weekly and report gains in productivity, work quality and problem-solving.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2025 年新加坡数码经济的增加值达 1441 亿元，占国内生产总值的 19.3%。",
+   "en": "Singapore's digital economy reached $144.1 billion in value-added in 2025, 19.3% of GDP.",
+   "mark": [
+    "19.3%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "在使用人工智能的企业中，每五家就有两家正在扩大应用或已全面整合人工智能。",
+   "en": "Among AI-adopting firms, two in five were expanding or had fully integrated AI across the company.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "资讯通信媒体发展局的报告显示，2026 年有 85.7% 的受访职员在工作中使用人工智能工具。",
+   "en": "IMDA's report shows 85.7% of surveyed workers used AI tools at work in 2026."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明人工智能已从新鲜事物变成日常工具；未来职场需要的，不是与机器比速度，而是善用工具、判断真伪和解决问题的能力。",
+   "en": "AI has gone from novelty to everyday tool; the workplace of the future needs not speed against machines but the ability to use tools well, judge what is true and solve problems.",
+   "claim": "人工智能已从新鲜事物变成日常工具"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，过度依赖人工智能也可能削弱独立思考；工具越聪明，使用者越需要保持判断力。",
+   "en": "But over-reliance on AI may weaken independent thinking; the smarter the tool, the more judgment its user needs."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "人工智能提高效率，帮助职员完成更有价值的工作。",
+    "en": "AI raises efficiency and frees workers for more valuable tasks."
+   }
+  ],
+  "against": [
+   {
+    "zh": "过度依赖可能削弱思考与技能，也可能扩大掌握与不掌握科技者之间的差距。",
+    "en": "Over-reliance can erode thinking and skills, and widen the gap between those who master technology and those who do not."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "人工智能",
+   "en": "artificial intelligence"
+  },
+  {
+   "zh": "生产力",
+   "en": "productivity"
+  },
+  {
+   "zh": "数码经济",
+   "en": "digital economy"
+  },
+  {
+   "zh": "独立思考",
+   "en": "independent thinking"
+  },
+  {
+   "zh": "判断力",
+   "en": "judgment"
+  },
+  {
+   "zh": "善用",
+   "en": "to make good use of"
+  }
+ ],
+ "useFor": {
+  "zh": "科技与工作、人工智能的利与弊、终身学习、年轻人的未来。",
+  "en": "Technology and work, pros and cons of AI, lifelong learning, young people's futures."
+ },
+ "careful": {
+  "zh": "85.7% 来自对职员的抽样调查，不代表所有劳动人口。",
+  "en": "85.7% comes from a survey sample of workers, not the whole workforce."
+ },
+ "sources": [
+  {
+   "publisher": "Economic Development Board",
+   "title": "Singapore Digital Economy Report 2026",
+   "date": "2026-12-11",
+   "url": "https://www.edb.gov.sg/en/market-and-industry-reports/singapore-digital-economy-report-2026",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "id": "fertility-rate-2025",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "sg",
+ "themes": [
+  "family"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "总和生育率跌至 0.87，再创新低",
+  "en": "Fertility rate falls to a new low of 0.87"
+ },
+ "background": {
+  "zh": "总和生育率是指每名女性一生平均生育的孩子数目，要达到 2.1 才能维持人口更替。新加坡的生育率多年来低于这个水平，并在 2025 年再创新低。",
+  "en": "The total fertility rate is the average number of children a woman would have in her lifetime; 2.1 is needed to replace the population. Singapore has been below that for years, and hit a new low in 2025."
+ },
+ "facts": [
+  {
+   "zh": "2025 年居民总和生育率为 0.87，低于 2024 年的 0.97。",
+   "en": "The resident total fertility rate was 0.87 in 2025, down from 0.97 in 2024.",
+   "mark": [
+    "0.87"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2025 年共有 29,864 名婴儿出生，比 2024 年的 33,703 名减少 11.4%。",
+   "en": "There were 29,864 live births in 2025, 11.4% fewer than the 33,703 in 2024.",
+   "mark": [
+    "11.4%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2025 年登记的婚姻有 24,688 宗，减少 6.2%；新郎和新娘初婚年龄的中位数分别为 31.1 岁和 29.6 岁。",
+   "en": "24,688 marriages were registered in 2025, down 6.2%; the median age at first marriage was 31.1 for grooms and 29.6 for brides.",
+   "mark": [
+    "6.2%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "居民年龄的中位数为 43.6 岁。",
+   "en": "The median age of residents is 43.6 years.",
+   "mark": [
+    "43.6 岁"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "统计局的数据显示，新加坡 2025 年的居民总和生育率只有 0.87，远低于维持人口更替所需的 2.1。",
+   "en": "Official data show Singapore's resident fertility rate was just 0.87 in 2025, far below the 2.1 needed for replacement."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明生育问题已不只是个人或家庭的选择，而关系到社会的未来；年轻人迟婚、少生，背后往往是工作压力、生活成本和对育儿的种种顾虑。",
+   "en": "Fertility is no longer only a private choice but bears on society's future; behind late marriage and fewer children lie work pressure, living costs and worries about raising children.",
+   "claim": "生育问题已不只是个人或家庭的选择"
+  },
+  {
+   "kind": "counter",
+   "zh": "不过，生育与否终究是个人的决定；政府能做的是减少育儿的障碍，而不是要求年轻人为国家生孩子。",
+   "en": "Still, having children is a personal decision; the state can lower the barriers, not ask young people to have children for the country."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "生育率持续下降会加剧人口老化，社会必须让养育孩子变得更容易。",
+    "en": "Falling fertility deepens ageing, so society must make raising children easier."
+   }
+  ],
+  "against": [
+   {
+    "zh": "生育是个人选择，不应以国家需要为由施加压力。",
+    "en": "Having children is a personal choice and should not be pressed for national reasons."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "总和生育率",
+   "en": "total fertility rate"
+  },
+  {
+   "zh": "人口更替",
+   "en": "population replacement"
+  },
+  {
+   "zh": "迟婚",
+   "en": "marrying late"
+  },
+  {
+   "zh": "育儿",
+   "en": "raising children"
+  },
+  {
+   "zh": "生活成本",
+   "en": "cost of living"
+  },
+  {
+   "zh": "工作与生活平衡",
+   "en": "work-life balance"
+  }
+ ],
+ "useFor": {
+  "zh": "家庭观念、婚姻与生育、人口老化、工作与生活的平衡。",
+  "en": "Family values, marriage and parenthood, population ageing, work-life balance."
+ },
+ "careful": {
+  "zh": "0.87 是居民（公民和永久居民）的数字；2025 年的数字为初步数据。",
+  "en": "0.87 refers to residents (citizens and PRs)."
+ },
+ "sources": [
+  {
+   "publisher": "Department of Statistics Singapore",
+   "title": "Population Trends 2026",
+   "date": "2026-09-25",
+   "url": "https://www.singstat.gov.sg/publication-resources/population-trends-2026",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

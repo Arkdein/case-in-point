@@ -1,0 +1,138 @@
+{
+ "id": "food-resilience-2035",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "sg",
+ "themes": [
+  "environment",
+  "governance"
+ ],
+ "use": [
+  "Q4",
+  "Q1"
+ ],
+ "title": {
+  "zh": "放弃“30·30”目标，改订 2035 年本地生产新目标",
+  "en": "Singapore drops '30 by 30' and sets new local food targets for 2035"
+ },
+ "background": {
+  "zh": "新加坡大部分粮食依赖进口。政府在 2019 年提出“30·30”愿景，希望到 2030 年本地生产满足 30% 的营养需求。经过检讨，政府在 2025 年 11 月改订较集中的目标。",
+  "en": "Singapore imports most of its food. In 2019 it set a '30 by 30' vision to meet 30% of nutritional needs locally by 2030. After a review, it set narrower targets in November 2025."
+ },
+ "facts": [
+  {
+   "zh": "新目标是到 2035 年，本地农场供应 20% 的纤维类食物（蔬菜、豆芽、蘑菇）和 30% 的蛋白质食物（鸡蛋和海产）。",
+   "en": "The new targets are for local farms to supply, by 2035, 20% of fibre (vegetables, beansprouts, mushrooms) and 30% of protein (eggs and seafood).",
+   "mark": [
+    "20%",
+    "30%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "政府表示，在土地稀缺的新加坡生产所有食物既不划算也不可能，例如稻米就太占用土地。",
+   "en": "The government said producing every food item was neither efficient nor possible in land-scarce Singapore; rice, for instance, needs too much land.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "本地农场面对供应链中断、能源和人力成本上升、融资困难等挑战。",
+   "en": "Local farms face supply-chain disruptions, rising energy and manpower costs, and tougher financing.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "进口商从 180 多个国家和地区采购粮食；政府还以储备粮食和国际合作作为粮食保障的支柱。",
+   "en": "Importers source food from over 180 countries and regions; stockpiling and global partnerships are further pillars of food security.",
+   "mark": [
+    "180 多个"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新加坡在 2025 年放弃“30·30”目标，改为到 2035 年由本地供应 20% 的纤维类食物和 30% 的蛋白质食物。",
+   "en": "In 2025 Singapore dropped '30 by 30' and aimed instead for local farms to supply 20% of fibre and 30% of protein by 2035."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明制定目标须正视现实条件；与其追求难以达成的口号，不如集中力量做好自己的强项，再通过多元进口和国际合作分散风险。",
+   "en": "Goals must face reality: rather than chase an unreachable slogan, focus on strengths and spread risk through diverse imports and partnerships.",
+   "claim": "制定目标须正视现实条件"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，调低目标也引起疑问：如果连修订后的目标都只是愿景，本地农业在危机时能否真正发挥作用？",
+   "en": "But lowering the goal raises a question: if even the revised targets are only aspirations, can local farming really help in a crisis?"
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "务实地调整目标，集中资源在本地有优势的食物上，更能提高粮食韧性。",
+    "en": "Realistic, focused targets on foods Singapore can grow well improve resilience."
+   }
+  ],
+  "against": [
+   {
+    "zh": "本地农业面对高成本，目标可能仍难以达成，过度依赖进口存在风险。",
+    "en": "High costs may still make targets hard to hit, and heavy reliance on imports carries risk."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "粮食安全",
+   "en": "food security"
+  },
+  {
+   "zh": "自给自足",
+   "en": "self-sufficiency"
+  },
+  {
+   "zh": "多元化进口",
+   "en": "diversifying imports"
+  },
+  {
+   "zh": "储备",
+   "en": "stockpiling"
+  },
+  {
+   "zh": "务实",
+   "en": "pragmatic"
+  },
+  {
+   "zh": "韧性",
+   "en": "resilience"
+  }
+ ],
+ "useFor": {
+  "zh": "国家面对的挑战、政府决策、务实精神、全球化与依赖。",
+  "en": "National challenges, government decisions, pragmatism, globalisation and dependence."
+ },
+ "careful": {
+  "zh": "新目标只计算本地生产，不等于整体粮食保障水平。",
+  "en": "The targets measure local production only, not overall food security."
+ },
+ "sources": [
+  {
+   "publisher": "Singapore Food Agency",
+   "title": "Speech by Ms Grace Fu at the Asia-Pacific Agri-Food Innovation Summit",
+   "date": "2025-11-04",
+   "url": "https://www.sfa.gov.sg/news-publications/newsroom/Asia-Pacific-Agri-Food-Innovation-Summit-Grace-Fu-Speech",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

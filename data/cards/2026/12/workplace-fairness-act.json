@@ -1,0 +1,147 @@
+{
+ "id": "workplace-fairness-act",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "sg",
+ "themes": [
+  "work",
+  "cohesion"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "《工作场所公平法》：职场歧视首次立法规管",
+  "en": "The Workplace Fairness Act: Singapore's first law against workplace discrimination"
+ },
+ "background": {
+  "zh": "过去，新加坡主要依靠劳资政公平雇佣指导原则来处理职场歧视。2025 年，国会通过两项法案，把保护职员免受歧视的规定写进法律。",
+  "en": "Singapore used to rely mainly on tripartite guidelines to deal with workplace discrimination. In 2025 Parliament passed two bills that put protections against discrimination into law."
+ },
+ "facts": [
+  {
+   "zh": "第一项法案于 2025 年 1 月 8 日通过，规定雇主不得根据受保护的特征作出不利的雇佣决定。",
+   "en": "The first bill, passed on 8 January 2025, bars employers from making adverse employment decisions based on protected characteristics.",
+   "mark": [
+    "2025 年 1 月 8 日"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "第二项法案于 2025 年 11 月 4 日通过，订明处理歧视纠纷的程序。",
+   "en": "The second bill, passed on 4 November 2025, sets out how discrimination disputes are resolved.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "职员须先通过公司内部的申诉程序；若问题无法解决，双方须先接受第三方调解，才能向劳资仲裁庭或高等法院提出索偿。",
+   "en": "Workers first use the employer's grievance process; if that fails, both sides must try third-party mediation before a claim can go to the Employment Claims Tribunals or High Court.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "劳资仲裁庭审理的索偿金额最高为 25 万元，不允许律师代表出庭，审讯不公开。",
+   "en": "The tribunals hear claims of up to $250,000, without lawyers and in private.",
+   "mark": [
+    "25 万元"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "法令预计在 2027 年底生效。",
+   "en": "The Act is expected to take effect at the end of 2027.",
+   "mark": [
+    "2027 年底"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新加坡国会在 2025 年通过《工作场所公平法》，禁止雇主根据受保护的特征作出不利的雇佣决定。",
+   "en": "In 2025 Parliament passed the Workplace Fairness Act, barring adverse employment decisions based on protected characteristics."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明公平不能只靠企业自觉，必要时须由法律作后盾；而法令要求先内部处理、再调解，也显示政府希望以和为贵，避免劳资关系对立。",
+   "en": "Fairness cannot rely on goodwill alone and sometimes needs the law behind it; the step-by-step route through grievance handling and mediation also shows a wish to keep employer-worker relations harmonious.",
+   "claim": "公平不能只靠企业自觉"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，法律只能处理有证据的个案，许多隐性偏见存在于面试和升迁的细节中，仍有赖雇主改变观念。",
+   "en": "Yet the law only handles cases with evidence; much bias hides in interviews and promotions and still depends on employers changing their mindsets."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "立法为受歧视的员工提供正式的追讨途径，提高雇主的责任感。",
+    "en": "The law gives workers a formal route to redress and raises employers' accountability."
+   }
+  ],
+  "against": [
+   {
+    "zh": "法律难以处理隐性偏见，改变职场文化仍需要教育与时间。",
+    "en": "Hidden bias is hard to prosecute; changing workplace culture still needs education and time."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "歧视",
+   "en": "discrimination"
+  },
+  {
+   "zh": "受保护的特征",
+   "en": "protected characteristics"
+  },
+  {
+   "zh": "调解",
+   "en": "mediation"
+  },
+  {
+   "zh": "申诉",
+   "en": "grievance"
+  },
+  {
+   "zh": "劳资关系",
+   "en": "employer-employee relations"
+  },
+  {
+   "zh": "一视同仁",
+   "en": "to treat everyone equally"
+  }
+ ],
+ "useFor": {
+  "zh": "公平与包容、条规与教育、职场文化、社会凝聚力。",
+  "en": "Fairness and inclusion, rules versus education, workplace culture, social cohesion."
+ },
+ "careful": {
+  "zh": "法令预计 2027 年底才生效，引用时不要写成“已经实施”。",
+  "en": "The Act is expected in force only at the end of 2027; do not write that it already applies."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Manpower",
+   "title": "Workplace Fairness (Dispute Resolution) Bill provides framework for resolving workplace discrimination disputes amicably and expeditiously",
+   "date": "2025-11-04",
+   "url": "https://www.mom.gov.sg/newsroom/press-releases/2025/workplace-fairness%2D%2Ddispute-resolution%2D%2D%2D%2Dbill-press-release",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

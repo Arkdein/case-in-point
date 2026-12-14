@@ -1,0 +1,140 @@
+{
+ "id": "reading-habits-2024",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2024,
+ "scope": "sg",
+ "themes": [
+  "youth"
+ ],
+ "use": [
+  "Q1"
+ ],
+ "title": {
+  "zh": "阅读习惯依然稳健：九成青少年一年内读过书",
+  "en": "Reading stays strong: nine in ten teens read a book in the past year"
+ },
+ "background": {
+  "zh": "国家图书馆管理局每三年调查一次国人的休闲阅读习惯。2025 年 6 月公布的 2024 年调查显示，在数码时代，阅读风气依然稳健。",
+  "en": "The National Library Board surveys leisure reading every three years. Its 2024 study, released in June 2025, found reading still healthy in the digital age."
+ },
+ "facts": [
+  {
+   "zh": "近九成成年人和八成青少年每周多次阅读新闻、书籍或网上文章。",
+   "en": "Almost nine in ten adults and eight in ten teens read news, books or online articles several times a week.",
+   "mark": [
+    "近九成",
+    "八成"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "约九成青少年和近八成成年人在过去一年读过至少一本书；成年人的比例比 2018 年的七成有所上升。",
+   "en": "About nine in ten teens and almost eight in ten adults read at least one book in the past year; the adult share is up from seven in ten in 2018.",
+   "mark": [
+    "九成"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "实体书仍是各年龄层最受欢迎的格式，图书馆借出的物品中近三分之二是实体书。",
+   "en": "Physical books remain the most popular format at all ages; almost two in three NLB loans are physical items.",
+   "mark": [
+    "三分之二"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "超过九成成年人认为阅读能开阔视野、提高批判性思维。",
+   "en": "Over 90% of adults say reading broadens their worldview and improves critical thinking.",
+   "mark": [
+    "九成"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "国家图书馆管理局 2024 年的调查显示，约九成青少年在过去一年读过至少一本书。",
+   "en": "NLB's 2024 survey found about nine in ten teenagers had read at least one book in the past year."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明即使在手机和短视频充斥的时代，阅读并没有被取代；只要有好书和方便的渠道，年轻人依然愿意在文字中开阔眼界。",
+   "en": "Even amid phones and short videos, reading has not been replaced; given good books and easy access, young people still turn to it to see more of the world.",
+   "claim": "阅读并没有被取代"
+  },
+  {
+   "kind": "counter",
+   "zh": "不过，调查也发现，国人阅读多半是出于实用目的，而不是乐趣；读得多不等于爱读书，培养阅读兴趣仍需努力。",
+   "en": "But the study also found reading is seen as more functional than pleasurable; reading more is not the same as loving to read."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "阅读风气稳健，说明数码时代仍可培养良好的阅读习惯。",
+    "en": "Healthy reading shows good habits can survive the digital age."
+   }
+  ],
+  "against": [
+   {
+    "zh": "阅读多为功能性，深度阅读和阅读乐趣仍有待加强。",
+    "en": "Reading is mostly functional; deep reading and enjoyment still need work."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "阅读习惯",
+   "en": "reading habits"
+  },
+  {
+   "zh": "开阔视野",
+   "en": "to broaden one's horizons"
+  },
+  {
+   "zh": "批判性思维",
+   "en": "critical thinking"
+  },
+  {
+   "zh": "电子书",
+   "en": "e-book"
+  },
+  {
+   "zh": "深度阅读",
+   "en": "deep reading"
+  },
+  {
+   "zh": "潜移默化",
+   "en": "to influence imperceptibly"
+  }
+ ],
+ "useFor": {
+  "zh": "阅读的意义、科技对学习的影响、青少年的生活方式。",
+  "en": "Why reading matters, technology and learning, youth lifestyles."
+ },
+ "careful": {
+  "zh": "“阅读”包括新闻和网上文章，不只是读书；引用时要分清两个数字。",
+  "en": "'Reading' includes news and online articles, not only books; keep the two figures apart."
+ },
+ "sources": [
+  {
+   "publisher": "National Library Board",
+   "title": "Reading habits stay strong among adults and teens",
+   "date": "2025-06-26",
+   "url": "https://www.nlb.gov.sg/main/about-us/press-room-and-publications/media-releases/2025/NRHS",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

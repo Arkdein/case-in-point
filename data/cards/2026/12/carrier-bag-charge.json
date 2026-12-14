@@ -1,0 +1,128 @@
+{
+ "id": "carrier-bag-charge",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "sg",
+ "themes": [
+  "environment"
+ ],
+ "use": [
+  "Q1",
+  "Q4"
+ ],
+ "title": {
+  "zh": "超市塑料袋收费，用量减少七至八成",
+  "en": "Supermarket bag charge cuts bag use by 70 to 80%"
+ },
+ "background": {
+  "zh": "为了鼓励国人减少使用一次性购物袋，政府从 2023 年 7 月起规定大型超市向顾客收取购物袋费用。这是一种通过小额收费改变消费习惯的做法。",
+  "en": "To encourage people to use fewer disposable bags, larger supermarkets have had to charge for them since July 2023, a small charge meant to change habits."
+ },
+ "facts": [
+  {
+   "zh": "从 2023 年 7 月 3 日起，年营业额超过 1 亿元的超市业者，每个一次性购物袋至少收费 5 分钱。",
+   "en": "Since 3 July 2023, supermarket operators with annual turnover above $100 million must charge at least 5 cents per disposable carrier bag.",
+   "mark": [
+    "5 分钱"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "实施第一年，开始收费的超市业者报告，发出的购物袋减少了 70% 至 80%。",
+   "en": "In the first year, supermarket operators that began charging reported a 70 to 80% drop in bags issued.",
+   "mark": [
+    "70% 至 80%"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "政府目前没有计划把强制收费扩大到所有零售商，但一些商家已自愿收费或停止提供购物袋。",
+   "en": "There are no plans to extend the mandatory charge to all retailers, though some have voluntarily begun charging or stopped giving out bags.",
+   "mark": [],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "新加坡大型超市从 2023 年起向每个购物袋收费 5 分钱，第一年发出的购物袋就减少了七至八成。",
+   "en": "Since 2023, larger supermarkets have charged 5 cents per bag, and in the first year bag use fell by 70 to 80%."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明小小的价格信号也能有效改变人们的习惯；单靠宣传呼吁多年未能做到的事，一项明确的规定很快就见到成效。",
+   "en": "Even a small price signal can change habits; a clear rule quickly achieved what years of appeals had not.",
+   "claim": "小小的价格信号也能有效改变人们的习惯"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，收费只适用于大型超市，其他商店和外卖包装仍大量使用一次性用品，要培养环保意识，还需要教育的长期配合。",
+   "en": "But the charge covers only large supermarkets; other shops and takeaway packaging still use plenty of disposables, so long-term education is still needed."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "收费以小代价推动行为改变，比单纯宣传更见效。",
+    "en": "A small charge drives behaviour change more effectively than campaigns alone."
+   }
+  ],
+  "against": [
+   {
+    "zh": "措施范围有限，真正的环保习惯仍要靠教育培养。",
+    "en": "Its scope is limited; lasting green habits still depend on education."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "一次性",
+   "en": "disposable, single-use"
+  },
+  {
+   "zh": "购物袋",
+   "en": "carrier bag"
+  },
+  {
+   "zh": "环保意识",
+   "en": "environmental awareness"
+  },
+  {
+   "zh": "行为改变",
+   "en": "behaviour change"
+  },
+  {
+   "zh": "消费习惯",
+   "en": "consumption habits"
+  },
+  {
+   "zh": "自备购物袋",
+   "en": "to bring one's own bag"
+  }
+ ],
+ "useFor": {
+  "zh": "条规与教育、环保、消费习惯、个人责任。",
+  "en": "Rules versus education, the environment, consumer habits, personal responsibility."
+ },
+ "careful": {
+  "zh": "减少七至八成是超市业者报告的数字，只限于大型超市。",
+  "en": "The 70–80% fall is reported by the supermarket operators and covers only large supermarkets."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Sustainability and the Environment",
+   "title": "Written reply to parliamentary question on disposable carrier bag charge",
+   "date": "2025-03-04",
+   "url": "https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-disposable-carrier-bag-charge-mar-2025/",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

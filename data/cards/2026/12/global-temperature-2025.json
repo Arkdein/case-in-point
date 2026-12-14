@@ -1,0 +1,140 @@
+{
+ "id": "global-temperature-2025",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2025,
+ "scope": "intl",
+ "themes": [
+  "environment",
+  "global"
+ ],
+ "use": [
+  "Q1"
+ ],
+ "title": {
+  "zh": "2025 年是有记录以来最热的三年之一",
+  "en": "2025 was one of the three warmest years on record"
+ },
+ "background": {
+  "zh": "世界气象组织综合多个数据库，追踪全球气温的变化。2026 年 1 月，它确认 2025 年延续了近年极端高温的趋势。",
+  "en": "The World Meteorological Organization combines several datasets to track global temperatures. In January 2026 it confirmed that 2025 continued the recent run of extreme heat."
+ },
+ "facts": [
+  {
+   "zh": "2025 年全球平均气温比 1850 至 1900 年的平均水平高出约 1.44°C。",
+   "en": "The 2025 global average temperature was about 1.44°C above the 1850–1900 average.",
+   "mark": [
+    "1.44°C"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2023 至 2025 年三年的平均气温比工业化前高出约 1.48°C，是有记录以来最热的三年。",
+   "en": "The 2023–2025 average was about 1.48°C above pre-industrial levels, the three warmest years on record.",
+   "mark": [
+    "1.48°C"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "2015 至 2025 年是有记录以来最热的 11 年。",
+   "en": "2015 to 2025 were the 11 warmest years on record.",
+   "mark": [
+    "11 年"
+   ],
+   "source": [
+    0
+   ]
+  },
+  {
+   "zh": "全球变暖产生的多余热量约有九成储存在海洋中。",
+   "en": "About 90% of the excess heat from warming is stored in the ocean.",
+   "mark": [
+    "九成"
+   ],
+   "source": [
+    0
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "世界气象组织指出，2023 至 2025 年的平均气温比工业化前高出约 1.48°C，是有记录以来最热的三年。",
+   "en": "The WMO says 2023 to 2025 averaged about 1.48°C above pre-industrial levels, the three hottest years on record."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明气候变化不是遥远的威胁，而是正在发生的现实；面对这样的全球问题，每个国家、每个人都不能置身事外。",
+   "en": "Climate change is not a distant threat but a present reality, and no country or person can stand aside from it.",
+   "claim": "气候变化不是遥远的威胁，而是正在发生的现实"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，气温数据只说明问题的严重，却不能告诉我们如何行动；空谈危机而不改变生活方式，于事无补。",
+   "en": "But temperature data show how serious things are, not what to do; talking about crisis without changing how we live achieves nothing."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "全球持续变暖，各国必须加快减排，个人也应改变生活方式。",
+    "en": "Warming continues, so countries must cut emissions faster and individuals must change how they live."
+   }
+  ],
+  "against": [
+   {
+    "zh": "小国的减排对全球影响有限，关键在于大国和国际合作。",
+    "en": "A small country's cuts matter little globally; big emitters and cooperation are key."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "全球变暖",
+   "en": "global warming"
+  },
+  {
+   "zh": "气候变化",
+   "en": "climate change"
+  },
+  {
+   "zh": "工业化前",
+   "en": "pre-industrial"
+  },
+  {
+   "zh": "极端天气",
+   "en": "extreme weather"
+  },
+  {
+   "zh": "刻不容缓",
+   "en": "extremely urgent"
+  },
+  {
+   "zh": "置身事外",
+   "en": "to stand aside"
+  }
+ ],
+ "useFor": {
+  "zh": "气候变化、全球议题、个人与国家的责任、环保行动。",
+  "en": "Climate change, global issues, personal and national responsibility, green action."
+ },
+ "careful": {
+  "zh": "各数据库排名略有不同：2025 年在部分数据库排第二，在其他数据库排第三。",
+  "en": "Datasets differ slightly: 2025 ranks second in some and third in others."
+ },
+ "sources": [
+  {
+   "publisher": "World Meteorological Organization",
+   "title": "WMO confirms 2025 was one of warmest years on record",
+   "date": "2026-01-14",
+   "url": "https://wmo.int/media/press-release/wmo-confirms-2025-was-one-of-warmest-years-record",
+   "accessed": "2026-12-14"
+  }
+ ]
+}
