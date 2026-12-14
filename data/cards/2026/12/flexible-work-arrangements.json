@@ -1,0 +1,173 @@
+{
+ "id": "flexible-work-arrangements",
+ "version": 1,
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "dataYear": 2024,
+ "scope": "sg",
+ "themes": [
+  "work",
+  "family"
+ ],
+ "use": [
+  "Q4",
+  "Q1"
+ ],
+ "title": {
+  "zh": "灵活工作安排成为职场常态",
+  "en": "Flexible work becomes a workplace norm"
+ },
+ "background": {
+  "zh": "随着社会老龄化，需要兼顾工作与照顾家人的雇员会越来越多。人力部于 2024 年 4 月 16 日公布《灵活工作安排申请劳资政指导原则》，同年 12 月 1 日起实施。",
+  "en": "As society ages, more employees must juggle work with caring for family. MOM announced the Tripartite Guidelines on Flexible Work Arrangement Requests on 16 April 2024; they took effect on 1 December 2024."
+ },
+ "facts": [
+  {
+   "zh": "2024 年，72.7% 的雇主提供至少一种定期灵活工作安排（2019 年为 52.7%）；提供至少两种的雇主从 20.2% 增至 54.4%。",
+   "en": "In 2024, 72.7% of employers offered at least one scheduled flexible work arrangement (52.7% in 2019); those offering at least two rose from 20.2% to 54.4%.",
+   "mark": [
+    "2024 年，72.7%",
+    "52.7%"
+   ],
+   "source": [
+    2
+   ]
+  },
+  {
+   "zh": "所有雇主（包括中小企业）都必须妥善考虑已过试用期员工的正式申请，并在收到申请后两个月内以书面答复。",
+   "en": "All employers, SMEs included, must properly consider formal requests from employees past probation and reply in writing within two months.",
+   "mark": [
+    "两个月内"
+   ],
+   "source": [
+    0,
+    1
+   ]
+  },
+  {
+   "zh": "拒绝申请必须有业务理由，如成本大幅增加、生产力明显下降或工作性质不可行；“主管想在办公室看到员工”不算合理理由。",
+   "en": "Rejections need business grounds such as a big rise in cost, a clear drop in productivity or infeasibility; a supervisor wanting to see staff in the office is not one.",
+   "mark": [],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "灵活工作安排分三类：灵活工作地点（如居家办公）、灵活工作时间（如错开上下班）、灵活工作量（如兼职、分担工作）。",
+   "en": "There are three types: flexi-place (e.g. working from home), flexi-time (e.g. staggered hours) and flexi-load (e.g. part-time work, job sharing).",
+   "mark": [],
+   "source": [
+    1
+   ]
+  },
+  {
+   "zh": "提供定期远程办公的雇主：2019 年 6.9%，2021 年 56.5%，2024 年 38.4%。",
+   "en": "Employers offering scheduled tele-working: 6.9% (2019), 56.5% (2021), 38.4% (2024).",
+   "mark": [
+    "6.9%",
+    "56.5%",
+    "38.4%"
+   ],
+   "source": [
+    2
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "kind": "cite",
+   "zh": "根据人力部的数据，2024 年有 72.7% 的雇主提供至少一种定期灵活工作安排，比 2019 年高出整整 20 个百分点。",
+   "en": "MOM figures show 72.7% of employers offered at least one scheduled flexible work arrangement in 2024, a full 20 points above 2019."
+  },
+  {
+   "kind": "link",
+   "zh": "这说明灵活工作制已从少数企业的“福利”变成职场常态；当照顾年迈父母的员工不必在工作与家庭之间二选一，社会才能在老龄化的压力下留住宝贵的人力。",
+   "en": "Flexible work has moved from perk to norm; when caregivers need not choose between job and family, an ageing society keeps its workers.",
+   "claim": "灵活工作制已从少数企业的“福利”变成职场常态"
+  },
+  {
+   "kind": "counter",
+   "zh": "然而，提供定期远程办公的雇主已从 2021 年的 56.5% 降至 2024 年的 38.4%，可见灵活工作并非万能，必须视工作性质而定。",
+   "en": "Yet tele-working fell from 56.5% in 2021 to 38.4% in 2024, so flexibility depends on the job."
+  }
+ ],
+ "points": {
+  "for": [
+   {
+    "zh": "灵活工作制让照顾者、女性和年长员工更容易留在或重返职场，企业也能扩大人才库、留住员工。",
+    "en": "It helps caregivers, women and older workers stay in or return to work, and widens employers' talent pool."
+   }
+  ],
+  "against": [
+   {
+    "zh": "指导原则只规定审议程序，雇主仍有权拒绝；远程办公比例在疫情后回落，说明并非所有工作都适合。",
+    "en": "The guidelines govern the process, not the outcome; tele-working fell back after the pandemic, so not every job suits it."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "zh": "灵活工作安排",
+   "en": "flexible work arrangement"
+  },
+  {
+   "zh": "劳资政",
+   "en": "tripartite (government, unions, employers)"
+  },
+  {
+   "zh": "兼顾",
+   "en": "to juggle, balance"
+  },
+  {
+   "zh": "照顾者",
+   "en": "caregiver"
+  },
+  {
+   "zh": "人才库",
+   "en": "talent pool"
+  },
+  {
+   "zh": "常态",
+   "en": "the norm"
+  },
+  {
+   "zh": "试用期",
+   "en": "probation"
+  },
+  {
+   "zh": "业务理由",
+   "en": "business grounds"
+  }
+ ],
+ "useFor": {
+  "zh": "灵活工作制、乐龄社会、家庭责任、女性就业。",
+  "en": "Flexible work, ageing, family duties, women at work."
+ },
+ "careful": {
+  "zh": "不要写成“法律规定雇主必须批准”，也不要把它等同于四天工作制。",
+  "en": "Employers need not approve requests, and flexible work is not the same as a four-day week."
+ },
+ "sources": [
+  {
+   "publisher": "Ministry of Manpower",
+   "title": "Tripartite guidelines to come into effect on 1 Dec 2024 (press release)",
+   "date": "2024-04-16",
+   "url": "https://www.mom.gov.sg/newsroom/press-releases/2024/0416-launch-of-tripartite-guidelines-on-fwa-requests-and-tripartite-workgroup-report",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "Ministry of Manpower",
+   "title": "Tripartite Guidelines on Flexible Work Arrangement Requests (PDF)",
+   "date": "2024-04-16",
+   "url": "https://www.mom.gov.sg/-/media/mom/documents/press-releases/2024/tripartite-guidelines-on-flexible-work-arrangement-requests.pdf",
+   "accessed": "2026-12-14"
+  },
+  {
+   "publisher": "Ministry of Manpower",
+   "title": "Written answer to PQ on work-from-home policies since the pandemic",
+   "date": "2025-11-05",
+   "url": "https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2025/1105-written-answer-to-pq-on-work-from-home-policies-since-the-pandemic",
+   "accessed": "2026-12-14"
+  }
+ ]
+}

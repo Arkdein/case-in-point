@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T02:10:16+00:00",
+  "title": "Design System: 旁征博引 · Case in Point",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "White Paper",
+        "canonical": "oklch(100% 0 0)",
+        "cssVar": "--paper",
+        "tonalRamp": [
+          "oklch(15% 0.000 90)",
+          "oklch(26% 0.000 90)",
+          "oklch(37% 0.000 90)",
+          "oklch(48% 0.000 90)",
+          "oklch(60% 0.000 90)",
+          "oklch(72% 0.000 90)",
+          "oklch(84% 0.000 90)",
+          "oklch(95% 0.000 90)"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Marker Ink",
+        "canonical": "oklch(22.3% 0.002 68)",
+        "cssVar": "--ink",
+        "tonalRamp": [
+          "oklch(15% 0.001 68)",
+          "oklch(26% 0.001 68)",
+          "oklch(37% 0.002 68)",
+          "oklch(48% 0.002 68)",
+          "oklch(60% 0.002 68)",
+          "oklch(72% 0.002 68)",
+          "oklch(84% 0.001 68)",
+          "oklch(95% 0.001 68)"
+        ]
+      },
+      "pencil": {
+        "role": "neutral",
+        "displayName": "Pencil",
+        "canonical": "oklch(44.4% 0.010 74)",
+        "cssVar": "--pencil",
+        "tonalRamp": [
+          "oklch(15% 0.005 74)",
+          "oklch(26% 0.007 74)",
+          "oklch(37% 0.009 74)",
+          "oklch(48% 0.010 74)",
+          "oklch(60% 0.010 74)",
+          "oklch(72% 0.009 74)",
+          "oklch(84% 0.007 74)",
+          "oklch(95% 0.003 74)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Ruled Line",
+        "canonical": "oklch(86.8% 0.006 75)",
+        "cssVar": "--rule",
+        "tonalRamp": [
+          "oklch(15% 0.003 75)",
+          "oklch(26% 0.004 75)",
+          "oklch(37% 0.005 75)",
+          "oklch(48% 0.006 75)",
+          "oklch(60% 0.006 75)",
+          "oklch(72% 0.005 75)",
+          "oklch(84% 0.004 75)",
+          "oklch(95% 0.002 75)"
+        ]
+      },
+      "highlighter-fact": {
+        "role": "accent",
+        "displayName": "Fact Yellow",
+        "canonical": "oklch(91.7% 0.155 98)",
+        "cssVar": "--hl-fact",
+        "tonalRamp": [
+          "oklch(15% 0.070 98)",
+          "oklch(26% 0.108 98)",
+          "oklch(37% 0.140 98)",
+          "oklch(48% 0.155 98)",
+          "oklch(60% 0.155 98)",
+          "oklch(72% 0.140 98)",
+          "oklch(84% 0.108 98)",
+          "oklch(95% 0.054 98)"
+        ]
+      },
+      "highlighter-claim": {
+        "role": "accent",
+        "displayName": "Claim Pink",
+        "canonical": "oklch(80.4% 0.126 356)",
+        "cssVar": "--hl-claim",
+        "tonalRamp": [
+          "oklch(15% 0.057 356)",
+          "oklch(26% 0.088 356)",
+          "oklch(37% 0.113 356)",
+          "oklch(48% 0.126 356)",
+          "oklch(60% 0.126 356)",
+          "oklch(72% 0.113 356)",
+          "oklch(84% 0.088 356)",
+          "oklch(95% 0.044 356)"
+        ]
+      },
+      "highlighter-theme": {
+        "role": "accent",
+        "displayName": "Theme Teal",
+        "canonical": "oklch(85.9% 0.084 183)",
+        "cssVar": "--hl-theme",
+        "tonalRamp": [
+          "oklch(15% 0.038 183)",
+          "oklch(26% 0.059 183)",
+          "oklch(37% 0.076 183)",
+          "oklch(48% 0.084 183)",
+          "oklch(60% 0.084 183)",
+          "oklch(72% 0.076 183)",
+          "oklch(84% 0.059 183)",
+          "oklch(95% 0.029 183)"
+        ]
+      },
+      "focus-azurite": {
+        "role": "interaction",
+        "displayName": "Azurite Focus",
+        "canonical": "oklch(42.6% 0.115 257)",
+        "cssVar": "--focus",
+        "tonalRamp": [
+          "oklch(15% 0.052 257)",
+          "oklch(26% 0.081 257)",
+          "oklch(37% 0.104 257)",
+          "oklch(48% 0.115 257)",
+          "oklch(60% 0.115 257)",
+          "oklch(72% 0.104 257)",
+          "oklch(84% 0.081 257)",
+          "oklch(95% 0.040 257)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home masthead 旁征博引 only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Card and theme titles."
+      },
+      "subtitle": {
+        "displayName": "Subtitle",
+        "purpose": "English title line under a card or theme headline."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section headings (h2), Chinese first with English in pencil."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All reading text; 1.15rem from 70rem for projection, 11.5pt in print."
+      },
+      "body-en": {
+        "displayName": "Body English",
+        "purpose": "English companion lines in pencil under the Chinese."
+      },
+      "list-title": {
+        "displayName": "List Title",
+        "purpose": "Card titles in ruled lists; theme names in the home grid."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Copy button, fact numerals, sentence labels."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Metadata grids, hints, footer."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "arrow-draw",
+        "value": "stroke-dashoffset 0.9s cubic-bezier(.16, 1, .3, 1), 350ms after render",
+        "purpose": "The evidence arrow draws itself once on a card; the page's only authored motion."
+      },
+      {
+        "name": "ease-draw",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Easing for the self-drawing stroke."
+      },
+      {
+        "name": "copied-feedback",
+        "value": "1800ms",
+        "purpose": "How long the copy button shows its tick and 已复制 Copied."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Arrow is drawn in place with no transition."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "themes-4col",
+        "value": "40rem"
+      },
+      {
+        "name": "points-2col",
+        "value": "44rem"
+      },
+      {
+        "name": "projector",
+        "value": "70rem"
+      },
+      {
+        "name": "print",
+        "value": "print"
+      }
+    ],
+    "layout": {
+      "pageMax": "46rem",
+      "pageMaxWide": "52rem",
+      "gutter": "1.25rem",
+      "measure": "36rem"
+    },
+    "strokes": [
+      {
+        "name": "doodle",
+        "value": "2.4px round caps and joins on a 48-unit viewBox",
+        "purpose": "Theme doodles and search glass."
+      },
+      {
+        "name": "arrow",
+        "value": "3px round caps",
+        "purpose": "Evidence arrow."
+      },
+      {
+        "name": "note-outline",
+        "value": "2.6px non-scaling, round joins",
+        "purpose": "The one outlined link note per card."
+      },
+      {
+        "name": "control-border",
+        "value": "2px (buttons), 2.5px (search field); 3px hover; 3.5px pressed",
+        "purpose": "Drawn borders on controls."
+      },
+      {
+        "name": "rule",
+        "value": "1.5px solid #d6d3cf",
+        "purpose": "List separators."
+      },
+      {
+        "name": "focus-ring",
+        "value": "3px solid #1f4e8c, offset 3px, radius 4px",
+        "purpose": "Keyboard focus."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "search-field",
+      "description": "Drawn-border search box under the home masthead; focus rings the whole field.",
+      "html": "<div class=\"ds-search\"><label class=\"ds-search-label\" for=\"ds-q\">搜索论据 <span class=\"ds-en\">Search the evidence</span></label><div class=\"ds-field\"><svg class=\"ds-icon\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M20.4 8.2c7.2-.3 12.6 5 12.4 12-.2 6.8-5.6 12-12.4 11.8-6.8-.2-12-5.6-11.8-12.2.2-6.4 5.4-11.4 11.8-11.6z\"/><path d=\"M29.8 30.2c3.2 3 6.2 6.2 9.2 9.6\"/></g></svg><input id=\"ds-q\" type=\"search\" placeholder=\"乐龄、灵活工作、climate\"></div></div>",
+      "css": ".ds-search { font: 400 1.0625rem/1.8 -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", \"Segoe UI\", Roboto, sans-serif; color: var(--ink, #1c1b1a); background: var(--paper, #ffffff); max-width: 30rem; } .ds-search-label { display: block; font-family: \"Shantell Sans\", \"ZCOOL KuaiLe\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif; font-weight: 500; margin-bottom: .35rem; font-synthesis: none; } .ds-en { color: var(--pencil, #57534e); font-size: .95rem; } .ds-field { display: flex; align-items: center; gap: .5rem; border: 2.5px solid var(--ink, #1c1b1a); border-radius: 14px 9px 16px 10px; padding: .35rem .8rem; } .ds-field:hover { border-width: 3px; padding: calc(.35rem - .5px) calc(.8rem - .5px); } .ds-field:focus-within { outline: 3px solid var(--focus, #1f4e8c); outline-offset: 3px; } .ds-field:active { border-color: var(--ink, #1c1b1a); } .ds-icon { width: 1.4em; height: 1.4em; flex-shrink: 0; } .ds-field input { flex: 1; min-width: 0; border: 0; font: inherit; font-size: 1.05rem; padding: .45rem 0; background: transparent; color: var(--ink, #1c1b1a); } .ds-field input:focus { outline: none; } .ds-field input::placeholder { color: var(--pencil, #57534e); }"
+    },
+    {
+      "name": "Copy Button",
+      "kind": "button",
+      "refersTo": "button-copy",
+      "description": "Marker-lettered outline button beside each model sentence; shows a drawn tick once copied.",
+      "html": "<div class=\"ds-row\"><button class=\"ds-copy\" type=\"button\"><span>复制 Copy</span></button><button class=\"ds-copy\" type=\"button\" data-done><svg class=\"ds-tick\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3.5 12.5c2.4 2 4.2 4 5.6 6.2C12 12.6 16 7.4 21 3.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg><span>已复制 Copied</span></button></div>",
+      "css": ".ds-row { display: flex; gap: 1rem; background: var(--paper, #ffffff); } .ds-copy { display: inline-flex; align-items: center; gap: .3rem; white-space: nowrap; font-family: \"Shantell Sans\", \"ZCOOL KuaiLe\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif; font-synthesis: none; font-weight: 700; font-size: .9rem; color: var(--ink, #1c1b1a); background: none; border: 2px solid var(--ink, #1c1b1a); border-radius: 12px 8px 13px 9px; padding: .2rem .75rem; min-height: 2.5rem; cursor: pointer; } .ds-copy:hover { border-width: 3px; padding: calc(.2rem - 1px) calc(.75rem - 1px); } .ds-copy:focus-visible { outline: 3px solid var(--focus, #1f4e8c); outline-offset: 3px; } .ds-copy:active { transform: translateY(1px); } .ds-tick { width: 1.1rem; height: 1.1rem; }"
+    },
+    {
+      "name": "Filter Toggles",
+      "kind": "chip",
+      "refersTo": "filter-toggle",
+      "description": "Q1 / Q4 filters on a theme page; pressed state is heavier ink and an underline, never a fill.",
+      "html": "<div class=\"ds-filters\" role=\"group\" aria-label=\"题型 Question type\"><button type=\"button\" class=\"ds-filter\" aria-pressed=\"true\">全部 All</button><button type=\"button\" class=\"ds-filter\" aria-pressed=\"false\">Q1 议论</button><button type=\"button\" class=\"ds-filter\" aria-pressed=\"false\">Q4 图意</button></div>",
+      "css": ".ds-filters { display: flex; flex-wrap: wrap; gap: .5rem; background: var(--paper, #ffffff); } .ds-filter { font: 400 .92rem/1.6 -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", \"Segoe UI\", Roboto, sans-serif; color: var(--ink, #1c1b1a); background: none; border: 2px solid var(--ink, #1c1b1a); border-radius: 12px 8px 13px 9px; padding: .2rem .8rem; min-height: 2.5rem; cursor: pointer; } .ds-filter:hover { text-decoration: underline; text-underline-offset: .25em; } .ds-filter:focus-visible { outline: 3px solid var(--focus, #1f4e8c); outline-offset: 3px; } .ds-filter:active { transform: translateY(1px); } .ds-filter[aria-pressed=\"true\"] { border-width: 3.5px; padding: calc(.2rem - 1.5px) calc(.8rem - 1.5px); font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .25em; }"
+    },
+    {
+      "name": "Link Note",
+      "kind": "card",
+      "refersTo": "link-note",
+      "description": "Signature: the one hand-outlined box per card, holding the link-it-to-your-point sentence with its claim underlined pink.",
+      "html": "<section class=\"ds-note\" aria-label=\"衔接论点 Link it to your point\"><svg class=\"ds-outline\" viewBox=\"0 0 100 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M2.2 3.6C24 1.4 52 2.4 97.4 1.8c1.2 22 .6 58-.8 95.4C64 98.6 30 98.2 2.8 97.2 1.4 66 1.2 34 2.2 3.6z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linejoin=\"round\" vector-effect=\"non-scaling-stroke\"/></svg><div class=\"ds-label\"><span>衔接论点<span class=\"ds-label-en\">Link it to your point</span></span><button class=\"ds-copy\" type=\"button\"><span>复制 Copy</span></button></div><p class=\"ds-zh\">这说明<span class=\"ds-hl ds-hl-claim\">灵活工作制已从少数企业的“福利”变成职场常态</span>；当照顾年迈父母的员工不必在工作与家庭之间二选一，社会才能留住人力。</p><p class=\"ds-en-line\">Flexible work has moved from perk to norm; when caregivers need not choose between job and family, an ageing society keeps its workers.</p></section>",
+      "css": ".ds-note { position: relative; padding: .8rem 1rem .7rem; max-width: 26rem; background: var(--paper, #ffffff); color: var(--ink, #1c1b1a); font: 400 1.0625rem/1.8 -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", \"Segoe UI\", Roboto, sans-serif; } .ds-outline { position: absolute; inset: 0; width: 100%; height: 100%; color: var(--ink, #1c1b1a); pointer-events: none; overflow: visible; } .ds-note > *:not(svg) { position: relative; } .ds-label { display: flex; align-items: center; justify-content: space-between; gap: .75rem; font-family: \"Shantell Sans\", \"ZCOOL KuaiLe\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif; font-synthesis: none; font-weight: 500; font-size: .95rem; } .ds-label-en { color: var(--pencil, #57534e); margin-left: .35rem; } .ds-zh { margin: .1rem 0 .3rem; font-size: 1.08rem; } .ds-en-line { margin: 0; color: var(--pencil, #57534e); font-size: .95rem; line-height: 1.6; } .ds-copy { font-family: \"Shantell Sans\", \"ZCOOL KuaiLe\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif; font-synthesis: none; font-weight: 700; font-size: .9rem; color: var(--ink, #1c1b1a); background: none; border: 2px solid var(--ink, #1c1b1a); border-radius: 12px 8px 13px 9px; padding: .2rem .75rem; min-height: 2.5rem; cursor: pointer; white-space: nowrap; } .ds-copy:hover { border-width: 3px; padding: calc(.2rem - 1px) calc(.75rem - 1px); } .ds-copy:focus-visible { outline: 3px solid var(--focus, #1f4e8c); outline-offset: 3px; } .ds-copy:active { transform: translateY(1px); } .ds-hl { padding: 0 .16em; margin: 0 -.08em; -webkit-box-decoration-break: clone; box-decoration-break: clone; } .ds-hl-fact { background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%2040%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M3%209c18-3%2052-4%2096-3%2034%200%2066%201%2098%203%202%207%201%2016-1%2024-34%203-70%203-104%202-30%200-60-1-89-3-2-8-2-15%200-23z%22%20fill%3D%22%23FFE45C%22%20fill-opacity%3D%220.92%22/%3E%3C/svg%3E\") 0 60%/100% 92% no-repeat; } .ds-hl-claim { background: linear-gradient(transparent 62%, var(--hl-claim, #ff9cc2) 62%, var(--hl-claim, #ff9cc2) 94%, transparent 94%); } .ds-hl-theme { background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%2040%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M3%209c18-3%2052-4%2096-3%2034%200%2066%201%2098%203%202%207%201%2016-1%2024-34%203-70%203-104%202-30%200-60-1-89-3-2-8-2-15%200-23z%22%20fill%3D%22%238FE3D6%22%20fill-opacity%3D%220.92%22/%3E%3C/svg%3E\") 0 60%/100% 92% no-repeat; }"
+    },
+    {
+      "name": "Key Evidence Pair",
+      "kind": "custom",
+      "refersTo": "highlight-fact",
+      "description": "Signature: the first fact with its yellow swipe, then the self-drawing ink arrow down to the link note.",
+      "html": "<div class=\"ds-pair\"><ol class=\"ds-facts\"><li><div><span>2024 年，<span class=\"ds-hl ds-hl-fact\">72.7%</span> 的雇主提供至少一种定期灵活工作安排（2019 年为 <span class=\"ds-hl ds-hl-fact\">52.7%</span>）。</span><sup class=\"ds-sup\">[3]</sup><span class=\"ds-en-line\">In 2024, 72.7% of employers offered at least one scheduled flexible work arrangement (52.7% in 2019).</span></div></li></ol><svg class=\"ds-arrow\" viewBox=\"0 0 110 70\" aria-hidden=\"true\"><path d=\"M10 2c-5 20 3 40 30 50 18 7 38 8 58 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M84 46l14 9-13 9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div>",
+      "css": ".ds-pair { max-width: 26rem; background: var(--paper, #ffffff); color: var(--ink, #1c1b1a); font: 400 1.0625rem/1.8 -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", \"Segoe UI\", Roboto, sans-serif; font-variant-numeric: tabular-nums; } .ds-facts { list-style: none; padding: 0; margin: 0; counter-reset: f; } .ds-facts li { counter-increment: f; display: grid; grid-template-columns: 1.6rem 1fr; gap: 0 .4rem; } .ds-facts li::before { content: counter(f); font-family: \"Shantell Sans\", \"ZCOOL KuaiLe\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif; font-synthesis: none; font-weight: 700; font-size: 1.15rem; line-height: 1.6; } .ds-sup { font-size: .72rem; color: var(--pencil, #57534e); margin-left: .15rem; } .ds-en-line { display: block; margin-top: .15rem; color: var(--pencil, #57534e); font-size: .95rem; line-height: 1.6; } .ds-arrow { display: block; width: 5rem; height: 3rem; margin: 0 0 0 1.6rem; color: var(--ink, #1c1b1a); overflow: visible; } .ds-arrow path { stroke-dasharray: 220; stroke-dashoffset: 220; animation: ds-draw .9s cubic-bezier(.16, 1, .3, 1) .35s forwards; } .ds-pair:hover .ds-arrow path, .ds-pair:focus-within .ds-arrow path, .ds-pair:active .ds-arrow path { stroke-dashoffset: 0; } @keyframes ds-draw { to { stroke-dashoffset: 0; } } @media (prefers-reduced-motion: reduce) { .ds-arrow path { animation: none; stroke-dashoffset: 0; } } .ds-hl { padding: 0 .16em; margin: 0 -.08em; -webkit-box-decoration-break: clone; box-decoration-break: clone; } .ds-hl-fact { background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%2040%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M3%209c18-3%2052-4%2096-3%2034%200%2066%201%2098%203%202%207%201%2016-1%2024-34%203-70%203-104%202-30%200-60-1-89-3-2-8-2-15%200-23z%22%20fill%3D%22%23FFE45C%22%20fill-opacity%3D%220.92%22/%3E%3C/svg%3E\") 0 60%/100% 92% no-repeat; } .ds-hl-claim { background: linear-gradient(transparent 62%, var(--hl-claim, #ff9cc2) 62%, var(--hl-claim, #ff9cc2) 94%, transparent 94%); } .ds-hl-theme { background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%2040%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M3%209c18-3%2052-4%2096-3%2034%200%2066%201%2098%203%202%207%201%2016-1%2024-34%203-70%203-104%202-30%200-60-1-89-3-2-8-2-15%200-23z%22%20fill%3D%22%238FE3D6%22%20fill-opacity%3D%220.92%22/%3E%3C/svg%3E\") 0 60%/100% 92% no-repeat; }"
+    },
+    {
+      "name": "Highlighter Swipes",
+      "kind": "custom",
+      "refersTo": "highlight-claim",
+      "description": "The three inks coded by job: yellow for figures and dates, pink under the claim, teal behind theme names.",
+      "html": "<p class=\"ds-hls\"><span class=\"ds-hl ds-hl-fact\">2024 年，72.7%</span> 的雇主提供灵活工作安排；<span class=\"ds-hl ds-hl-claim\">灵活工作制已成职场常态</span>。主题：<a href=\"#\" class=\"ds-theme-link\"><span class=\"ds-hl ds-hl-theme\">工作、技能与生活方式</span></a></p>",
+      "css": ".ds-hls { max-width: 30rem; margin: 0; background: var(--paper, #ffffff); color: var(--ink, #1c1b1a); font: 400 1.0625rem/1.8 -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", \"Segoe UI\", Roboto, sans-serif; font-variant-numeric: tabular-nums; } .ds-theme-link { color: inherit; text-decoration: none; } .ds-theme-link:hover { text-decoration: underline; text-underline-offset: .22em; } .ds-theme-link:focus-visible { outline: 3px solid var(--focus, #1f4e8c); outline-offset: 3px; border-radius: 4px; } .ds-theme-link:active { text-decoration-thickness: 2px; } .ds-hl { padding: 0 .16em; margin: 0 -.08em; -webkit-box-decoration-break: clone; box-decoration-break: clone; } .ds-hl-fact { background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%2040%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M3%209c18-3%2052-4%2096-3%2034%200%2066%201%2098%203%202%207%201%2016-1%2024-34%203-70%203-104%202-30%200-60-1-89-3-2-8-2-15%200-23z%22%20fill%3D%22%23FFE45C%22%20fill-opacity%3D%220.92%22/%3E%3C/svg%3E\") 0 60%/100% 92% no-repeat; } .ds-hl-claim { background: linear-gradient(transparent 62%, var(--hl-claim, #ff9cc2) 62%, var(--hl-claim, #ff9cc2) 94%, transparent 94%); } .ds-hl-theme { background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%2040%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M3%209c18-3%2052-4%2096-3%2034%200%2066%201%2098%203%202%207%201%2016-1%2024-34%203-70%203-104%202-30%200-60-1-89-3-2-8-2-15%200-23z%22%20fill%3D%22%238FE3D6%22%20fill-opacity%3D%220.92%22/%3E%3C/svg%3E\") 0 60%/100% 92% no-repeat; }"
+    },
+    {
+      "name": "Card Rows",
+      "kind": "custom",
+      "refersTo": "card-row",
+      "description": "Ruled-line list entries for search results, theme lists and the home list; never boxed.",
+      "html": "<ul class=\"ds-cards\"><li><a href=\"#\"><span class=\"ds-t\">灵活工作安排成为职场常态</span><span class=\"ds-e\">Flexible work becomes a workplace norm</span><span class=\"ds-m\">工作、技能与生活方式 ／ 家庭、乐龄与健康<br>Q4、Q1，2026 年 12 月 14 日</span></a></li><li><a href=\"#\"><span class=\"ds-t\">乐龄人士重返职场</span><span class=\"ds-e\">Older workers return to work</span><span class=\"ds-m\">家庭、乐龄与健康<br>Q1，2026 年 12 月 14 日</span></a></li></ul>",
+      "css": ".ds-cards { list-style: none; margin: 0; padding: 0; max-width: 30rem; border-top: 1.5px solid var(--rule, #d6d3cf); background: var(--paper, #ffffff); color: var(--ink, #1c1b1a); font: 400 1.0625rem/1.8 -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", \"Segoe UI\", Roboto, sans-serif; } .ds-cards li { border-bottom: 1.5px solid var(--rule, #d6d3cf); } .ds-cards a { display: block; padding: .85rem 0; color: inherit; text-decoration: none; } .ds-t { display: block; font-weight: 600; font-size: 1.08rem; line-height: 1.5; } .ds-e { display: block; color: var(--pencil, #57534e); font-size: .92rem; line-height: 1.5; } .ds-m { display: block; color: var(--pencil, #57534e); font-size: .85rem; margin-top: .2rem; } .ds-cards a:hover .ds-t { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: .22em; } .ds-cards a:focus-visible { outline: 3px solid var(--focus, #1f4e8c); outline-offset: 3px; border-radius: 4px; } .ds-cards a:active .ds-t { text-decoration: underline; text-decoration-thickness: 2px; }"
+    },
+    {
+      "name": "Theme Doodle Entries",
+      "kind": "nav",
+      "refersTo": "theme-doodle",
+      "description": "Themes told apart by hand-drawn ink doodles in a two-column grid, never by colour.",
+      "html": "<ul class=\"ds-themes\"><li><a href=\"#\"><svg class=\"ds-doodle\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7.4 16.6c11.1-.8 22.3-.6 33.4.2.6 7.6.3 15.3-.4 22.8-10.8.7-21.7.6-32.6-.2-.8-7.5-.9-15.2-.4-22.8z\"/><path d=\"M17.6 16.4c-.2-3.3.2-6.2 1.3-7.6 3.6-.6 7.2-.5 10.6.1 1.2 1.6 1.4 4.3 1.1 7.3\"/><path d=\"M7.6 26.2c10.8 2.5 21.8 2.6 32.9-.2\"/><path d=\"M22.4 26.9c-.2 1.7 0 3 .3 4.1 1.2.2 2.4.2 3.5-.1.3-1.2.4-2.6.2-4.1\"/></g></svg><span><span class=\"ds-zh\">工作、技能与生活方式</span><span class=\"ds-en\">Work, skills and lifestyle，1 张</span></span></a></li><li><a href=\"#\"><svg class=\"ds-doodle\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5.8 22.6C11.7 16.9 17.8 11.6 24.3 6.6c6.4 4.9 12.4 10.4 18 16.2\"/><path d=\"M10.2 19.4c-.6 7.8-.4 15.7.4 23.5 9.1.5 18.2.4 27.3-.3.6-7.8.7-15.6.1-23.4\"/><path d=\"M24.2 38.4c-5.4-3.4-8.6-6.8-8.2-10.4.4-3.2 4.6-4.3 7.9-.8 3.5-3.4 7.6-2.2 8 1 .3 3.6-2.8 7-7.7 10.2z\"/></g></svg><span><span class=\"ds-zh\">家庭、乐龄与健康</span><span class=\"ds-en\">Family, ageing and health，1 张</span></span></a></li></ul>",
+      "css": ".ds-themes { list-style: none; padding: 0; margin: 0; max-width: 26rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .9rem; background: var(--paper, #ffffff); color: var(--ink, #1c1b1a); font: 400 1.0625rem/1.8 -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", \"Segoe UI\", Roboto, sans-serif; } .ds-themes a { display: grid; grid-template-columns: 2rem 1fr; gap: 0 .5rem; align-items: start; color: inherit; text-decoration: none; } .ds-doodle { width: 2rem; height: 2rem; margin-top: .1rem; color: var(--ink, #1c1b1a); } .ds-zh { display: block; font-weight: 600; font-size: .98rem; line-height: 1.35; } .ds-en { display: block; font-size: .78rem; color: var(--pencil, #57534e); line-height: 1.35; } .ds-themes a:hover .ds-zh { text-decoration: underline; text-underline-offset: .22em; } .ds-themes a:focus-visible { outline: 3px solid var(--focus, #1f4e8c); outline-offset: 3px; border-radius: 4px; } .ds-themes a:active .ds-zh { text-decoration: underline; text-decoration-thickness: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Classmate's Study Notes",
+    "overview": "Every page reads like the notes of the sharpest student in the class: white paper, black marker, and three highlighters that each do one job. The figure that matters is swiped yellow, the claim it supports is underlined pink, and a hand-drawn arrow carries the evidence to the one outlined note where it is linked to an argument. Nothing is decorated for its own sake; ink and highlight exist to show a student where to look and what to do with it.\n\nHierarchy comes from type and ink, not from containers. Headings are lettered in a marker hand (Shantell Sans for Latin, ZCOOL KuaiLe for Chinese); reading text sits in the calm system sans so long CJK passages stay legible on a phone, a projector at the back of a classroom, and a black-and-white printout. Lists are ruled lines on the page, and the eight themes are told apart by small hand-drawn doodles rather than by colour. The world refuses the news-feed grid of identical rounded cards that content sites ship by default, and it refuses cream \"paper\" tints: the paper is white.\n\nChinese leads and English sits beside it, a step quieter in pencil grey, on every heading, label and sentence.",
+    "keyCharacteristics": [
+      "White paper, near-black marker ink, pencil-grey English.",
+      "Three highlighter inks coded by job: yellow for figures and dates, pink for the claim, teal for theme names.",
+      "Colour only ever sits behind or under words as a swipe; it never fills a box.",
+      "Marker-hand headings, system-sans reading text, tabular numerals throughout.",
+      "Hand-drawn SVG strokes for arrows, underlines, the link-note outline and theme doodles.",
+      "One outlined box per card: the link-it-to-your-point note.",
+      "Reads the same on phone, projector and paper."
+    ],
+    "rules": [
+      {
+        "name": "The One Ink Per Job Rule",
+        "body": "Yellow means \"this is the number or date\", pink means \"this is the claim\", teal means \"this is a theme\". A highlighter never changes job, never encodes a theme, and never appears without a word on top of it.",
+        "section": "colors"
+      },
+      {
+        "name": "The Swipe, Never Box Rule",
+        "body": "Colour sits behind or under words as a highlighter stroke. No filled panels, tinted cards, coloured buttons or colour-coded backgrounds anywhere.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Hands Rule",
+        "body": "The marker hand is for headings, labels, numerals and controls; the sans is for anything a student reads as a sentence. A paragraph is never set in the marker face.",
+        "section": "typography"
+      },
+      {
+        "name": "The Chinese First Rule",
+        "body": "Chinese leads every heading, label and sentence; English follows in pencil, a size smaller, never in a separate column or behind a toggle.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Sheet Rule",
+        "body": "No `box-shadow`, no raised cards, no overlays with backdrops. If something needs emphasis it gets ink, a highlighter, or a drawn stroke.",
+        "section": "elevation"
+      },
+      {
+        "name": "The One Box Rule",
+        "body": "Content is never boxed except the link-it-to-your-point note, once per card. Interactive controls may carry a drawn outline because they are things to press, not panels to read.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the page White Paper (#ffffff) with Marker Ink (#1c1b1a) text.",
+      "Do use Fact Yellow (#ffe45c) only behind figures and dates, Claim Pink (#ff9cc2) only under the claim and the card title, and Theme Teal (#8fe3d6) only behind theme names on a card.",
+      "Do set every English companion line in Pencil (#57534e), a step smaller than the Chinese it follows.",
+      "Do draw arrows, underlines, outlines and doodles as inline SVG strokes in `currentColor` with round caps.",
+      "Do separate list items with 1.5px Ruled Line (#d6d3cf) rules.",
+      "Do give controls the uneven drawn radius (12px 8px 13px 9px) and a 2px ink border, at least 2.5rem tall.",
+      "Do tell themes apart by their doodle, never by colour.",
+      "Do check every page in print: stacked key evidence, URLs after source links, no interactive chrome."
+    ],
+    "donts": [
+      "Don't tint the paper cream or off-white.",
+      "Don't fill a box, button or panel with colour; colour is a swipe behind words.",
+      "Don't add a second outlined content box to a card; the link note is the only one.",
+      "Don't build grids of identical rounded cards, add shadows, or raise anything off the sheet.",
+      "Don't assign each theme its own colour.",
+      "Don't set paragraphs or long sentences in the marker face.",
+      "Don't let the browser synthesise bold on the marker fonts.",
+      "Don't add motion beyond the one self-drawing evidence arrow.",
+      "Don't place school names, crests or school branding anywhere; the arkdein mark stays small and in pencil."
+    ]
+  }
+}

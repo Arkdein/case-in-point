@@ -1,0 +1,6 @@
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/reference/
+.impeccable/questions/
+.impeccable/config.local.json
+.DS_Store

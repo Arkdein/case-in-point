@@ -1,0 +1,10 @@
+[
+ {"id":"youth","zh":"青少年成长","en":"Youth and growing up","blurb_zh":"压力、价值观、职业选择、自律与探索","blurb_en":"Stress, values, career choices, discipline, exploring"},
+ {"id":"cohesion","zh":"社会凝聚与包容","en":"Social cohesion and inclusion","blurb_zh":"团结、多元文化、包容、义工","blurb_en":"Unity, multiculturalism, inclusion, volunteering"},
+ {"id":"work","zh":"工作、技能与生活方式","en":"Work, skills and lifestyle","blurb_zh":"工作安排、技能、休闲、饮食与艺术","blurb_en":"Work arrangements, skills, leisure, food, the arts"},
+ {"id":"family","zh":"家庭、乐龄与健康","en":"Family, ageing and health","blurb_zh":"照顾家人、乐龄生活、健康","blurb_en":"Caring for family, ageing well, health"},
+ {"id":"tech","zh":"科技与数码生活","en":"Technology and digital life","blurb_zh":"智慧国、应用程序、人工智能、网络安全","blurb_en":"Smart Nation, apps, AI, online safety"},
+ {"id":"governance","zh":"国家治理与人才","en":"Governance, policy and talent","blurb_zh":"政策、领导、人才与条规","blurb_en":"Policy, leadership, talent, rules"},
+ {"id":"environment","zh":"环境与可持续发展","en":"Environment and sustainability","blurb_zh":"绿色计划、气候、资源与回收","blurb_en":"Green plans, climate, resources, recycling"},
+ {"id":"global","zh":"全球议题","en":"Global issues","blurb_zh":"粮食、贫富差距、国际合作","blurb_en":"Food, inequality, international cooperation"}
+]

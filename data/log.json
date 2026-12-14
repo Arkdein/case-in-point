@@ -1,0 +1,6 @@
+[
+ {"date": "2026-12-14", "run": "setup", "summary_zh": "网站上线，附第一张示范论据卡。", "summary_en": "Site launched with one sample card.",
+  "added": ["flexible-work-arrangements"], "updated": [], "retired": [],
+  "skipped": [],
+  "notes": [{"zh": "《灵活工作安排申请劳资政指导原则》的官方中文名称尚待核实。", "en": "The official Chinese title of the flexible-work guidelines is still to be confirmed."}]}
+]
