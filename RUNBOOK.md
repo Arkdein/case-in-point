@@ -67,7 +67,7 @@ The first fact is the one shown beside the linking sentence, so it should carry 
 Language rules:
 
 - English sources go through the /translate workflow: brief (informative text; readers are Singapore H1 Chinese students; platform is this public site), then Translate, Edit, Proofread against the TELOS Cloud norms.
-- Names and terms follow official Singapore Chinese usage (乐龄, 劳资政, 智慧国, 前进新加坡). A term whose official Chinese form cannot be confirmed goes into the log's `notes`.
+- Names and terms follow official Singapore Chinese usage (乐龄, 劳资政, 智慧国, 前进新加坡). To find the Zaobao form, search "<English name>, 联合早报" (extended search if the first try is thin); zaobao.com.sg itself cannot be opened, so accept Zaobao text quoted on other sites, 8world, or government Chinese documents. A term whose Chinese form still cannot be confirmed keeps its English name in brackets on first use and goes into the log's `notes`.
 - Model sentences are written fresh in Chinese as natural essay prose, not translated from English.
 - Copyright: summarise in new words; at most one short quotation per source, marked and attributed; never copy images, charts or article text.
 - Never cite past-paper sittings, exam question text or schools' marking notes.
