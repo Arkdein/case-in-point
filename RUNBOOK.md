@@ -74,7 +74,7 @@ Language rules:
 
 ## 6. Check
 
-Run `python3 tools/build.py`. It rejects any card missing a part, a source, a date or a data year, and rebuilds `data/index.json`. Fix or drop failing cards until it passes. Cards whose data is more than two years old are flagged automatically; look for newer figures for up to 10 of them each run.
+Run `python3 tools/build.py`. It rejects any card missing a part, a source, a date or a data year, and rebuilds `data/index.json`. Fix or drop failing cards until it passes. Cards whose data is more than two years old are flagged automatically; look for newer figures for up to 10 of them each run. Older evidence stays if it is still in effect (a law, policy, ban or listing that still applies): never retire a card for age alone. When refreshing such a card, keep the original event and add newer figures beside it; first check the policy has not been changed or repealed, and if it has, update or retire the card and log why.
 
 ## 7. Log
 
